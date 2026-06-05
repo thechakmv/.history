@@ -2558,6 +2558,16 @@
 	)
 	(wire
 		(pts
+			(xy 226.06 55.88) (xy 231.14 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "555d33f9-cd4a-4ba1-a8b2-b8f13b287ff0")
+	)
+	(wire
+		(pts
 			(xy 182.88 66.04) (xy 190.5 66.04)
 		)
 		(stroke
@@ -3515,6 +3525,16 @@
 			(type default)
 		)
 		(uuid "fac92b0e-e5aa-4430-b21a-73dffb5a5b98")
+	)
+	(wire
+		(pts
+			(xy 226.06 67.31) (xy 226.06 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc19f5f9-50f7-4c4a-8117-6239bc1fc6a0")
 	)
 	(wire
 		(pts
@@ -6983,6 +7003,85 @@
 			(project "Lovers Rock"
 				(path "/3f9730e4-9df3-46ea-b8ca-7b3bc73fee8a"
 					(reference "#PWR019")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 234.95 55.88 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6d40faaa-d945-41f0-8364-0d374e88e1ad")
+		(property "Reference" "R24"
+			(at 234.95 49.53 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100"
+			(at 234.95 52.07 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+			(at 234.95 54.102 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 234.95 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 234.95 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "af08aedc-0d15-4bf8-8792-8e877d2e8672")
+		)
+		(pin "2"
+			(uuid "92780e99-532c-491d-9619-fbf87f18d6b1")
+		)
+		(instances
+			(project "Lovers Rock"
+				(path "/3f9730e4-9df3-46ea-b8ca-7b3bc73fee8a"
+					(reference "R24")
 					(unit 1)
 				)
 			)
