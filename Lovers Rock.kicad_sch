@@ -2172,6 +2172,16 @@
 	)
 	(wire
 		(pts
+			(xy 190.5 78.74) (xy 179.07 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "14773cc2-66c7-48f9-9885-9c4dfc0a39c9")
+	)
+	(wire
+		(pts
 			(xy 33.02 67.31) (xy 39.37 67.31)
 		)
 		(stroke
@@ -2989,6 +2999,16 @@
 			(type default)
 		)
 		(uuid "adadbfd4-e353-4b62-8de5-f8fa20ab28eb")
+	)
+	(wire
+		(pts
+			(xy 179.07 78.74) (xy 179.07 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "af9cf1cd-327c-4bf6-9ec6-ec989713765c")
 	)
 	(wire
 		(pts
@@ -4194,7 +4214,7 @@
 	)
 	(symbol
 		(lib_id "Amplifier_Operational:TL072")
-		(at 266.7 43.18 0)
+		(at 191.77 100.33 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4205,7 +4225,7 @@
 		(fields_autoplaced yes)
 		(uuid "10f87d1b-0e69-428f-8254-cb37b5d1c329")
 		(property "Reference" "U3"
-			(at 266.7 33.02 0)
+			(at 191.77 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4215,7 +4235,7 @@
 			)
 		)
 		(property "Value" "TL072"
-			(at 266.7 35.56 0)
+			(at 191.77 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4225,7 +4245,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 266.7 43.18 0)
+			(at 191.77 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4236,7 +4256,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tl071.pdf"
-			(at 266.7 43.18 0)
+			(at 191.77 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4247,7 +4267,7 @@
 			)
 		)
 		(property "Description" "Dual Low-Noise JFET-Input Operational Amplifiers, DIP-8/SOIC-8"
-			(at 266.7 43.18 0)
+			(at 191.77 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
