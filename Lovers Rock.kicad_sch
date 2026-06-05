@@ -1947,6 +1947,12 @@
 		(uuid "138612ca-6fda-4d9e-9b13-89a2f41d9df2")
 	)
 	(junction
+		(at 184.15 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "18fa1e4c-d201-45b5-b23d-ca8dbcaf60e2")
+	)
+	(junction
 		(at 140.97 34.29)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2169,16 +2175,6 @@
 			(type default)
 		)
 		(uuid "12e3a0ea-af84-4266-87e0-61c075a45773")
-	)
-	(wire
-		(pts
-			(xy 190.5 78.74) (xy 179.07 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "14773cc2-66c7-48f9-9885-9c4dfc0a39c9")
 	)
 	(wire
 		(pts
@@ -2572,7 +2568,7 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 78.74) (xy 190.5 82.55)
+			(xy 184.15 78.74) (xy 184.15 82.55)
 		)
 		(stroke
 			(width 0)
@@ -3012,7 +3008,7 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 78.74) (xy 179.07 80.01)
+			(xy 173.99 78.74) (xy 173.99 80.01)
 		)
 		(stroke
 			(width 0)
@@ -3092,6 +3088,16 @@
 	)
 	(wire
 		(pts
+			(xy 184.15 78.74) (xy 173.99 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3e7b271-bf9c-4289-85b1-fb4a59dfc664")
+	)
+	(wire
+		(pts
 			(xy 187.96 34.29) (xy 190.5 34.29)
 		)
 		(stroke
@@ -3109,6 +3115,16 @@
 			(type default)
 		)
 		(uuid "c5b5fa6b-5c97-4beb-98cd-90dc69b3ce42")
+	)
+	(wire
+		(pts
+			(xy 184.15 78.74) (xy 190.5 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca357fb3-8bfe-4dd4-90f1-891652598439")
 	)
 	(wire
 		(pts
@@ -6317,7 +6333,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 190.5 86.36 180)
+		(at 184.15 86.36 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6328,7 +6344,7 @@
 		(fields_autoplaced yes)
 		(uuid "65742c39-55dd-4531-9af2-95a2d3268efa")
 		(property "Reference" "C18"
-			(at 194.31 85.0899 0)
+			(at 187.96 85.0899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6339,7 +6355,7 @@
 			)
 		)
 		(property "Value" "10n"
-			(at 194.31 87.6299 0)
+			(at 187.96 87.6299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6350,7 +6366,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_THT:CP_Radial_D7.5mm_P2.50mm"
-			(at 189.5348 82.55 0)
+			(at 183.1848 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6361,7 +6377,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 190.5 86.36 0)
+			(at 184.15 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6372,7 +6388,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 190.5 86.36 0)
+			(at 184.15 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9895,7 +9911,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 179.07 83.82 180)
+		(at 173.99 83.82 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9906,7 +9922,7 @@
 		(fields_autoplaced yes)
 		(uuid "eb26414b-c6ca-4cbb-93b7-387adf1cd215")
 		(property "Reference" "C19"
-			(at 182.88 82.5499 0)
+			(at 177.8 82.5499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9917,7 +9933,7 @@
 			)
 		)
 		(property "Value" "100p"
-			(at 182.88 85.0899 0)
+			(at 177.8 85.0899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9928,7 +9944,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_THT:CP_Radial_D7.5mm_P2.50mm"
-			(at 178.1048 80.01 0)
+			(at 173.0248 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9939,7 +9955,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 179.07 83.82 0)
+			(at 173.99 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9950,7 +9966,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 179.07 83.82 0)
+			(at 173.99 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
