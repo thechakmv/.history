@@ -2224,16 +2224,6 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 72.39) (xy 223.52 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "10a01f7c-5e4a-42ae-b57e-744c3f935ffd")
-	)
-	(wire
-		(pts
 			(xy 135.89 152.4) (xy 133.35 152.4)
 		)
 		(stroke
@@ -2344,7 +2334,7 @@
 	)
 	(wire
 		(pts
-			(xy 241.3 77.47) (xy 241.3 69.85)
+			(xy 241.3 69.85) (xy 241.3 81.28)
 		)
 		(stroke
 			(width 0)
@@ -2954,6 +2944,16 @@
 	)
 	(wire
 		(pts
+			(xy 223.52 81.28) (xy 228.6 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84495e69-3456-4de3-b72b-4123f99ad23a")
+	)
+	(wire
+		(pts
 			(xy 147.32 81.28) (xy 147.32 91.44)
 		)
 		(stroke
@@ -3091,6 +3091,16 @@
 			(type default)
 		)
 		(uuid "9cef314e-87a2-43f4-8fb1-c95d97f35b16")
+	)
+	(wire
+		(pts
+			(xy 223.52 72.39) (xy 223.52 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ffc911a-9d4f-4790-8b03-afbb1da81e8d")
 	)
 	(wire
 		(pts
@@ -3511,6 +3521,16 @@
 			(type default)
 		)
 		(uuid "e99bc1ec-0e90-462d-9725-2c9cf1cd27f8")
+	)
+	(wire
+		(pts
+			(xy 236.22 81.28) (xy 241.3 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eab4a114-dbc9-45f9-8334-800f2f79ce39")
 	)
 	(wire
 		(pts
@@ -8804,6 +8824,85 @@
 			(project "Lovers Rock"
 				(path "/3f9730e4-9df3-46ea-b8ca-7b3bc73fee8a"
 					(reference "R6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 232.41 81.28 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "aada10ac-dc25-4a34-acd3-25c1b1f16fc9")
+		(property "Reference" "R25"
+			(at 232.41 74.93 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100"
+			(at 232.41 77.47 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+			(at 232.41 83.058 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 232.41 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 232.41 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "55a7476c-44b3-4f76-9b42-e96ca2403085")
+		)
+		(pin "2"
+			(uuid "15044b91-ab38-43dd-895e-9d3d8a98b6f1")
+		)
+		(instances
+			(project "Lovers Rock"
+				(path "/3f9730e4-9df3-46ea-b8ca-7b3bc73fee8a"
+					(reference "R25")
 					(unit 1)
 				)
 			)
