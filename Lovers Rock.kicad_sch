@@ -3363,7 +3363,7 @@
 	)
 	(wire
 		(pts
-			(xy 273.05 41.91) (xy 260.35 40.64)
+			(xy 273.05 41.91) (xy 262.89 41.91)
 		)
 		(stroke
 			(width 0)
@@ -6760,7 +6760,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 260.35 40.64 270)
+		(at 262.89 41.91 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6771,7 +6771,7 @@
 		(fields_autoplaced yes)
 		(uuid "63eb0189-9f78-43bf-8bbd-22aa87873041")
 		(property "Reference" "#PWR017"
-			(at 254 40.64 0)
+			(at 256.54 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6782,7 +6782,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 261.62 40.6399 90)
+			(at 264.16 41.9099 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6793,7 +6793,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 260.35 40.64 0)
+			(at 262.89 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6804,7 +6804,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 260.35 40.64 0)
+			(at 262.89 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6815,7 +6815,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 260.35 40.64 0)
+			(at 262.89 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
