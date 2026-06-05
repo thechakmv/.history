@@ -7000,7 +7000,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 234.95 55.88 0)
+		(at 226.06 52.07 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7011,7 +7011,7 @@
 		(fields_autoplaced yes)
 		(uuid "6d40faaa-d945-41f0-8364-0d374e88e1ad")
 		(property "Reference" "R24"
-			(at 237.49 54.6099 0)
+			(at 228.6 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7022,7 +7022,7 @@
 			)
 		)
 		(property "Value" "100"
-			(at 237.49 57.1499 0)
+			(at 228.6 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7033,7 +7033,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 233.172 55.88 90)
+			(at 224.282 52.07 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7044,7 +7044,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 234.95 55.88 0)
+			(at 226.06 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7055,7 +7055,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 234.95 55.88 0)
+			(at 226.06 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
