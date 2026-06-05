@@ -2295,7 +2295,7 @@
 	)
 	(wire
 		(pts
-			(xy 29.21 29.21) (xy 29.21 30.48)
+			(xy 29.21 26.67) (xy 29.21 27.94)
 		)
 		(stroke
 			(width 0)
@@ -2915,7 +2915,7 @@
 	)
 	(wire
 		(pts
-			(xy 29.21 21.59) (xy 29.21 24.13)
+			(xy 29.21 21.59) (xy 29.21 21.59)
 		)
 		(stroke
 			(width 0)
@@ -3839,7 +3839,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 29.21 30.48 0)
+		(at 29.21 27.94 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3850,7 +3850,7 @@
 		(fields_autoplaced yes)
 		(uuid "009183a8-309a-46dd-8b81-6a1314d38181")
 		(property "Reference" "#PWR015"
-			(at 29.21 36.83 0)
+			(at 29.21 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3861,7 +3861,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 29.21 35.56 0)
+			(at 29.21 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3871,7 +3871,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 29.21 30.48 0)
+			(at 29.21 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3882,7 +3882,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 29.21 30.48 0)
+			(at 29.21 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3893,7 +3893,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 29.21 30.48 0)
+			(at 29.21 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4589,7 +4589,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Barrel_Jack")
-		(at 21.59 26.67 0)
+		(at 21.59 24.13 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4600,7 +4600,7 @@
 		(fields_autoplaced yes)
 		(uuid "1b46e059-984c-40b4-91fe-5cc99e4023c6")
 		(property "Reference" "J3"
-			(at 21.59 17.78 0)
+			(at 21.59 15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4610,7 +4610,7 @@
 			)
 		)
 		(property "Value" "Barrel_Jack"
-			(at 21.59 20.32 0)
+			(at 21.59 17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4620,7 +4620,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 22.86 27.686 0)
+			(at 22.86 25.146 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4631,7 +4631,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 22.86 27.686 0)
+			(at 22.86 25.146 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4642,7 +4642,7 @@
 			)
 		)
 		(property "Description" "DC Barrel Jack"
-			(at 21.59 26.67 0)
+			(at 21.59 24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
