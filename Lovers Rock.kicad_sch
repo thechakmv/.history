@@ -2169,7 +2169,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 38.1) (xy 127 41.91)
+			(xy 127 33.02) (xy 127 36.83)
 		)
 		(stroke
 			(width 0)
@@ -2989,7 +2989,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 22.86) (xy 127 30.48)
+			(xy 127 22.86) (xy 127 25.4)
 		)
 		(stroke
 			(width 0)
@@ -5323,7 +5323,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 127 41.91 0)
+		(at 127 36.83 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5334,7 +5334,7 @@
 		(fields_autoplaced yes)
 		(uuid "416251a0-da0c-430d-bc33-7768e555aa66")
 		(property "Reference" "#PWR014"
-			(at 127 48.26 0)
+			(at 127 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5345,7 +5345,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 127 46.99 0)
+			(at 127 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5355,7 +5355,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 127 41.91 0)
+			(at 127 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5366,7 +5366,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 127 41.91 0)
+			(at 127 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5377,7 +5377,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 127 41.91 0)
+			(at 127 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7158,7 +7158,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 127 34.29 180)
+		(at 127 29.21 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7169,7 +7169,7 @@
 		(fields_autoplaced yes)
 		(uuid "825c086b-ebfc-4716-88ce-d8ac06e57f72")
 		(property "Reference" "C14"
-			(at 130.81 33.02 0)
+			(at 130.81 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7180,7 +7180,7 @@
 			)
 		)
 		(property "Value" "100uF"
-			(at 130.81 35.56 0)
+			(at 130.81 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7191,7 +7191,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_THT:CP_Radial_D7.5mm_P2.50mm"
-			(at 126.0348 30.48 0)
+			(at 126.0348 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7202,7 +7202,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 127 34.29 0)
+			(at 127 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7213,7 +7213,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 127 34.29 0)
+			(at 127 29.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
