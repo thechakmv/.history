@@ -4533,7 +4533,7 @@
 				)
 			)
 		)
-		(property "Value" "10K"
+		(property "Value" "50K"
 			(at 179.07 62.23 90)
 			(show_name no)
 			(do_not_autoplace no)
