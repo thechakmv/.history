@@ -2382,6 +2382,16 @@
 	)
 	(wire
 		(pts
+			(xy 200.66 100.33) (xy 200.66 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "38b6d5a0-095b-45d5-9c72-59a102174bb5")
+	)
+	(wire
+		(pts
 			(xy 57.15 69.85) (xy 54.61 69.85)
 		)
 		(stroke
@@ -3259,6 +3269,16 @@
 			(type default)
 		)
 		(uuid "e9234afa-907d-4bea-aea6-2df0052ddcc5")
+	)
+	(wire
+		(pts
+			(xy 199.39 100.33) (xy 200.66 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "efb8dd47-0bca-4ff9-bf44-14506b47ce09")
 	)
 	(wire
 		(pts
@@ -8571,7 +8591,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1000"
+		(property "Value" "100"
 			(at 203.2 87.6299 0)
 			(show_name no)
 			(do_not_autoplace no)
