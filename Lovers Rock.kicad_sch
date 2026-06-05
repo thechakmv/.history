@@ -3674,7 +3674,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 196.85 59.69 180)
+		(at 196.85 52.07 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3685,7 +3685,7 @@
 		(fields_autoplaced yes)
 		(uuid "07a4e93c-e98d-4f23-b2f3-17474c713ba5")
 		(property "Reference" "C15"
-			(at 200.66 58.42 0)
+			(at 200.66 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3696,7 +3696,7 @@
 			)
 		)
 		(property "Value" "100uF"
-			(at 200.66 60.96 0)
+			(at 200.66 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3707,7 +3707,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_THT:CP_Radial_D7.5mm_P2.50mm"
-			(at 195.8848 55.88 0)
+			(at 195.8848 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3718,7 +3718,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 196.85 59.69 0)
+			(at 196.85 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3729,7 +3729,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 196.85 59.69 0)
+			(at 196.85 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4934,7 +4934,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 185.42 59.69 180)
+		(at 185.42 52.07 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4945,7 +4945,7 @@
 		(fields_autoplaced yes)
 		(uuid "3e4b2fd7-4946-427f-8336-7696a42054e5")
 		(property "Reference" "C16"
-			(at 189.23 58.42 0)
+			(at 189.23 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4956,7 +4956,7 @@
 			)
 		)
 		(property "Value" "100uF"
-			(at 189.23 60.96 0)
+			(at 189.23 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4967,7 +4967,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_THT:CP_Radial_D7.5mm_P2.50mm"
-			(at 184.4548 55.88 0)
+			(at 184.4548 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4978,7 +4978,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 185.42 59.69 0)
+			(at 185.42 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4989,7 +4989,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 185.42 59.69 0)
+			(at 185.42 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5427,7 +5427,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 203.2 59.69 180)
+		(at 203.2 52.07 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5438,7 +5438,7 @@
 		(fields_autoplaced yes)
 		(uuid "4d7363dd-49e4-4071-a631-2dadc3e118fa")
 		(property "Reference" "R12"
-			(at 205.74 58.4199 0)
+			(at 205.74 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5449,7 +5449,7 @@
 			)
 		)
 		(property "Value" "10K"
-			(at 205.74 60.9599 0)
+			(at 205.74 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5460,7 +5460,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 204.978 59.69 90)
+			(at 204.978 52.07 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5471,7 +5471,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 203.2 59.69 0)
+			(at 203.2 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5482,7 +5482,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 203.2 59.69 0)
+			(at 203.2 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
