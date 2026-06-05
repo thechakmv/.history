@@ -3859,7 +3859,7 @@
 				)
 			)
 		)
-		(property "Value" "10K"
+		(property "Value" "100K"
 			(at 179.07 71.12 90)
 			(show_name no)
 			(do_not_autoplace no)
