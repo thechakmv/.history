@@ -5340,7 +5340,7 @@
 		(fields_autoplaced yes)
 		(uuid "4bc0ca9f-63a6-4ca5-9420-ecd868150cc1")
 		(property "Reference" "C17"
-			(at 177.8 50.8 0)
+			(at 177.8 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5350,8 +5350,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "100uF"
-			(at 177.8 53.34 0)
+		(property "Value" "57n"
+			(at 177.8 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
