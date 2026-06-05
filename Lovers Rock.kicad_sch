@@ -1989,10 +1989,22 @@
 		(uuid "4414e816-e89d-4ed5-b831-e1196df31a9f")
 	)
 	(junction
+		(at 213.36 107.95)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "44405d22-48e2-443a-8918-207bdfc5a302")
+	)
+	(junction
 		(at 57.15 69.85)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4e8b843f-bb5b-48aa-9521-bdf252b428d3")
+	)
+	(junction
+		(at 224.79 107.95)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "50be39e9-1bf7-49a1-a4a8-8d41240e1d56")
 	)
 	(junction
 		(at 33.02 67.31)
@@ -2067,10 +2079,28 @@
 		(uuid "dcc43507-7d3a-4417-b48e-6bee8a391f9f")
 	)
 	(junction
+		(at 234.95 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "dd53bd09-d67e-4101-bb6e-3dd2cc24ee89")
+	)
+	(junction
 		(at 147.32 81.28)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "de2e38b6-5669-4712-b473-ddfb50c08af9")
+	)
+	(junction
+		(at 224.79 82.55)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e7c33d28-59f5-417b-b12a-e8a6ec95b3eb")
+	)
+	(junction
+		(at 213.36 82.55)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e90a1108-2a46-445e-b9a8-985cb0939d49")
 	)
 	(junction
 		(at 132.08 81.28)
@@ -2113,6 +2143,16 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fabd7a0b-fddb-4597-893e-b0d399da4819")
+	)
+	(wire
+		(pts
+			(xy 234.95 91.44) (xy 228.6 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01e162c0-ef36-42f8-8368-8fd1b6d09658")
 	)
 	(wire
 		(pts
@@ -2163,6 +2203,16 @@
 			(type default)
 		)
 		(uuid "12e3a0ea-af84-4266-87e0-61c075a45773")
+	)
+	(wire
+		(pts
+			(xy 213.36 107.95) (xy 213.36 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "15646169-d9f3-45f2-a0ea-cd625473565a")
 	)
 	(wire
 		(pts
@@ -2236,6 +2286,16 @@
 	)
 	(wire
 		(pts
+			(xy 234.95 91.44) (xy 234.95 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21dffc90-6d2a-4dae-a413-237ae45b9b7e")
+	)
+	(wire
+		(pts
 			(xy 200.66 43.18) (xy 194.31 43.18)
 		)
 		(stroke
@@ -2263,6 +2323,16 @@
 			(type default)
 		)
 		(uuid "2b23b1b1-04d9-4a1e-a8a5-3499ab67cd4a")
+	)
+	(wire
+		(pts
+			(xy 224.79 114.3) (xy 224.79 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d1525bd-94b7-462c-a237-9651edce38ba")
 	)
 	(wire
 		(pts
@@ -2303,6 +2373,16 @@
 			(type default)
 		)
 		(uuid "303fc90c-7f20-486c-b7fa-c10ea115865e")
+	)
+	(wire
+		(pts
+			(xy 222.25 82.55) (xy 224.79 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30b9b931-12ef-4d6c-9f2d-1107f508d070")
 	)
 	(wire
 		(pts
@@ -2373,6 +2453,16 @@
 			(type default)
 		)
 		(uuid "3bdc2fe4-4d21-499a-8816-b4ac66922f1c")
+	)
+	(wire
+		(pts
+			(xy 243.84 85.09) (xy 243.84 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c1459a9-90d8-4509-9a29-d64d10c2c3cf")
 	)
 	(wire
 		(pts
@@ -2583,6 +2673,16 @@
 			(type default)
 		)
 		(uuid "654aabfb-4537-4f99-bc74-4486f968ce44")
+	)
+	(wire
+		(pts
+			(xy 228.6 87.63) (xy 228.6 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "681655c6-ea2b-4fc5-afc2-e1f0e1faf702")
 	)
 	(wire
 		(pts
@@ -2816,6 +2916,16 @@
 	)
 	(wire
 		(pts
+			(xy 213.36 82.55) (xy 213.36 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e336037-e6ca-4ecd-8f71-cb6368efc6f9")
+	)
+	(wire
+		(pts
 			(xy 161.29 154.94) (xy 162.56 154.94)
 		)
 		(stroke
@@ -2846,6 +2956,16 @@
 	)
 	(wire
 		(pts
+			(xy 224.79 100.33) (xy 224.79 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "953d496d-75f1-4b17-adcb-34ca22863f1a")
+	)
+	(wire
+		(pts
 			(xy 127 22.86) (xy 127 24.13)
 		)
 		(stroke
@@ -2853,6 +2973,16 @@
 			(type default)
 		)
 		(uuid "9a46027d-275d-401e-99ec-31881c0091e0")
+	)
+	(wire
+		(pts
+			(xy 201.93 82.55) (xy 213.36 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b24c4b9-d66d-4a51-a00d-8c3cd20f3ce5")
 	)
 	(wire
 		(pts
@@ -2936,6 +3066,16 @@
 	)
 	(wire
 		(pts
+			(xy 224.79 82.55) (xy 228.6 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad88016b-8f40-4c62-a6e8-5920ce91e404")
+	)
+	(wire
+		(pts
 			(xy 95.25 101.6) (xy 95.25 109.22)
 		)
 		(stroke
@@ -2953,6 +3093,16 @@
 			(type default)
 		)
 		(uuid "adadbfd4-e353-4b62-8de5-f8fa20ab28eb")
+	)
+	(wire
+		(pts
+			(xy 213.36 107.95) (xy 201.93 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "af7787a3-995e-40a8-9602-fd7fcdb26a3d")
 	)
 	(wire
 		(pts
@@ -3006,6 +3156,16 @@
 	)
 	(wire
 		(pts
+			(xy 224.79 107.95) (xy 213.36 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd60e237-025f-4d42-90b4-41dc3e11ff49")
+	)
+	(wire
+		(pts
 			(xy 157.48 69.85) (xy 158.75 69.85)
 		)
 		(stroke
@@ -3053,6 +3213,16 @@
 			(type default)
 		)
 		(uuid "cd2b9294-271a-44c2-9d00-88914bbd4888")
+	)
+	(wire
+		(pts
+			(xy 214.63 82.55) (xy 213.36 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d0edc7e7-966c-461f-a144-402650531b27")
 	)
 	(wire
 		(pts
@@ -3146,6 +3316,16 @@
 	)
 	(wire
 		(pts
+			(xy 243.84 91.44) (xy 234.95 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e35e383b-008b-4552-ae57-1d3eaf775e89")
+	)
+	(wire
+		(pts
 			(xy 127 72.39) (xy 132.08 72.39)
 		)
 		(stroke
@@ -3193,6 +3373,16 @@
 			(type default)
 		)
 		(uuid "f2b81e7c-df34-4721-b4e8-d14a04461c52")
+	)
+	(wire
+		(pts
+			(xy 224.79 107.95) (xy 234.95 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f35015c7-1006-4ff6-80ce-8d666a439fb9")
 	)
 	(wire
 		(pts
@@ -7240,6 +7430,87 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 234.95 104.14 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9124d8fe-98cd-4238-8f71-dc9857334021")
+		(property "Reference" "R21"
+			(at 237.49 102.8699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1000"
+			(at 237.49 105.4099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+			(at 236.728 104.14 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 234.95 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 234.95 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c692dc02-9e1e-4526-81e8-e65340b02b72")
+		)
+		(pin "2"
+			(uuid "c8735cb3-d360-46a0-9d3b-9583d9546de7")
+		)
+		(instances
+			(project "Lovers Rock"
+				(path "/3f9730e4-9df3-46ea-b8ca-7b3bc73fee8a"
+					(reference "R21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:Battery")
 		(at 110.49 27.94 0)
 		(unit 1)
@@ -8305,6 +8576,87 @@
 			(project "Lovers Rock"
 				(path "/3f9730e4-9df3-46ea-b8ca-7b3bc73fee8a"
 					(reference "C5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 224.79 104.14 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c10becd7-0893-4b0c-bff9-efb02eaf77bb")
+		(property "Reference" "C19"
+			(at 228.6 102.8699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "47nF"
+			(at 228.6 105.4099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:CP_Radial_D7.5mm_P2.50mm"
+			(at 223.8248 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 224.79 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 224.79 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "136dcf73-1a7f-4a27-9222-4fe2ad80eafa")
+		)
+		(pin "2"
+			(uuid "12524ea1-6044-4f80-b837-289f39c6b67b")
+		)
+		(instances
+			(project "Lovers Rock"
+				(path "/3f9730e4-9df3-46ea-b8ca-7b3bc73fee8a"
+					(reference "C19")
 					(unit 1)
 				)
 			)
@@ -9480,6 +9832,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 218.44 82.55 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e7dbd1ac-25cd-4634-b6df-82f1817dc734")
+		(property "Reference" "R20"
+			(at 218.44 76.2 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1Meg"
+			(at 218.44 78.74 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+			(at 218.44 80.772 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 218.44 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 218.44 82.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d417d619-0f3e-4cbd-bdd0-0ab67ee7aaa9")
+		)
+		(pin "2"
+			(uuid "7b0b4ff9-596e-4865-94d6-a2b2c32bf297")
+		)
+		(instances
+			(project "Lovers Rock"
+				(path "/3f9730e4-9df3-46ea-b8ca-7b3bc73fee8a"
+					(reference "R20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+9V")
 		(at 33.02 57.15 0)
 		(unit 1)
@@ -9804,6 +10235,87 @@
 			(project "Lovers Rock"
 				(path "/3f9730e4-9df3-46ea-b8ca-7b3bc73fee8a"
 					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 213.36 101.6 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fc3a6ad0-a636-4073-b891-b8486f712401")
+		(property "Reference" "C18"
+			(at 217.17 100.3299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "47nF"
+			(at 217.17 102.8699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:CP_Radial_D7.5mm_P2.50mm"
+			(at 212.3948 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 213.36 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 213.36 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a5a30df8-0bd9-4179-8fcf-bfda0fbf28c6")
+		)
+		(pin "2"
+			(uuid "f48a5ddd-29d7-4613-a0d3-98e35555c057")
+		)
+		(instances
+			(project "Lovers Rock"
+				(path "/3f9730e4-9df3-46ea-b8ca-7b3bc73fee8a"
+					(reference "C18")
 					(unit 1)
 				)
 			)
