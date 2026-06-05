@@ -3420,6 +3420,30 @@
 	)
 	(global_label "Vref"
 		(shape bidirectional)
+		(at 189.23 109.22 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "18bb344e-0102-49a6-94bc-ce0dbfc24d4f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 189.23 117.0056 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "Vref"
+		(shape bidirectional)
 		(at 135.89 170.18 270)
 		(fields_autoplaced yes)
 		(effects
@@ -3703,6 +3727,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "Vref"
+		(shape bidirectional)
+		(at 167.64 34.29 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a6fdc21b-f6eb-4be6-b3f8-cf0a32a5e6cc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 167.64 26.5044 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
