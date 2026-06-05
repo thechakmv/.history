@@ -2008,7 +2008,7 @@
 		(uuid "a0369025-de18-44b9-8eac-fc8dd232ac5e")
 	)
 	(junction
-		(at 147.32 21.59)
+		(at 152.4 21.59)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a37276f8-d207-4ec2-a2a3-3400c50d5ef9")
@@ -3293,7 +3293,7 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 20.32) (xy 147.32 21.59)
+			(xy 152.4 20.32) (xy 152.4 21.59)
 		)
 		(stroke
 			(width 0)
@@ -3333,7 +3333,7 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 21.59) (xy 147.32 22.86)
+			(xy 152.4 21.59) (xy 152.4 22.86)
 		)
 		(stroke
 			(width 0)
@@ -5054,7 +5054,7 @@
 	)
 	(symbol
 		(lib_id "Amplifier_Operational:TL072")
-		(at 149.86 30.48 0)
+		(at 154.94 30.48 0)
 		(unit 3)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5065,7 +5065,7 @@
 		(fields_autoplaced yes)
 		(uuid "2ea62506-9fbc-4335-9eb1-9316af6ac0fa")
 		(property "Reference" "U3"
-			(at 148.59 29.2099 0)
+			(at 153.67 29.2099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5076,7 +5076,7 @@
 			)
 		)
 		(property "Value" "TL072"
-			(at 148.59 31.7499 0)
+			(at 153.67 31.7499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5087,7 +5087,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 149.86 30.48 0)
+			(at 154.94 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5098,7 +5098,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tl071.pdf"
-			(at 149.86 30.48 0)
+			(at 154.94 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5109,7 +5109,7 @@
 			)
 		)
 		(property "Description" "Dual Low-Noise JFET-Input Operational Amplifiers, DIP-8/SOIC-8"
-			(at 149.86 30.48 0)
+			(at 154.94 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5551,7 +5551,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 143.51 21.59 90)
+		(at 148.59 21.59 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5562,7 +5562,7 @@
 		(fields_autoplaced yes)
 		(uuid "451ba16c-1061-477b-8cb4-72fd4124c109")
 		(property "Reference" "C8"
-			(at 143.51 13.97 90)
+			(at 148.59 13.97 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5572,7 +5572,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 143.51 16.51 90)
+			(at 148.59 16.51 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5582,7 +5582,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm"
-			(at 147.32 20.6248 0)
+			(at 152.4 20.6248 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5593,7 +5593,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 143.51 21.59 0)
+			(at 148.59 21.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5604,7 +5604,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 143.51 21.59 0)
+			(at 148.59 21.59 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6806,7 +6806,7 @@
 	)
 	(symbol
 		(lib_id "power:+9V")
-		(at 147.32 20.32 0)
+		(at 152.4 20.32 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6817,7 +6817,7 @@
 		(fields_autoplaced yes)
 		(uuid "6884fe03-791d-48f2-912c-fcd0a01d8e9a")
 		(property "Reference" "#PWR019"
-			(at 147.32 24.13 0)
+			(at 152.4 24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6828,7 +6828,7 @@
 			)
 		)
 		(property "Value" "+9V"
-			(at 147.32 15.24 0)
+			(at 152.4 15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6838,7 +6838,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 147.32 20.32 0)
+			(at 152.4 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6849,7 +6849,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 147.32 20.32 0)
+			(at 152.4 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6860,7 +6860,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 147.32 20.32 0)
+			(at 152.4 20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7474,7 +7474,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 147.32 38.1 0)
+		(at 152.4 38.1 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7485,7 +7485,7 @@
 		(fields_autoplaced yes)
 		(uuid "8518d8d7-a99b-421e-9199-361572a3f622")
 		(property "Reference" "#PWR018"
-			(at 147.32 44.45 0)
+			(at 152.4 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7496,7 +7496,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 147.32 43.18 0)
+			(at 152.4 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7506,7 +7506,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 147.32 38.1 0)
+			(at 152.4 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7517,7 +7517,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 147.32 38.1 0)
+			(at 152.4 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7528,7 +7528,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 147.32 38.1 0)
+			(at 152.4 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10194,6 +10194,83 @@
 			(project "Lovers Rock"
 				(path "/3f9730e4-9df3-46ea-b8ca-7b3bc73fee8a"
 					(reference "C19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 115.57 25.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ee6cc5c9-89e2-43e7-a152-0f73ed352064")
+		(property "Reference" "#PWR08"
+			(at 115.57 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 115.57 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 115.57 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 115.57 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 115.57 25.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "79d23ddf-3daf-4006-986a-2d443d42a62b")
+		)
+		(instances
+			(project "Lovers Rock"
+				(path "/3f9730e4-9df3-46ea-b8ca-7b3bc73fee8a"
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
