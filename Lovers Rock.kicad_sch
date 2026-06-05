@@ -3150,7 +3150,7 @@
 	)
 	(wire
 		(pts
-			(xy 267.97 69.85) (xy 267.97 74.93)
+			(xy 267.97 69.85) (xy 267.97 71.12)
 		)
 		(stroke
 			(width 0)
@@ -3562,7 +3562,7 @@
 	)
 	(global_label "Vref"
 		(shape bidirectional)
-		(at 267.97 82.55 270)
+		(at 267.97 78.74 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3572,7 +3572,7 @@
 		)
 		(uuid "37469f78-a916-4486-8a98-ee02ec5c32d5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 267.97 90.3356 90)
+			(at 267.97 86.5256 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7770,7 +7770,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 267.97 78.74 180)
+		(at 267.97 74.93 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7781,7 +7781,7 @@
 		(fields_autoplaced yes)
 		(uuid "9e18f967-970e-45d5-8daf-7be68bb09a3a")
 		(property "Reference" "C10"
-			(at 271.78 77.47 0)
+			(at 271.78 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7793,7 +7793,7 @@
 			)
 		)
 		(property "Value" "22n"
-			(at 271.78 80.01 0)
+			(at 271.78 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7805,7 +7805,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_THT:C_Disc_D4.7mm_W2.5mm_P5.00mm"
-			(at 267.0048 74.93 0)
+			(at 267.0048 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7816,7 +7816,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 267.97 78.74 0)
+			(at 267.97 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7827,7 +7827,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 267.97 78.74 0)
+			(at 267.97 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
