@@ -1906,6 +1906,12 @@
 		(uuid "138612ca-6fda-4d9e-9b13-89a2f41d9df2")
 	)
 	(junction
+		(at 137.16 21.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "17bebaf6-9726-4ed9-bdf2-c3807a758aca")
+	)
+	(junction
 		(at 184.15 78.74)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2000,6 +2006,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a0369025-de18-44b9-8eac-fc8dd232ac5e")
+	)
+	(junction
+		(at 147.32 21.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a37276f8-d207-4ec2-a2a3-3400c50d5ef9")
 	)
 	(junction
 		(at 45.72 21.59)
@@ -2341,7 +2353,7 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 20.32) (xy 137.16 22.86)
+			(xy 137.16 20.32) (xy 137.16 21.59)
 		)
 		(stroke
 			(width 0)
@@ -2468,6 +2480,16 @@
 			(type default)
 		)
 		(uuid "3bdc2fe4-4d21-499a-8816-b4ac66922f1c")
+	)
+	(wire
+		(pts
+			(xy 137.16 21.59) (xy 137.16 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "409bec1f-142c-406c-9c48-da1734bc098b")
 	)
 	(wire
 		(pts
@@ -3271,7 +3293,7 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 20.32) (xy 147.32 22.86)
+			(xy 147.32 20.32) (xy 147.32 21.59)
 		)
 		(stroke
 			(width 0)
@@ -3308,6 +3330,16 @@
 			(type default)
 		)
 		(uuid "d5d1438a-72ea-48a5-8e80-bef3cf13e5bc")
+	)
+	(wire
+		(pts
+			(xy 147.32 21.59) (xy 147.32 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d677114c-bd4d-4a2a-80da-081839ca3d56")
 	)
 	(wire
 		(pts
@@ -5519,6 +5551,85 @@
 	)
 	(symbol
 		(lib_id "Device:C")
+		(at 143.51 21.59 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "451ba16c-1061-477b-8cb4-72fd4124c109")
+		(property "Reference" "C8"
+			(at 143.51 13.97 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 143.51 16.51 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm"
+			(at 147.32 20.6248 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 143.51 21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 143.51 21.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b4f10340-6ac3-42c2-9ebc-a7104e5ee4b7")
+		)
+		(pin "2"
+			(uuid "6eb095c2-a3b4-41f7-919b-397e686fbf90")
+		)
+		(instances
+			(project "Lovers Rock"
+				(path "/3f9730e4-9df3-46ea-b8ca-7b3bc73fee8a"
+					(reference "C8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
 		(at 273.05 69.85 270)
 		(unit 1)
 		(body_style 1)
@@ -6427,6 +6538,85 @@
 			(project "Lovers Rock"
 				(path "/3f9730e4-9df3-46ea-b8ca-7b3bc73fee8a"
 					(reference "C18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 133.35 21.59 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "671e9874-756f-4612-b928-25631b863b61")
+		(property "Reference" "C7"
+			(at 133.35 13.97 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 133.35 16.51 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm"
+			(at 137.16 20.6248 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 133.35 21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 133.35 21.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a9a0aade-bb02-46b9-88e4-4dbf848f4faf")
+		)
+		(pin "2"
+			(uuid "6ea1c404-2fbe-425f-8ee6-af4af7b88d2b")
+		)
+		(instances
+			(project "Lovers Rock"
+				(path "/3f9730e4-9df3-46ea-b8ca-7b3bc73fee8a"
+					(reference "C7")
 					(unit 1)
 				)
 			)
