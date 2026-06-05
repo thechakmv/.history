@@ -3151,7 +3151,7 @@
 	)
 	(wire
 		(pts
-			(xy 260.35 50.8) (xy 259.08 50.8)
+			(xy 273.05 52.07) (xy 265.43 52.07)
 		)
 		(stroke
 			(width 0)
@@ -3318,6 +3318,16 @@
 			(type default)
 		)
 		(uuid "c5b5fa6b-5c97-4beb-98cd-90dc69b3ce42")
+	)
+	(wire
+		(pts
+			(xy 273.05 41.91) (xy 260.35 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c8c262b3-52bb-4412-90bc-1778110c63fa")
 	)
 	(wire
 		(pts
@@ -3531,6 +3541,16 @@
 	)
 	(wire
 		(pts
+			(xy 265.43 52.07) (xy 265.43 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "efb208b7-d216-42bf-a2fa-63610bbf2a76")
+	)
+	(wire
+		(pts
 			(xy 199.39 100.33) (xy 200.66 100.33)
 		)
 		(stroke
@@ -3538,6 +3558,16 @@
 			(type default)
 		)
 		(uuid "efb8dd47-0bca-4ff9-bf44-14506b47ce09")
+	)
+	(wire
+		(pts
+			(xy 265.43 50.8) (xy 259.08 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f10bfd4d-cf33-4aba-9104-f0ae6fa6da87")
 	)
 	(wire
 		(pts
@@ -4808,7 +4838,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Audio:NMJ6HFD2")
-		(at 265.43 45.72 0)
+		(at 278.13 46.99 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -4819,7 +4849,7 @@
 		(dnp no)
 		(uuid "1a127b5d-945c-4cd8-8710-f48da6620c19")
 		(property "Reference" "J2"
-			(at 273.05 48.26 0)
+			(at 285.75 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4830,7 +4860,7 @@
 			)
 		)
 		(property "Value" "NMJ6HFD2"
-			(at 273.05 45.72 0)
+			(at 285.75 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4841,7 +4871,7 @@
 			)
 		)
 		(property "Footprint" "Connector_Audio:Jack_6.35mm_Neutrik_NMJ6HFD2_Horizontal"
-			(at 265.43 45.72 0)
+			(at 278.13 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4852,7 +4882,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.neutrik.com/en/product/nmj6hfd2"
-			(at 265.43 45.72 0)
+			(at 278.13 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4863,7 +4893,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 265.43 45.72 0)
+			(at 278.13 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
