@@ -2020,6 +2020,12 @@
 		(uuid "bb8eee22-ef04-4818-8c33-4ace349c6ee0")
 	)
 	(junction
+		(at 127 34.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bbf69672-7388-4aa4-b398-60f5d1e1ace5")
+	)
+	(junction
 		(at 190.5 78.74)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2709,7 +2715,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 22.86) (xy 118.11 30.48)
+			(xy 121.92 22.86) (xy 121.92 30.48)
 		)
 		(stroke
 			(width 0)
@@ -3339,7 +3345,7 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 30.48) (xy 127 30.48)
+			(xy 121.92 30.48) (xy 127 30.48)
 		)
 		(stroke
 			(width 0)
