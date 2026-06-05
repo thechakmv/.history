@@ -6874,103 +6874,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Amplifier_Operational:TL072")
-		(at 251.46 76.2 0)
-		(unit 2)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ac9fb321-4c2d-441e-afe6-bc4168f81a26")
-		(property "Reference" "U2"
-			(at 251.46 66.04 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TL072"
-			(at 251.46 68.58 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_DIP:DIP-8_W7.62mm_Socket"
-			(at 251.46 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tl071.pdf"
-			(at 251.46 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 251.46 76.2 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "424be32b-6d44-4203-a5d2-85b8418cd758")
-		)
-		(pin "2"
-			(uuid "14a5deda-2f74-499e-b189-2d10651176c6")
-		)
-		(pin "3"
-			(uuid "cc3b7064-a430-4cb3-9076-10b1e5d6d6a9")
-		)
-		(pin "5"
-			(uuid "1338681c-b6f1-4364-af59-6865855efa25")
-		)
-		(pin "6"
-			(uuid "1b2b75f8-339b-4eb0-922c-719f56393394")
-		)
-		(pin "7"
-			(uuid "f3ee944d-f81e-4689-88de-56b24b327ab0")
-		)
-		(pin "4"
-			(uuid "9756b3d3-16ae-4304-8331-00623658e04f")
-		)
-		(pin "8"
-			(uuid "5db670b5-0050-40f1-a7c1-f0e38431de0e")
-		)
-		(instances
-			(project "Lovers Rock"
-				(path "/3f9730e4-9df3-46ea-b8ca-7b3bc73fee8a"
-					(reference "U2")
-					(unit 2)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 78.74 118.11 180)
 		(unit 1)
@@ -8534,6 +8437,103 @@
 				(path "/3f9730e4-9df3-46ea-b8ca-7b3bc73fee8a"
 					(reference "C2")
 					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Amplifier_Operational:TL072")
+		(at 181.61 104.14 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f3fca1aa-0ab3-4765-9403-f2be90b4338a")
+		(property "Reference" "U2"
+			(at 181.61 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TL072"
+			(at 181.61 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_DIP:DIP-8_W7.62mm_Socket"
+			(at 181.61 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tl071.pdf"
+			(at 181.61 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 181.61 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "424be32b-6d44-4203-a5d2-85b8418cd758")
+		)
+		(pin "2"
+			(uuid "14a5deda-2f74-499e-b189-2d10651176c6")
+		)
+		(pin "3"
+			(uuid "cc3b7064-a430-4cb3-9076-10b1e5d6d6a9")
+		)
+		(pin "5"
+			(uuid "49dccd5d-f6a1-471f-8c65-d538e2035880")
+		)
+		(pin "6"
+			(uuid "4d873166-aad5-4486-b86f-c31d99dbe15d")
+		)
+		(pin "7"
+			(uuid "b6897aa0-824b-4de4-bb2f-6a663de1fbc9")
+		)
+		(pin "4"
+			(uuid "9756b3d3-16ae-4304-8331-00623658e04f")
+		)
+		(pin "8"
+			(uuid "5db670b5-0050-40f1-a7c1-f0e38431de0e")
+		)
+		(instances
+			(project "Lovers Rock"
+				(path "/3f9730e4-9df3-46ea-b8ca-7b3bc73fee8a"
+					(reference "U2")
+					(unit 2)
 				)
 			)
 		)
