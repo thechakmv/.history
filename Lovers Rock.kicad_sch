@@ -2019,12 +2019,6 @@
 		(uuid "64f37576-93c3-4166-9c1d-f085b427caab")
 	)
 	(junction
-		(at 153.67 154.94)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7088e511-122e-4841-8fd2-76fa58bd3e08")
-	)
-	(junction
 		(at 95.25 92.71)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2137,12 +2131,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ef715117-7195-4b0c-843f-8349fbceff5f")
-	)
-	(junction
-		(at 135.89 162.56)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f53503d5-c994-495f-bc5c-f5dc8375db7e")
 	)
 	(junction
 		(at 78.74 82.55)
@@ -2568,16 +2556,6 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 162.56) (xy 135.89 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "55428993-9ff3-47e1-97de-5f1d6a9c21ae")
-	)
-	(wire
-		(pts
 			(xy 182.88 66.04) (xy 190.5 66.04)
 		)
 		(stroke
@@ -2975,16 +2953,6 @@
 			(type default)
 		)
 		(uuid "89f34fc8-176a-4c2f-b656-df1b4c3d18f7")
-	)
-	(wire
-		(pts
-			(xy 153.67 154.94) (xy 153.67 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8abbefca-a801-4e70-b08a-065fc0e394b3")
 	)
 	(wire
 		(pts
@@ -3408,16 +3376,6 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 154.94) (xy 153.67 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ddfd3540-daeb-4720-89d1-b60ad7d13e57")
-	)
-	(wire
-		(pts
 			(xy 132.08 91.44) (xy 137.16 91.44)
 		)
 		(stroke
@@ -3794,30 +3752,6 @@
 	)
 	(global_label "Vref"
 		(shape bidirectional)
-		(at 170.18 138.43 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "7a128c51-23f7-4352-946f-aa2b2105f55a")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 170.18 130.6444 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "Vref"
-		(shape bidirectional)
 		(at 132.08 52.07 0)
 		(fields_autoplaced yes)
 		(effects
@@ -3829,30 +3763,6 @@
 		(uuid "8ab1ce3a-f3b7-4647-ad7a-e717b1ae4048")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 139.8656 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "B2out"
-		(shape input)
-		(at 151.13 154.94 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "8f1b6cd2-7c41-4053-8799-cccc4d8e62b3")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 151.13 146.4516 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5069,87 +4979,6 @@
 			(project "Lovers Rock"
 				(path "/3f9730e4-9df3-46ea-b8ca-7b3bc73fee8a"
 					(reference "D5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 170.18 142.24 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "255106c2-ad78-46d9-94cd-76a8385163f4")
-		(property "Reference" "R15"
-			(at 167.64 143.51 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "1M"
-			(at 167.64 140.97 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 168.402 142.24 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 170.18 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 170.18 142.24 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f9fd8671-9311-4b6e-8c09-1d35feda9049")
-		)
-		(pin "2"
-			(uuid "e3fd5a8f-be6c-460c-820e-3a7af9f9e19f")
-		)
-		(instances
-			(project "Lovers Rock"
-				(path "/3f9730e4-9df3-46ea-b8ca-7b3bc73fee8a"
-					(reference "R15")
 					(unit 1)
 				)
 			)
