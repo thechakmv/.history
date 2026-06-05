@@ -1948,6 +1948,12 @@
 		(uuid "4e8b843f-bb5b-48aa-9521-bdf252b428d3")
 	)
 	(junction
+		(at 55.88 21.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4f90af1b-8683-4703-9b0b-a9aaadf59e96")
+	)
+	(junction
 		(at 200.66 59.69)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1958,12 +1964,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "64f37576-93c3-4166-9c1d-f085b427caab")
-	)
-	(junction
-		(at 43.18 21.59)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7795741a-77e4-4f94-91c0-7df26c05b152")
 	)
 	(junction
 		(at 95.25 92.71)
@@ -2595,7 +2595,7 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 21.59) (xy 43.18 21.59)
+			(xy 40.64 21.59) (xy 55.88 21.59)
 		)
 		(stroke
 			(width 0)
@@ -2672,6 +2672,16 @@
 			(type default)
 		)
 		(uuid "6d39dc19-ec06-430c-af36-5df1cfe94c61")
+	)
+	(wire
+		(pts
+			(xy 55.88 21.59) (xy 58.42 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6dbccf49-8720-4f26-9c2a-e0929cbe2a71")
 	)
 	(wire
 		(pts
@@ -2992,16 +3002,6 @@
 			(type default)
 		)
 		(uuid "a499f194-43b3-4a8f-b254-854634cdd5ee")
-	)
-	(wire
-		(pts
-			(xy 45.72 21.59) (xy 58.42 21.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a5af3649-a0f2-4a9f-bfaf-bbcc36d8f8fe")
 	)
 	(wire
 		(pts
@@ -3392,16 +3392,6 @@
 			(type default)
 		)
 		(uuid "f2b81e7c-df34-4721-b4e8-d14a04461c52")
-	)
-	(wire
-		(pts
-			(xy 43.18 21.59) (xy 45.72 21.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f4b06058-80e0-4b07-aca3-56c47efb9690")
 	)
 	(wire
 		(pts
@@ -9572,7 +9562,7 @@
 	)
 	(symbol
 		(lib_id "power:+9V")
-		(at 43.18 21.59 0)
+		(at 55.88 21.59 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9583,7 +9573,7 @@
 		(fields_autoplaced yes)
 		(uuid "e28d25b6-2b94-4c06-956b-dbb3da0ad04e")
 		(property "Reference" "#PWR012"
-			(at 43.18 25.4 0)
+			(at 55.88 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9594,7 +9584,7 @@
 			)
 		)
 		(property "Value" "+9V"
-			(at 43.18 16.51 0)
+			(at 55.88 16.51 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9604,7 +9594,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 43.18 21.59 0)
+			(at 55.88 21.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9615,7 +9605,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 43.18 21.59 0)
+			(at 55.88 21.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9626,7 +9616,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 43.18 21.59 0)
+			(at 55.88 21.59 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
