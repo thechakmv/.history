@@ -3793,6 +3793,104 @@
 		)
 	)
 	(symbol
+		(lib_id "Amplifier_Operational:TL072")
+		(at 194.31 38.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "10f87d1b-0e69-428f-8254-cb37b5d1c329")
+		(property "Reference" "U3"
+			(at 194.31 27.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TL072"
+			(at 194.31 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 194.31 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tl071.pdf"
+			(at 194.31 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Dual Low-Noise JFET-Input Operational Amplifiers, DIP-8/SOIC-8"
+			(at 194.31 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "7"
+			(uuid "710a7ec4-5482-420e-a3b4-328754745164")
+		)
+		(pin "6"
+			(uuid "c5cfadbe-3cd1-423a-87bc-dcb8f5baedf6")
+		)
+		(pin "2"
+			(uuid "728f1a8a-2e97-4b71-a853-5701a5314bd7")
+		)
+		(pin "4"
+			(uuid "deba61b2-c53f-4355-a23b-d4adfaacbde8")
+		)
+		(pin "1"
+			(uuid "0750c60f-a03c-4fca-841f-0a4375300606")
+		)
+		(pin "3"
+			(uuid "f6efcc50-5bf2-4b17-af97-4b33cc16e405")
+		)
+		(pin "8"
+			(uuid "8fe06187-b91e-421a-b06d-c71082a77df6")
+		)
+		(pin "5"
+			(uuid "5948dc9c-b217-4981-8182-fa9bc22fc10a")
+		)
+		(instances
+			(project "Lovers Rock"
+				(path "/3f9730e4-9df3-46ea-b8ca-7b3bc73fee8a"
+					(reference "U3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Potentiometer")
 		(at 140.97 91.44 90)
 		(unit 1)
@@ -4841,6 +4939,104 @@
 				(path "/3f9730e4-9df3-46ea-b8ca-7b3bc73fee8a"
 					(reference "C9")
 					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Amplifier_Operational:TL072")
+		(at 218.44 38.1 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4cc8967c-7333-479b-810a-74611553abe9")
+		(property "Reference" "U3"
+			(at 218.44 27.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TL072"
+			(at 218.44 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 218.44 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tl071.pdf"
+			(at 218.44 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Dual Low-Noise JFET-Input Operational Amplifiers, DIP-8/SOIC-8"
+			(at 218.44 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "7"
+			(uuid "710a7ec4-5482-420e-a3b4-328754745164")
+		)
+		(pin "6"
+			(uuid "c5cfadbe-3cd1-423a-87bc-dcb8f5baedf6")
+		)
+		(pin "2"
+			(uuid "728f1a8a-2e97-4b71-a853-5701a5314bd7")
+		)
+		(pin "4"
+			(uuid "deba61b2-c53f-4355-a23b-d4adfaacbde8")
+		)
+		(pin "1"
+			(uuid "0750c60f-a03c-4fca-841f-0a4375300606")
+		)
+		(pin "3"
+			(uuid "f6efcc50-5bf2-4b17-af97-4b33cc16e405")
+		)
+		(pin "8"
+			(uuid "8fe06187-b91e-421a-b06d-c71082a77df6")
+		)
+		(pin "5"
+			(uuid "5948dc9c-b217-4981-8182-fa9bc22fc10a")
+		)
+		(instances
+			(project "Lovers Rock"
+				(path "/3f9730e4-9df3-46ea-b8ca-7b3bc73fee8a"
+					(reference "U3")
+					(unit 2)
 				)
 			)
 		)
