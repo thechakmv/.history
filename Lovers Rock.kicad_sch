@@ -2002,6 +2002,12 @@
 		(uuid "8ec52917-05e5-463c-869b-b12356807e58")
 	)
 	(junction
+		(at 280.67 69.85)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8ec787a0-0801-4256-a07b-67aeec9686e0")
+	)
+	(junction
 		(at 152.4 39.37)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2102,6 +2108,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ea225254-ee1e-4376-b39b-08b03d066b99")
+	)
+	(junction
+		(at 273.05 54.61)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "eb13e272-5c5c-4453-a5c7-ec23a895f60f")
 	)
 	(junction
 		(at 132.08 81.28)
@@ -2231,6 +2243,16 @@
 	)
 	(wire
 		(pts
+			(xy 273.05 52.07) (xy 273.05 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "175f8ccc-7c27-44ae-b6b1-8c3e1c0f364b")
+	)
+	(wire
+		(pts
 			(xy 33.02 67.31) (xy 39.37 67.31)
 		)
 		(stroke
@@ -2298,6 +2320,16 @@
 			(type default)
 		)
 		(uuid "1f0d8d1d-25d9-4c4e-9eea-c5bd4e257dc8")
+	)
+	(wire
+		(pts
+			(xy 280.67 58.42) (xy 280.67 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1fc68ffc-dc06-4b69-a261-fd63218b2cf5")
 	)
 	(wire
 		(pts
@@ -2528,6 +2560,16 @@
 			(type default)
 		)
 		(uuid "3c47cc6a-eef8-4a87-9f65-376bcb42f265")
+	)
+	(wire
+		(pts
+			(xy 273.05 54.61) (xy 273.05 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ee9643f-7467-4af2-b9d8-ea4d43bdfecc")
 	)
 	(wire
 		(pts
@@ -3228,6 +3270,16 @@
 			(type default)
 		)
 		(uuid "b2bda5b7-a3e4-4c0d-a319-13f8804dd492")
+	)
+	(wire
+		(pts
+			(xy 273.05 58.42) (xy 280.67 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b96ce55d-711d-4c78-a6ba-23f40027aa7b")
 	)
 	(wire
 		(pts
@@ -6708,7 +6760,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 260.35 40.64 180)
+		(at 260.35 40.64 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6719,7 +6771,7 @@
 		(fields_autoplaced yes)
 		(uuid "63eb0189-9f78-43bf-8bbd-22aa87873041")
 		(property "Reference" "#PWR017"
-			(at 260.35 34.29 0)
+			(at 254 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6730,13 +6782,14 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 260.35 35.56 0)
+			(at 261.62 40.6399 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
