@@ -2500,7 +2500,7 @@
 	)
 	(wire
 		(pts
-			(xy 257.81 69.85) (xy 261.62 69.85)
+			(xy 251.46 69.85) (xy 255.27 69.85)
 		)
 		(stroke
 			(width 0)
@@ -2550,7 +2550,7 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 69.85) (xy 250.19 69.85)
+			(xy 242.57 69.85) (xy 243.84 69.85)
 		)
 		(stroke
 			(width 0)
@@ -3150,7 +3150,7 @@
 	)
 	(wire
 		(pts
-			(xy 274.32 69.85) (xy 274.32 74.93)
+			(xy 267.97 69.85) (xy 267.97 74.93)
 		)
 		(stroke
 			(width 0)
@@ -3450,7 +3450,7 @@
 	)
 	(wire
 		(pts
-			(xy 269.24 69.85) (xy 274.32 69.85)
+			(xy 262.89 69.85) (xy 267.97 69.85)
 		)
 		(stroke
 			(width 0)
@@ -3562,7 +3562,7 @@
 	)
 	(global_label "Vref"
 		(shape bidirectional)
-		(at 274.32 82.55 270)
+		(at 267.97 82.55 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3572,7 +3572,7 @@
 		)
 		(uuid "37469f78-a916-4486-8a98-ee02ec5c32d5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 274.32 90.3356 90)
+			(at 267.97 90.3356 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3669,30 +3669,6 @@
 		(uuid "8ab1ce3a-f3b7-4647-ad7a-e717b1ae4048")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 139.8656 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "TwinT"
-		(shape input)
-		(at 248.92 69.85 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "963d70be-74a2-45c3-acaa-e7ed103f41e1")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 248.92 61.8453 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7794,7 +7770,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 274.32 78.74 180)
+		(at 267.97 78.74 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7805,7 +7781,7 @@
 		(fields_autoplaced yes)
 		(uuid "9e18f967-970e-45d5-8daf-7be68bb09a3a")
 		(property "Reference" "C10"
-			(at 278.13 77.47 0)
+			(at 271.78 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7817,7 +7793,7 @@
 			)
 		)
 		(property "Value" "22n"
-			(at 278.13 80.01 0)
+			(at 271.78 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7829,7 +7805,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_THT:C_Disc_D4.7mm_W2.5mm_P5.00mm"
-			(at 273.3548 74.93 0)
+			(at 267.0048 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7840,7 +7816,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 274.32 78.74 0)
+			(at 267.97 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7851,7 +7827,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 274.32 78.74 0)
+			(at 267.97 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9203,7 +9179,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Potentiometer")
-		(at 265.43 69.85 270)
+		(at 259.08 69.85 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9214,7 +9190,7 @@
 		(fields_autoplaced yes)
 		(uuid "d0301907-793a-4f8b-92d0-d267099b70d2")
 		(property "Reference" "RV3"
-			(at 265.43 63.5 90)
+			(at 259.08 63.5 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9224,7 +9200,7 @@
 			)
 		)
 		(property "Value" "0-50K"
-			(at 265.43 66.04 90)
+			(at 259.08 66.04 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9234,7 +9210,7 @@
 			)
 		)
 		(property "Footprint" "Potentiometer_THT:Potentiometer_Bourns_PTV09A-1_Single_Vertical"
-			(at 265.43 69.85 0)
+			(at 259.08 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9245,7 +9221,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 265.43 69.85 0)
+			(at 259.08 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9256,7 +9232,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 265.43 69.85 0)
+			(at 259.08 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9619,7 +9595,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 254 69.85 90)
+		(at 247.65 69.85 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9630,7 +9606,7 @@
 		(fields_autoplaced yes)
 		(uuid "d9cc944e-cd51-402c-bda0-7970fd19e3a8")
 		(property "Reference" "R16"
-			(at 254 63.5 90)
+			(at 247.65 63.5 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9640,7 +9616,7 @@
 			)
 		)
 		(property "Value" "1K"
-			(at 254 66.04 90)
+			(at 247.65 66.04 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9650,7 +9626,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 254 71.628 90)
+			(at 247.65 71.628 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9661,7 +9637,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 254 69.85 0)
+			(at 247.65 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9672,7 +9648,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 254 69.85 0)
+			(at 247.65 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
