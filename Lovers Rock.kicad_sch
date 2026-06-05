@@ -7127,7 +7127,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100"
+		(property "Value" "1Meg"
 			(at 228.6 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
