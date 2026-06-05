@@ -3997,7 +3997,7 @@
 	)
 	(symbol
 		(lib_id "power:+9V")
-		(at 149.86 20.32 0)
+		(at 147.32 20.32 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4008,7 +4008,7 @@
 		(fields_autoplaced yes)
 		(uuid "0452627a-416e-4be6-9921-01f582c27bb4")
 		(property "Reference" "#PWR05"
-			(at 149.86 24.13 0)
+			(at 147.32 24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4019,7 +4019,7 @@
 			)
 		)
 		(property "Value" "+9V"
-			(at 149.86 15.24 0)
+			(at 147.32 15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4029,7 +4029,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 149.86 20.32 0)
+			(at 147.32 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4040,7 +4040,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 149.86 20.32 0)
+			(at 147.32 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4051,7 +4051,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 149.86 20.32 0)
+			(at 147.32 20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4986,7 +4986,7 @@
 	)
 	(symbol
 		(lib_id "Amplifier_Operational:TL072")
-		(at 125.73 29.21 0)
+		(at 160.02 27.94 0)
 		(unit 3)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4997,7 +4997,7 @@
 		(fields_autoplaced yes)
 		(uuid "2ea62506-9fbc-4335-9eb1-9316af6ac0fa")
 		(property "Reference" "U3"
-			(at 124.46 27.9399 0)
+			(at 158.75 26.6699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5008,7 +5008,7 @@
 			)
 		)
 		(property "Value" "TL072"
-			(at 124.46 30.4799 0)
+			(at 158.75 29.2099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5019,7 +5019,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 125.73 29.21 0)
+			(at 160.02 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5030,7 +5030,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tl071.pdf"
-			(at 125.73 29.21 0)
+			(at 160.02 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5041,7 +5041,7 @@
 			)
 		)
 		(property "Description" "Dual Low-Noise JFET-Input Operational Amplifiers, DIP-8/SOIC-8"
-			(at 125.73 29.21 0)
+			(at 160.02 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6580,7 +6580,7 @@
 	)
 	(symbol
 		(lib_id "power:+9V")
-		(at 123.19 21.59 0)
+		(at 157.48 20.32 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6591,7 +6591,7 @@
 		(fields_autoplaced yes)
 		(uuid "6884fe03-791d-48f2-912c-fcd0a01d8e9a")
 		(property "Reference" "#PWR019"
-			(at 123.19 25.4 0)
+			(at 157.48 24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6602,7 +6602,7 @@
 			)
 		)
 		(property "Value" "+9V"
-			(at 123.19 16.51 0)
+			(at 157.48 15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6612,7 +6612,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 123.19 21.59 0)
+			(at 157.48 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6623,7 +6623,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 123.19 21.59 0)
+			(at 157.48 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6634,7 +6634,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 123.19 21.59 0)
+			(at 157.48 20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6814,7 +6814,7 @@
 	)
 	(symbol
 		(lib_id "Amplifier_Operational:TL072")
-		(at 138.43 27.94 0)
+		(at 135.89 27.94 0)
 		(unit 3)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6825,7 +6825,7 @@
 		(fields_autoplaced yes)
 		(uuid "72abb8bd-e02e-428a-b296-96fc97f3b848")
 		(property "Reference" "U1"
-			(at 137.16 26.67 0)
+			(at 134.62 26.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6836,7 +6836,7 @@
 			)
 		)
 		(property "Value" "TL072"
-			(at 137.16 29.21 0)
+			(at 134.62 29.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6847,7 +6847,7 @@
 			)
 		)
 		(property "Footprint" "Package_DIP:DIP-8_W7.62mm_Socket"
-			(at 138.43 27.94 0)
+			(at 135.89 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6858,7 +6858,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tl071.pdf"
-			(at 138.43 27.94 0)
+			(at 135.89 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6869,7 +6869,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 138.43 27.94 0)
+			(at 135.89 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7014,7 +7014,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 149.86 35.56 0)
+		(at 147.32 35.56 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7025,7 +7025,7 @@
 		(fields_autoplaced yes)
 		(uuid "7e3e2922-763e-4950-b616-0b2491af764b")
 		(property "Reference" "#PWR07"
-			(at 149.86 41.91 0)
+			(at 147.32 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7036,7 +7036,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 149.86 40.64 0)
+			(at 147.32 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7046,7 +7046,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 149.86 35.56 0)
+			(at 147.32 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7057,7 +7057,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 149.86 35.56 0)
+			(at 147.32 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7068,7 +7068,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 149.86 35.56 0)
+			(at 147.32 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7091,7 +7091,7 @@
 	)
 	(symbol
 		(lib_id "power:+9V")
-		(at 135.89 20.32 0)
+		(at 133.35 20.32 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7102,7 +7102,7 @@
 		(fields_autoplaced yes)
 		(uuid "81a4b80c-8ce8-4ba8-b7ce-de9cf3806e7c")
 		(property "Reference" "#PWR03"
-			(at 135.89 24.13 0)
+			(at 133.35 24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7113,7 +7113,7 @@
 			)
 		)
 		(property "Value" "+9V"
-			(at 135.89 15.24 0)
+			(at 133.35 15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7123,7 +7123,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 135.89 20.32 0)
+			(at 133.35 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7134,7 +7134,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 135.89 20.32 0)
+			(at 133.35 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7145,7 +7145,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 135.89 20.32 0)
+			(at 133.35 20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7248,7 +7248,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 123.19 36.83 0)
+		(at 157.48 35.56 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7259,7 +7259,7 @@
 		(fields_autoplaced yes)
 		(uuid "8518d8d7-a99b-421e-9199-361572a3f622")
 		(property "Reference" "#PWR018"
-			(at 123.19 43.18 0)
+			(at 157.48 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7270,7 +7270,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 123.19 41.91 0)
+			(at 157.48 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7280,7 +7280,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 123.19 36.83 0)
+			(at 157.48 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7291,7 +7291,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 123.19 36.83 0)
+			(at 157.48 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7302,7 +7302,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 123.19 36.83 0)
+			(at 157.48 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8747,7 +8747,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 135.89 35.56 0)
+		(at 133.35 35.56 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8758,7 +8758,7 @@
 		(fields_autoplaced yes)
 		(uuid "c502dc54-429c-4ab7-bdd7-d7108ad3a477")
 		(property "Reference" "#PWR06"
-			(at 135.89 41.91 0)
+			(at 133.35 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8769,7 +8769,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 135.89 40.64 0)
+			(at 133.35 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8779,7 +8779,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 135.89 35.56 0)
+			(at 133.35 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8790,7 +8790,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 135.89 35.56 0)
+			(at 133.35 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8801,7 +8801,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 135.89 35.56 0)
+			(at 133.35 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8906,7 +8906,7 @@
 	)
 	(symbol
 		(lib_id "Amplifier_Operational:TL072")
-		(at 152.4 27.94 0)
+		(at 149.86 27.94 0)
 		(unit 3)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8917,7 +8917,7 @@
 		(fields_autoplaced yes)
 		(uuid "d10778ea-5160-4473-8e32-effb19bd23a1")
 		(property "Reference" "U2"
-			(at 151.13 26.67 0)
+			(at 148.59 26.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8928,7 +8928,7 @@
 			)
 		)
 		(property "Value" "TL072"
-			(at 151.13 29.21 0)
+			(at 148.59 29.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8939,7 +8939,7 @@
 			)
 		)
 		(property "Footprint" "Package_DIP:DIP-8_W7.62mm_Socket"
-			(at 152.4 27.94 0)
+			(at 149.86 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8950,7 +8950,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tl071.pdf"
-			(at 152.4 27.94 0)
+			(at 149.86 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8961,7 +8961,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 152.4 27.94 0)
+			(at 149.86 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
