@@ -2341,6 +2341,16 @@
 	)
 	(wire
 		(pts
+			(xy 137.16 20.32) (xy 137.16 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f33cbda-56a0-43cc-aa72-1d67c85adcb7")
+	)
+	(wire
+		(pts
 			(xy 190.5 52.07) (xy 190.5 34.29)
 		)
 		(stroke
@@ -3261,6 +3271,16 @@
 	)
 	(wire
 		(pts
+			(xy 147.32 20.32) (xy 147.32 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd2b805f-22a8-4484-a79d-c096f729737a")
+	)
+	(wire
+		(pts
 			(xy 78.74 121.92) (xy 78.74 124.46)
 		)
 		(stroke
@@ -4013,7 +4033,7 @@
 	)
 	(symbol
 		(lib_id "power:+9V")
-		(at 137.16 22.86 0)
+		(at 137.16 20.32 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4024,7 +4044,7 @@
 		(fields_autoplaced yes)
 		(uuid "0452627a-416e-4be6-9921-01f582c27bb4")
 		(property "Reference" "#PWR05"
-			(at 137.16 26.67 0)
+			(at 137.16 24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4035,7 +4055,7 @@
 			)
 		)
 		(property "Value" "+9V"
-			(at 137.16 17.78 0)
+			(at 137.16 15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4045,7 +4065,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 137.16 22.86 0)
+			(at 137.16 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4056,7 +4076,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 137.16 22.86 0)
+			(at 137.16 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4067,7 +4087,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 137.16 22.86 0)
+			(at 137.16 20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6596,7 +6616,7 @@
 	)
 	(symbol
 		(lib_id "power:+9V")
-		(at 147.32 22.86 0)
+		(at 147.32 20.32 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6607,7 +6627,7 @@
 		(fields_autoplaced yes)
 		(uuid "6884fe03-791d-48f2-912c-fcd0a01d8e9a")
 		(property "Reference" "#PWR019"
-			(at 147.32 26.67 0)
+			(at 147.32 24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6618,7 +6638,7 @@
 			)
 		)
 		(property "Value" "+9V"
-			(at 147.32 17.78 0)
+			(at 147.32 15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6628,7 +6648,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 147.32 22.86 0)
+			(at 147.32 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6639,7 +6659,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 147.32 22.86 0)
+			(at 147.32 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6650,7 +6670,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 147.32 22.86 0)
+			(at 147.32 20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
