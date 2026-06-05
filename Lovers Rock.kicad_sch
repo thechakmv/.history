@@ -1966,6 +1966,12 @@
 		(uuid "7795741a-77e4-4f94-91c0-7df26c05b152")
 	)
 	(junction
+		(at 127 22.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7fd46c86-9ee3-4909-9c17-d4fd9aa55812")
+	)
+	(junction
 		(at 95.25 92.71)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3019,6 +3025,16 @@
 	)
 	(wire
 		(pts
+			(xy 127 22.86) (xy 139.7 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5af3649-a0f2-4a9f-bfaf-bbcc36d8f8fe")
+	)
+	(wire
+		(pts
 			(xy 33.02 64.77) (xy 33.02 67.31)
 		)
 		(stroke
@@ -3059,7 +3075,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 29.21) (xy 139.7 31.75)
+			(xy 139.7 30.48) (xy 139.7 33.02)
 		)
 		(stroke
 			(width 0)
@@ -3920,7 +3936,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 139.7 35.56 180)
+		(at 139.7 36.83 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3931,7 +3947,7 @@
 		(fields_autoplaced yes)
 		(uuid "037dab30-16bc-49a1-9f1a-f0dc51cd0d2b")
 		(property "Reference" "R27"
-			(at 142.24 34.29 0)
+			(at 142.24 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3942,7 +3958,7 @@
 			)
 		)
 		(property "Value" "1M"
-			(at 142.24 36.83 0)
+			(at 142.24 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3953,7 +3969,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 141.478 35.56 90)
+			(at 141.478 36.83 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3964,7 +3980,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 139.7 35.56 0)
+			(at 139.7 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3975,7 +3991,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 139.7 35.56 0)
+			(at 139.7 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5906,7 +5922,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 139.7 25.4 180)
+		(at 139.7 26.67 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5917,7 +5933,7 @@
 		(fields_autoplaced yes)
 		(uuid "53a5fb56-03c1-46b9-be41-05922e52c479")
 		(property "Reference" "R26"
-			(at 142.24 24.13 0)
+			(at 142.24 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5928,7 +5944,7 @@
 			)
 		)
 		(property "Value" "1M"
-			(at 142.24 26.67 0)
+			(at 142.24 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5939,7 +5955,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 141.478 25.4 90)
+			(at 141.478 26.67 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5950,7 +5966,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 139.7 25.4 0)
+			(at 139.7 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5961,7 +5977,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 139.7 25.4 0)
+			(at 139.7 26.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7338,7 +7354,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "825c086b-ebfc-4716-88ce-d8ac06e57f72")
 		(property "Reference" "C14"
 			(at 130.81 27.94 0)
@@ -7352,7 +7367,7 @@
 			)
 		)
 		(property "Value" "100uF"
-			(at 130.81 30.48 0)
+			(at 130.81 31.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7900,7 +7915,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 139.7 39.37 0)
+		(at 139.7 40.64 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7911,7 +7926,7 @@
 		(fields_autoplaced yes)
 		(uuid "a6bb76c4-79ea-4945-b10c-22495a86fa19")
 		(property "Reference" "#PWR020"
-			(at 139.7 45.72 0)
+			(at 139.7 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7922,7 +7937,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 139.7 44.45 0)
+			(at 139.7 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7932,7 +7947,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 139.7 39.37 0)
+			(at 139.7 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7943,7 +7958,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 139.7 39.37 0)
+			(at 139.7 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7954,7 +7969,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 139.7 39.37 0)
+			(at 139.7 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
