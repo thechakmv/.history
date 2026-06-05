@@ -4983,7 +4983,7 @@
 	)
 	(symbol
 		(lib_id "Amplifier_Operational:TL072")
-		(at 218.44 38.1 0)
+		(at 214.63 151.13 0)
 		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4994,7 +4994,7 @@
 		(fields_autoplaced yes)
 		(uuid "4cc8967c-7333-479b-810a-74611553abe9")
 		(property "Reference" "U3"
-			(at 218.44 27.94 0)
+			(at 214.63 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5004,7 +5004,7 @@
 			)
 		)
 		(property "Value" "TL072"
-			(at 218.44 30.48 0)
+			(at 214.63 143.51 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5014,7 +5014,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 218.44 38.1 0)
+			(at 214.63 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5025,7 +5025,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tl071.pdf"
-			(at 218.44 38.1 0)
+			(at 214.63 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5036,7 +5036,7 @@
 			)
 		)
 		(property "Description" "Dual Low-Noise JFET-Input Operational Amplifiers, DIP-8/SOIC-8"
-			(at 218.44 38.1 0)
+			(at 214.63 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
