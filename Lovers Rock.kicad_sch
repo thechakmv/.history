@@ -2008,12 +2008,6 @@
 		(uuid "a0369025-de18-44b9-8eac-fc8dd232ac5e")
 	)
 	(junction
-		(at 127 34.29)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a42b3897-fdca-4bab-9a39-88b23d513829")
-	)
-	(junction
 		(at 214.63 72.39)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2425,6 +2419,16 @@
 	)
 	(wire
 		(pts
+			(xy 127 30.48) (xy 127 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43b4fc26-3dfc-46d0-a8eb-af30804bebbc")
+	)
+	(wire
+		(pts
 			(xy 176.53 97.79) (xy 184.15 97.79)
 		)
 		(stroke
@@ -2705,7 +2709,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 31.75) (xy 127 34.29)
+			(xy 121.92 22.86) (xy 118.11 30.48)
 		)
 		(stroke
 			(width 0)
@@ -2962,16 +2966,6 @@
 			(type default)
 		)
 		(uuid "98d6747f-a449-4659-943b-bafcb832df09")
-	)
-	(wire
-		(pts
-			(xy 127 22.86) (xy 127 24.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9a46027d-275d-401e-99ec-31881c0091e0")
 	)
 	(wire
 		(pts
@@ -3342,6 +3336,16 @@
 			(type default)
 		)
 		(uuid "e3a2a4e2-bb6a-4f43-a549-a34160956a5a")
+	)
+	(wire
+		(pts
+			(xy 118.11 30.48) (xy 127 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3ea97f2-db6a-4858-a350-1e5fc9b77ba0")
 	)
 	(wire
 		(pts
@@ -4738,7 +4742,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N5817")
-		(at 127 27.94 90)
+		(at 118.11 22.86 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4749,29 +4753,27 @@
 		(fields_autoplaced yes)
 		(uuid "22532780-b51c-48a6-b020-a0d9da0920ba")
 		(property "Reference" "D5"
-			(at 129.54 26.9875 90)
+			(at 118.4275 16.51 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
 		(property "Value" "1N5817"
-			(at 129.54 29.5275 90)
+			(at 118.4275 19.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal"
-			(at 131.445 27.94 0)
+			(at 118.11 18.415 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4782,7 +4784,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.vishay.com/docs/88525/1n5817.pdf"
-			(at 127 27.94 0)
+			(at 118.11 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4793,7 +4795,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 127 27.94 0)
+			(at 118.11 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
