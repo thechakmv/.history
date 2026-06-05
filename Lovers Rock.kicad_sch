@@ -9819,7 +9819,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 179.07 82.55 180)
+		(at 179.07 83.82 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9830,7 +9830,7 @@
 		(fields_autoplaced yes)
 		(uuid "eb26414b-c6ca-4cbb-93b7-387adf1cd215")
 		(property "Reference" "C19"
-			(at 182.88 81.2799 0)
+			(at 182.88 82.5499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9841,7 +9841,7 @@
 			)
 		)
 		(property "Value" "47nF"
-			(at 182.88 83.8199 0)
+			(at 182.88 85.0899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9852,7 +9852,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_THT:CP_Radial_D7.5mm_P2.50mm"
-			(at 178.1048 78.74 0)
+			(at 178.1048 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9863,7 +9863,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 179.07 82.55 0)
+			(at 179.07 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9874,7 +9874,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 179.07 82.55 0)
+			(at 179.07 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
