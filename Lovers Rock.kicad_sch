@@ -3090,7 +3090,7 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 181.61) (xy 172.72 181.61)
+			(xy 280.67 90.17) (xy 281.94 90.17)
 		)
 		(stroke
 			(width 0)
@@ -4484,7 +4484,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Audio:NMJ6HFD2")
-		(at 166.37 186.69 0)
+		(at 275.59 95.25 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -4495,7 +4495,7 @@
 		(dnp no)
 		(uuid "1a127b5d-945c-4cd8-8710-f48da6620c19")
 		(property "Reference" "J2"
-			(at 158.75 184.15 0)
+			(at 267.97 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4506,7 +4506,7 @@
 			)
 		)
 		(property "Value" "NMJ6HFD2"
-			(at 158.75 186.69 0)
+			(at 267.97 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4517,7 +4517,7 @@
 			)
 		)
 		(property "Footprint" "Connector_Audio:Jack_6.35mm_Neutrik_NMJ6HFD2_Horizontal"
-			(at 166.37 186.69 0)
+			(at 275.59 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4528,7 +4528,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.neutrik.com/en/product/nmj6hfd2"
-			(at 166.37 186.69 0)
+			(at 275.59 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4539,7 +4539,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 166.37 186.69 0)
+			(at 275.59 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6229,7 +6229,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 171.45 191.77 0)
+		(at 280.67 100.33 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6240,7 +6240,7 @@
 		(fields_autoplaced yes)
 		(uuid "63eb0189-9f78-43bf-8bbd-22aa87873041")
 		(property "Reference" "#PWR017"
-			(at 171.45 198.12 0)
+			(at 280.67 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6251,7 +6251,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 171.45 196.85 0)
+			(at 280.67 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6261,7 +6261,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 171.45 191.77 0)
+			(at 280.67 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6272,7 +6272,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 171.45 191.77 0)
+			(at 280.67 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6283,7 +6283,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 171.45 191.77 0)
+			(at 280.67 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
