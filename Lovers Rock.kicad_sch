@@ -2558,16 +2558,6 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 55.88) (xy 231.14 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "555d33f9-cd4a-4ba1-a8b2-b8f13b287ff0")
-	)
-	(wire
-		(pts
 			(xy 182.88 66.04) (xy 190.5 66.04)
 		)
 		(stroke
@@ -3088,16 +3078,6 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 55.88) (xy 241.3 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a1851697-19b3-4c35-9b85-eae93fe8f06d")
-	)
-	(wire
-		(pts
 			(xy 194.31 39.37) (xy 194.31 43.18)
 		)
 		(stroke
@@ -3155,16 +3135,6 @@
 			(type default)
 		)
 		(uuid "ab15f6ca-ee77-4281-8a56-7e31ad071c66")
-	)
-	(wire
-		(pts
-			(xy 241.3 55.88) (xy 241.3 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "abb08f4e-bfe4-446d-99df-313f8b4f5996")
 	)
 	(wire
 		(pts
@@ -7030,7 +7000,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 234.95 55.88 270)
+		(at 234.95 55.88 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7041,27 +7011,29 @@
 		(fields_autoplaced yes)
 		(uuid "6d40faaa-d945-41f0-8364-0d374e88e1ad")
 		(property "Reference" "R24"
-			(at 234.95 49.53 90)
+			(at 237.49 54.6099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "100"
-			(at 234.95 52.07 90)
+			(at 237.49 57.1499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 234.95 54.102 90)
+			(at 233.172 55.88 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
