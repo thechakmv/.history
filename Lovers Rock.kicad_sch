@@ -1966,6 +1966,12 @@
 		(uuid "5440357e-3596-451b-9658-d098c7d87486")
 	)
 	(junction
+		(at 137.16 39.37)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "60adff4d-c1e4-41aa-9142-011f71d346d2")
+	)
+	(junction
 		(at 33.02 67.31)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1988,6 +1994,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8ec52917-05e5-463c-869b-b12356807e58")
+	)
+	(junction
+		(at 152.4 39.37)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "90d09abb-a050-43c4-b357-15e0b9c29ede")
 	)
 	(junction
 		(at 200.66 43.18)
@@ -2493,7 +2505,7 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 40.64) (xy 137.16 38.1)
+			(xy 137.16 40.64) (xy 137.16 39.37)
 		)
 		(stroke
 			(width 0)
@@ -3023,6 +3035,16 @@
 	)
 	(wire
 		(pts
+			(xy 152.4 39.37) (xy 152.4 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97e844d9-e040-4ee5-bc5c-6685202a997e")
+	)
+	(wire
+		(pts
 			(xy 212.09 72.39) (xy 212.09 74.93)
 		)
 		(stroke
@@ -3393,6 +3415,16 @@
 	)
 	(wire
 		(pts
+			(xy 137.16 39.37) (xy 137.16 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dea8b424-5a6e-4b7b-82c7-c7be11702f3e")
+	)
+	(wire
+		(pts
 			(xy 132.08 91.44) (xy 137.16 91.44)
 		)
 		(stroke
@@ -3493,7 +3525,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 40.64) (xy 152.4 38.1)
+			(xy 152.4 40.64) (xy 152.4 39.37)
 		)
 		(stroke
 			(width 0)
@@ -8046,6 +8078,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 144.78 39.37 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "89f39f68-12ab-492e-a8eb-c58b7a71b417")
+		(property "Reference" "#PWR022"
+			(at 144.78 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 144.78 44.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 144.78 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 144.78 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 144.78 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "065dd8d1-b64b-414e-a55d-0a4a34d2d02e")
+		)
+		(instances
+			(project "Lovers Rock"
+				(path "/3f9730e4-9df3-46ea-b8ca-7b3bc73fee8a"
+					(reference "#PWR022")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector_Audio:NMJ6HFD2")
 		(at 25.4 99.06 180)
 		(unit 1)
@@ -8213,6 +8322,85 @@
 			(project "Lovers Rock"
 				(path "/3f9730e4-9df3-46ea-b8ca-7b3bc73fee8a"
 					(reference "R21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 148.59 39.37 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9c105326-0f8b-4d75-8c57-2f0441317259")
+		(property "Reference" "C20"
+			(at 148.59 31.75 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 148.59 34.29 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm"
+			(at 152.4 38.4048 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 148.59 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 148.59 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4aae8b2e-0304-4e71-a65f-b2e7aafc4e11")
+		)
+		(pin "2"
+			(uuid "8a3a0aa6-bb99-48a2-979d-553c7cd3889f")
+		)
+		(instances
+			(project "Lovers Rock"
+				(path "/3f9730e4-9df3-46ea-b8ca-7b3bc73fee8a"
+					(reference "C20")
 					(unit 1)
 				)
 			)
