@@ -5748,7 +5748,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10K"
+		(property "Value" "1000"
 			(at 203.2 57.1499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8847,7 +8847,7 @@
 				)
 			)
 		)
-		(property "Value" "10K"
+		(property "Value" "1Meg"
 			(at 184.15 30.48 90)
 			(show_name no)
 			(do_not_autoplace no)
