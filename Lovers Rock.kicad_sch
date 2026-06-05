@@ -2583,6 +2583,16 @@
 	)
 	(wire
 		(pts
+			(xy 33.02 54.61) (xy 33.02 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4894b168-6a08-4760-be48-08ae5a44cc34")
+	)
+	(wire
+		(pts
 			(xy 176.53 97.79) (xy 184.15 97.79)
 		)
 		(stroke
@@ -3696,6 +3706,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "Vref"
+		(shape bidirectional)
+		(at 33.02 54.61 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "32cd36a5-71fd-459c-ab37-474bbf6f961a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 33.02 46.8244 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
