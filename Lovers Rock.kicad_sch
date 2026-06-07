@@ -11215,7 +11215,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x01_Socket"
+		(property "Value" "3pdt1 pcb output"
 			(at 115.57 75.5649 90)
 			(show_name no)
 			(do_not_autoplace no)
