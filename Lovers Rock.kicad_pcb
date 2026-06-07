@@ -8287,7 +8287,7 @@
 		(at 120.5 83)
 		(descr "Through hole straight socket strip, 1x01, 2.00mm pitch, single row (from Kicad 4.0.7), script generated")
 		(tags "Through hole socket strip THT 1x01 2.00mm single row")
-		(property "Reference" "J4"
+		(property "Reference" "S1"
 			(at 0 -2.5 0)
 			(layer "F.SilkS")
 			(uuid "4f2ea7c0-4eca-4d35-afa7-cdb26435e7fb")
@@ -8332,10 +8332,9 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "connector/pin_header_socket"
+		(property "KiLib_Generator" "4"
 			(at 0 0 0)
 			(layer "F.SilkS")
-			(hide yes)
 			(uuid "16670f65-1b60-4126-8ecf-166b4c85fad5")
 			(effects
 				(font
@@ -13222,7 +13221,7 @@
 	(footprint "Connector_PinSocket_2.00mm:PinSocket_1x01_P2.00mm_Vertical"
 		(layer "F.Cu")
 		(uuid "a669c9b5-08d9-4276-bd7c-8f81b9b2bbe2")
-		(at 133 83.5)
+		(at 134 83.5)
 		(descr "Through hole straight socket strip, 1x01, 2.00mm pitch, single row (from Kicad 4.0.7), script generated")
 		(tags "Through hole socket strip THT 1x01 2.00mm single row")
 		(property "Reference" "S1 pcb in"
