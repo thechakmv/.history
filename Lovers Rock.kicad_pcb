@@ -21358,6 +21358,22 @@
 		(net "Net-(J4-Pin_1)")
 		(uuid "b26b9cbe-78e9-41e3-880a-c266d6867e67")
 	)
+	(via
+		(at 121 93)
+		(size 0.9)
+		(drill 0.4)
+		(layers "F.Cu" "B.Cu")
+		(net "")
+		(uuid "bd555b92-66bf-48b9-bdb9-a591d2361551")
+	)
+	(via
+		(at 124 88.5)
+		(size 0.9)
+		(drill 0.4)
+		(layers "F.Cu" "B.Cu")
+		(net "")
+		(uuid "fa0992d8-dd24-4898-ab20-f1aa10ab4ad0")
+	)
 	(segment
 		(start 158 93.476126)
 		(end 157.984652 93.491474)
