@@ -5625,28 +5625,28 @@
 			)
 		)
 		(pin "7"
-			(uuid "710a7ec4-5482-420e-a3b4-328754745164")
+			(uuid "710a7ec4-5482-420e-a3b4-328754745165")
 		)
 		(pin "6"
-			(uuid "c5cfadbe-3cd1-423a-87bc-dcb8f5baedf6")
+			(uuid "c5cfadbe-3cd1-423a-87bc-dcb8f5baedf7")
 		)
 		(pin "2"
-			(uuid "728f1a8a-2e97-4b71-a853-5701a5314bd7")
+			(uuid "728f1a8a-2e97-4b71-a853-5701a5314bd8")
 		)
 		(pin "4"
-			(uuid "deba61b2-c53f-4355-a23b-d4adfaacbde8")
+			(uuid "deba61b2-c53f-4355-a23b-d4adfaacbde9")
 		)
 		(pin "1"
-			(uuid "0750c60f-a03c-4fca-841f-0a4375300606")
+			(uuid "0750c60f-a03c-4fca-841f-0a4375300607")
 		)
 		(pin "3"
-			(uuid "f6efcc50-5bf2-4b17-af97-4b33cc16e405")
+			(uuid "f6efcc50-5bf2-4b17-af97-4b33cc16e406")
 		)
 		(pin "8"
-			(uuid "8fe06187-b91e-421a-b06d-c71082a77df6")
+			(uuid "8fe06187-b91e-421a-b06d-c71082a77df7")
 		)
 		(pin "5"
-			(uuid "5948dc9c-b217-4981-8182-fa9bc22fc10a")
+			(uuid "5948dc9c-b217-4981-8182-fa9bc22fc10b")
 		)
 		(instances
 			(project "Lovers Rock"
@@ -6357,28 +6357,28 @@
 			)
 		)
 		(pin "7"
-			(uuid "710a7ec4-5482-420e-a3b4-328754745164")
+			(uuid "710a7ec4-5482-420e-a3b4-328754745166")
 		)
 		(pin "6"
-			(uuid "c5cfadbe-3cd1-423a-87bc-dcb8f5baedf6")
+			(uuid "c5cfadbe-3cd1-423a-87bc-dcb8f5baedf8")
 		)
 		(pin "2"
-			(uuid "728f1a8a-2e97-4b71-a853-5701a5314bd7")
+			(uuid "728f1a8a-2e97-4b71-a853-5701a5314bd9")
 		)
 		(pin "4"
-			(uuid "deba61b2-c53f-4355-a23b-d4adfaacbde8")
+			(uuid "deba61b2-c53f-4355-a23b-d4adfaacbdea")
 		)
 		(pin "1"
-			(uuid "0750c60f-a03c-4fca-841f-0a4375300606")
+			(uuid "0750c60f-a03c-4fca-841f-0a4375300608")
 		)
 		(pin "3"
-			(uuid "f6efcc50-5bf2-4b17-af97-4b33cc16e405")
+			(uuid "f6efcc50-5bf2-4b17-af97-4b33cc16e407")
 		)
 		(pin "8"
-			(uuid "8fe06187-b91e-421a-b06d-c71082a77df6")
+			(uuid "8fe06187-b91e-421a-b06d-c71082a77df8")
 		)
 		(pin "5"
-			(uuid "5948dc9c-b217-4981-8182-fa9bc22fc10a")
+			(uuid "5948dc9c-b217-4981-8182-fa9bc22fc10c")
 		)
 		(instances
 			(project "Lovers Rock"
