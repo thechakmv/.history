@@ -11202,7 +11202,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "a5a7b09d-e6ea-4d2e-87ad-1f25e9bbad3c")
 		(property "Reference" "J7"
 			(at 115.57 73.0249 90)
@@ -11216,7 +11215,7 @@
 			)
 		)
 		(property "Value" "3pdt1 pcb output"
-			(at 115.57 75.5649 90)
+			(at 98.044 75.946 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
