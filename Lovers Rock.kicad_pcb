@@ -8979,7 +8979,7 @@
 		(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
 		(tags "C Disc series Radial pin pitch 5.00mm diameter 5mm width 2.5mm Capacitor")
 		(property "Reference" "C5"
-			(at -1.858956 0.057012 270)
+			(at 3.965447 2.342447 0)
 			(layer "F.SilkS")
 			(uuid "5453d218-2318-45da-a9cb-83df3f765b60")
 			(effects
@@ -19879,7 +19879,7 @@
 	(footprint "Connector_PinSocket_2.00mm:PinSocket_1x01_P2.00mm_Vertical"
 		(layer "F.Cu")
 		(uuid "fac186f7-0eea-4692-ab37-947e5644ba1e")
-		(at 138 112.5)
+		(at 152.5 112)
 		(descr "Through hole straight socket strip, 1x01, 2.00mm pitch, single row (from Kicad 4.0.7), script generated")
 		(tags "Through hole socket strip THT 1x01 2.00mm single row")
 		(property "Reference" "S2"
