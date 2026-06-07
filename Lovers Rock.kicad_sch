@@ -12005,7 +12005,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "3pdt1 output"
+		(property "Value" "3pdt2 input"
 			(at 117.602 60.452 90)
 			(show_name no)
 			(do_not_autoplace no)
