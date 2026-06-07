@@ -11089,13 +11089,13 @@
 	(footprint "Package_DIP:DIP-8_W7.62mm_Socket"
 		(layer "F.Cu")
 		(uuid "977f37bc-097e-4b4c-8214-c6bd9873dbf3")
-		(at 194.5 106 180)
+		(at 195 106 180)
 		(descr "8-lead though-hole mounted DIP package, row spacing 7.62mm (300 mils), Socket")
 		(tags "THT DIP DIL PDIP 2.54mm 7.62mm 300mil Socket")
 		(property "Reference" "U3"
 			(at -2.523554 0.015743 0)
 			(layer "F.SilkS")
-			(uuid "485a1719-2338-4005-8a18-1ef39d26fbe2")
+			(uuid "866dc89c-987f-4907-b954-20eed3569896")
 			(effects
 				(font
 					(size 1 1)
@@ -11107,7 +11107,7 @@
 			(at 3.81 9.95 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "36c03400-b66b-41fd-813e-b59a22b5ea82")
+			(uuid "16f1132d-769d-4a87-8832-4a3b9798bf69")
 			(effects
 				(font
 					(size 1 1)
@@ -11119,7 +11119,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2826a5fe-0005-49bc-ad7e-6eb46065563c")
+			(uuid "0bd052c2-42ea-404f-8ab6-03a7245d01b7")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11130,7 +11130,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2dcb65b7-f6be-4804-8ac4-2a50b0d85e2c")
+			(uuid "5855a843-7364-46d7-bd0e-750713de9886")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11325,7 +11325,7 @@
 			)
 		)
 		(point
-			(at 190.69 102.19)
+			(at 191.19 102.19)
 			(size 1.27)
 			(layer "F.Fab")
 			(uuid "df5dd1d7-2473-45bd-951b-9d192fa0af36")
@@ -22458,6 +22458,14 @@
 		(layer "F.Cu")
 		(net "+9V")
 		(uuid "0a68c7c3-7958-462e-b1f8-c52435ef15d3")
+	)
+	(segment
+		(start 195.387121 98.513751)
+		(end 195.387121 95.396436)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "+9V")
+		(uuid "0d2b4e6a-075c-43fd-8040-2cdffc61edfc")
 	)
 	(segment
 		(start 180.09211 114.09211)
