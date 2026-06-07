@@ -2088,12 +2088,6 @@
 		(uuid "17bebaf6-9726-4ed9-bdf2-c3807a758aca")
 	)
 	(junction
-		(at 212.09 74.93)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "180b2291-fa07-44e3-8884-df35a6d9589f")
-	)
-	(junction
 		(at 184.15 78.74)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -12147,85 +12141,6 @@
 			(project "Lovers Rock"
 				(path "/3f9730e4-9df3-46ea-b8ca-7b3bc73fee8a"
 					(reference "R5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x01_Socket")
-		(at 212.09 80.01 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b1a32cf1-e11e-4a64-b0dc-e6707e52ed66")
-		(property "Reference" "J9"
-			(at 213.36 78.1049 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "3pdt2 pcb output"
-			(at 213.36 80.6449 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 212.09 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 212.09 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 212.09 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "39fad2ba-da30-4a29-b696-c689f229c444")
-		)
-		(instances
-			(project "Lovers Rock"
-				(path "/3f9730e4-9df3-46ea-b8ca-7b3bc73fee8a"
-					(reference "J9")
 					(unit 1)
 				)
 			)
