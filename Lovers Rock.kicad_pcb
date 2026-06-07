@@ -21375,14 +21375,6 @@
 		(uuid "bb789e5d-8da4-44d0-a177-266973dc0e6c")
 	)
 	(segment
-		(start 163.5 93.5)
-		(end 167 93.5)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "Net-(C15-Pad1)")
-		(uuid "47487a72-7966-4fbe-a68f-cb5db1f8d5bd")
-	)
-	(segment
 		(start 158 93.476126)
 		(end 157.984652 93.491474)
 		(width 0.25)
