@@ -8538,7 +8538,7 @@
 	(footprint "Connector_PinSocket_2.00mm:PinSocket_1x01_P2.00mm_Vertical"
 		(layer "F.Cu")
 		(uuid "6d157c72-dc02-48a3-9ab8-ecdf1f8d3d30")
-		(at 133 82.5)
+		(at 129 84)
 		(descr "Through hole straight socket strip, 1x01, 2.00mm pitch, single row (from Kicad 4.0.7), script generated")
 		(tags "Through hole socket strip THT 1x01 2.00mm single row")
 		(property "Reference" "J4"
@@ -13479,7 +13479,7 @@
 	(footprint "Connector_PinSocket_2.00mm:PinSocket_1x01_P2.00mm_Vertical"
 		(layer "F.Cu")
 		(uuid "a669c9b5-08d9-4276-bd7c-8f81b9b2bbe2")
-		(at 133 85.5)
+		(at 133 84)
 		(descr "Through hole straight socket strip, 1x01, 2.00mm pitch, single row (from Kicad 4.0.7), script generated")
 		(tags "Through hole socket strip THT 1x01 2.00mm single row")
 		(property "Reference" "J6"
@@ -21738,22 +21738,6 @@
 		(layer "F.Cu")
 		(net "Dout")
 		(uuid "d365227e-f8e5-466a-b620-6c37c5cdce39")
-	)
-	(segment
-		(start 133 86)
-		(end 133.12 86.12)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "Net-(J6-Pin_1)")
-		(uuid "50a202a5-1224-4a6e-ad5b-4fef571d4b0c")
-	)
-	(segment
-		(start 133 85.5)
-		(end 133 86)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "Net-(J6-Pin_1)")
-		(uuid "c2f65aaa-2843-4a27-a6ff-db88de6a2f50")
 	)
 	(segment
 		(start 152.5 114.635025)
