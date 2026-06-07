@@ -21431,14 +21431,6 @@
 		(uuid "a324471a-4ba9-4c7c-948b-13096d1af012")
 	)
 	(segment
-		(start 163.5 98.5)
-		(end 161.62 98.5)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "Net-(U2B-+)")
-		(uuid "c8edeba9-8ddf-42e8-ba7b-76b7d4b823c5")
-	)
-	(segment
 		(start 134 112.015861)
 		(end 133.998107 112.013968)
 		(width 0.25)
