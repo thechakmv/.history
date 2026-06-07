@@ -7604,6 +7604,7 @@
 		(property "Reference" "J4"
 			(at 0 -2.5 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "4f2ea7c0-4eca-4d35-afa7-cdb26435e7fb")
 			(effects
 				(font
@@ -17532,6 +17533,7 @@
 		(property "Reference" "J18"
 			(at 0 -2.5 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "fac11455-9c2b-4cee-8564-2b2dd72b6d4a")
 			(effects
 				(font
@@ -21420,6 +21422,18 @@
 		(fill no)
 		(layer "Edge.Cuts")
 		(uuid "5b1d4868-0d59-4c11-8369-564e1b7bf920")
+	)
+	(gr_text "J \nIn"
+		(at 122.5 82.450709 0)
+		(layer "F.SilkS")
+		(uuid "d5953d0b-5d7a-42b5-a950-655408e82a8d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
 	)
 	(gr_text "In \nGND"
 		(at 114.5 83.5 0)
