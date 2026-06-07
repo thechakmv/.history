@@ -5665,6 +5665,7 @@
 		(property "Value" "10K"
 			(at 3.81 2.37 90)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "6cc46d9f-3d2d-4fad-b2be-0dcf62737562")
 			(effects
 				(font
@@ -14915,6 +14916,7 @@
 		(property "Value" "10K"
 			(at 3.81 2.37 90)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "13c0a012-c1e1-4b69-bb56-edb2ad8e6708")
 			(effects
 				(font
