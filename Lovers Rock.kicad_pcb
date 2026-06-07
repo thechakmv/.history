@@ -23084,6 +23084,22 @@
 		(uuid "849be8fd-2e4c-453a-b25d-ce731b367323")
 	)
 	(segment
+		(start 212 95.54)
+		(end 212 95)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "Net-(C17-Pad1)")
+		(uuid "36c60180-bcf1-43d0-9ca8-73815cca66cf")
+	)
+	(segment
+		(start 209.54 98)
+		(end 212 95.54)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "Net-(C17-Pad1)")
+		(uuid "f1e490b2-a1cf-4aa8-810b-23d38f33a42f")
+	)
+	(segment
 		(start 152.5 118.5)
 		(end 156.81 118.5)
 		(width 0.25)
