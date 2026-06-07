@@ -2202,6 +2202,12 @@
 		(uuid "7322a6fa-13c0-4a33-ad97-a624b1cf1641")
 	)
 	(junction
+		(at 132.08 72.39)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "741f5e48-45cf-481a-a277-3d1cde696968")
+	)
+	(junction
 		(at 260.35 87.63)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2580,16 +2586,6 @@
 			(type default)
 		)
 		(uuid "1a4accdf-ddec-41da-8567-a858f733533b")
-	)
-	(wire
-		(pts
-			(xy 128.27 71.12) (xy 127 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1dc3a422-d6c7-4fe4-948e-aa1ae832e82f")
 	)
 	(wire
 		(pts
@@ -3313,7 +3309,7 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 71.12) (xy 128.27 72.39)
+			(xy 127 69.85) (xy 127 72.39)
 		)
 		(stroke
 			(width 0)
@@ -4033,7 +4029,7 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 72.39) (xy 132.08 72.39)
+			(xy 127 72.39) (xy 132.08 72.39)
 		)
 		(stroke
 			(width 0)
@@ -4210,16 +4206,6 @@
 			(type default)
 		)
 		(uuid "faf23bbe-a8f6-49bc-811b-02fad8697dea")
-	)
-	(wire
-		(pts
-			(xy 127 71.12) (xy 127 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fb0b4910-94bc-478d-9732-21c222512a46")
 	)
 	(wire
 		(pts
@@ -4661,17 +4647,17 @@
 	)
 	(global_label "Din"
 		(shape input)
-		(at 129.54 72.39 90)
+		(at 130.81 72.39 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "e79b9b6f-f7c7-4a08-b63c-09b6a1eda34e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 129.54 66.381 90)
+			(at 130.81 78.399 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4679,7 +4665,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
