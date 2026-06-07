@@ -5046,13 +5046,13 @@
 	(footprint "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "45099729-1da8-475f-8c8c-98893e4f5035")
-		(at 200.62 106.5 180)
+		(at 198.5 109.5 180)
 		(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
 		(tags "C Disc series Radial pin pitch 5.00mm diameter 5mm width 2.5mm Capacitor")
 		(property "Reference" "Cin7"
 			(at 7.624428 -0.270536 90)
 			(layer "F.SilkS")
-			(uuid "de4992e7-3271-42c3-9086-905dd6e249a4")
+			(uuid "56ca43f2-6486-47d1-bb5c-cf25997f10e8")
 			(effects
 				(font
 					(size 1 1)
@@ -5064,7 +5064,7 @@
 			(at 2.5 2.5 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "cf0715c0-eee4-4688-90eb-668e7852ea38")
+			(uuid "0e021007-2492-4e48-94ef-6041993c9858")
 			(effects
 				(font
 					(size 1 1)
@@ -5076,7 +5076,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6e9c0685-a0e5-437e-83e3-a4df2450f5e6")
+			(uuid "18f8daeb-5ab6-4291-8976-c51c4f0018af")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5087,7 +5087,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4326b1e7-872d-4460-9710-e905c3bd0060")
+			(uuid "6aeb3cdc-4de5-48e2-aaba-42b30361a807")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16418,13 +16418,13 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "c7263589-8a45-4d63-9326-f61f13e681f6")
-		(at 211.12 106.5 180)
+		(at 209 109.5 180)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R24"
 			(at 3.81 -2.37 0)
 			(layer "F.SilkS")
-			(uuid "7d9356ef-216b-43f1-b987-377ece513d9e")
+			(uuid "98b15870-3e80-4df4-a957-54b769552c80")
 			(effects
 				(font
 					(size 1 1)
@@ -16436,7 +16436,7 @@
 			(at 3.81 2.37 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5c10df2c-5e5a-47dd-8ca5-997299cf2784")
+			(uuid "8620590d-27f3-4dc5-815b-7272d0fb3cc1")
 			(effects
 				(font
 					(size 1 1)
@@ -16448,7 +16448,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0c4d454c-3ebc-45ec-b1e8-4ac6db5b4d60")
+			(uuid "5d4bb136-0b0f-4e4f-9b5d-f99fb6eace24")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16459,7 +16459,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "dcd07b24-fcd6-43e4-aadb-ab8e282ca31b")
+			(uuid "c3b7874e-7e6a-4617-a9a3-ea8d59d796a7")
 			(effects
 				(font
 					(size 1.27 1.27)
