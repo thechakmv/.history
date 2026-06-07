@@ -10356,7 +10356,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Potentiometer")
-		(at 252.73 66.04 0)
+		(at 251.46 69.85 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10367,7 +10367,7 @@
 		(fields_autoplaced yes)
 		(uuid "dbf2f999-ac86-4563-ba7f-86214e7d8f4b")
 		(property "Reference" "RV3"
-			(at 250.19 64.7699 0)
+			(at 248.92 68.5799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10378,7 +10378,7 @@
 			)
 		)
 		(property "Value" "0-50K"
-			(at 250.19 67.3099 0)
+			(at 248.92 71.1199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10389,7 +10389,7 @@
 			)
 		)
 		(property "Footprint" "Potentiometer_THT:Potentiometer_Bourns_PTV09A-1_Single_Vertical"
-			(at 252.73 66.04 0)
+			(at 251.46 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10400,7 +10400,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 252.73 66.04 0)
+			(at 251.46 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10411,7 +10411,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 252.73 66.04 0)
+			(at 251.46 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
