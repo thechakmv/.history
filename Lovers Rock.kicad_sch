@@ -3933,6 +3933,16 @@
 	)
 	(wire
 		(pts
+			(xy 118.11 69.85) (xy 119.38 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db1307b4-1429-4526-bcab-b28848fec833")
+	)
+	(wire
+		(pts
 			(xy 58.42 30.48) (xy 58.42 31.75)
 		)
 		(stroke
@@ -12810,7 +12820,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "c9720b3f-0c6c-4447-8273-8c68c5b5cd64")
 		(property "Reference" "J8"
 			(at 119.38 64.1349 90)
@@ -12824,7 +12833,7 @@
 			)
 		)
 		(property "Value" "Conn_01x01_Socket"
-			(at 119.38 66.6749 90)
+			(at 117.094 60.96 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
