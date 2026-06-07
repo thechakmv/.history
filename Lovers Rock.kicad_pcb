@@ -22428,6 +22428,22 @@
 		(uuid "e7108b28-26d8-4bd6-829f-28c02b35b8ee")
 	)
 	(segment
+		(start 212.96 115.46)
+		(end 211.5 114)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "Net-(D5-A)")
+		(uuid "d6cac385-c6b1-42ba-82b4-5a34cf06904d")
+	)
+	(segment
+		(start 216.5 115.46)
+		(end 212.96 115.46)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "Net-(D5-A)")
+		(uuid "fe5df462-2292-4a6d-937b-78e3a9026c14")
+	)
+	(segment
 		(start 136.672595 109.06953)
 		(end 136.672595 108.827405)
 		(width 0.25)
