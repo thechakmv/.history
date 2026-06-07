@@ -10966,7 +10966,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "47uF"
 			(at 72.39 36.8299 0)
 			(show_name no)
 			(do_not_autoplace no)
