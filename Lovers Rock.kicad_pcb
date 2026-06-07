@@ -14410,6 +14410,7 @@
 		(property "Value" "input"
 			(at 0 2.5 0)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "30ba181d-f680-4148-8988-66962dba3668")
 			(effects
 				(font
@@ -18941,6 +18942,7 @@
 		(property "Value" "output"
 			(at 0 2.5 0)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "124cbccd-ee30-4ef8-b329-a53904d8f573")
 			(effects
 				(font
