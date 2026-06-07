@@ -3709,7 +3709,7 @@
 		(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
 		(tags "C Disc series Radial pin pitch 5.00mm diameter 5mm width 2.5mm Capacitor")
 		(property "Reference" "Cin1"
-			(at 1.896772 -2.182651 0)
+			(at 1.782049 -2.182651 0)
 			(layer "F.SilkS")
 			(uuid "ca36cb1d-e686-4156-b588-7b5f92d4f977")
 			(effects
@@ -14686,7 +14686,7 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "Rpull1"
-			(at 3.81 -2.37 0)
+			(at 3.275313 2.151068 0)
 			(layer "F.SilkS")
 			(uuid "be14722e-9052-4fce-9197-bfcfe8bc6538")
 			(effects
