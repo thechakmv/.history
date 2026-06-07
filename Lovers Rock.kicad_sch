@@ -7067,7 +7067,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10n"
+		(property "Value" "4.7n"
 			(at 187.96 87.6299 0)
 			(show_name no)
 			(do_not_autoplace no)
