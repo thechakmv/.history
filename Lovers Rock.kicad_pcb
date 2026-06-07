@@ -13227,6 +13227,7 @@
 		(property "Reference" "S1"
 			(at 0 -2.5 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "d13779c8-b284-4774-81e4-2ce7a983342f")
 			(effects
 				(font
