@@ -2475,7 +2475,7 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 34.29) (xy 220.98 31.75)
+			(xy 214.63 127) (xy 214.63 124.46)
 		)
 		(stroke
 			(width 0)
@@ -2492,6 +2492,16 @@
 			(type default)
 		)
 		(uuid "098f8881-6cc3-4d31-8e03-118e080c6f3c")
+	)
+	(wire
+		(pts
+			(xy 252.73 109.22) (xy 252.73 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "09d496a6-e0fd-4f09-aba4-de96888fb628")
 	)
 	(wire
 		(pts
@@ -2965,7 +2975,7 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 15.24) (xy 220.98 19.05)
+			(xy 214.63 107.95) (xy 214.63 111.76)
 		)
 		(stroke
 			(width 0)
@@ -3342,6 +3352,16 @@
 			(type default)
 		)
 		(uuid "79f499c8-fc2d-41c7-9603-2d9e04e927b1")
+	)
+	(wire
+		(pts
+			(xy 252.73 135.89) (xy 252.73 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7af88d44-2821-4c13-920e-7053304c8280")
 	)
 	(wire
 		(pts
@@ -3765,6 +3785,16 @@
 	)
 	(wire
 		(pts
+			(xy 252.73 128.27) (xy 252.73 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc4d0f3f-0662-4911-bcbe-7ed4ff418618")
+	)
+	(wire
+		(pts
 			(xy 147.32 81.28) (xy 147.32 87.63)
 		)
 		(stroke
@@ -3885,7 +3915,7 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 41.91) (xy 220.98 44.45)
+			(xy 214.63 134.62) (xy 214.63 137.16)
 		)
 		(stroke
 			(width 0)
@@ -6403,6 +6433,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Conn_01x01_Socket")
+		(at 257.81 118.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "235a3896-96cb-4fc1-8135-a6f612a7dd29")
+		(property "Reference" "J15"
+			(at 259.08 116.8399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x01_Socket"
+			(at 259.08 119.3799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 257.81 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 257.81 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated"
+			(at 257.81 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c746b72c-e4e1-4048-a560-f5af9efb1fda")
+		)
+		(instances
+			(project "Lovers Rock"
+				(path "/3f9730e4-9df3-46ea-b8ca-7b3bc73fee8a"
+					(reference "J15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 240.03 87.63 0)
 		(unit 1)
@@ -7763,6 +7872,99 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:LED")
+		(at 252.73 121.92 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "49d2914f-2e51-4458-a0a1-54854253c372")
+		(property "Reference" "D9"
+			(at 255.27 119.0624 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "LED"
+			(at 255.27 121.6024 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 252.73 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 252.73 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 252.73 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 252.73 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5dc38763-6d84-4856-b769-c9edb2cd2a37")
+		)
+		(pin "2"
+			(uuid "ad430b25-6a4f-46bd-91f1-371ec40f7a5f")
+		)
+		(instances
+			(project "Lovers Rock"
+				(path "/3f9730e4-9df3-46ea-b8ca-7b3bc73fee8a"
+					(reference "D9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Amplifier_Operational:TL072")
 		(at 224.79 69.85 0)
 		(unit 2)
@@ -8271,7 +8473,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x01_Socket")
-		(at 226.06 19.05 0)
+		(at 219.71 111.76 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8282,7 +8484,7 @@
 		(fields_autoplaced yes)
 		(uuid "56f67daa-4b3a-4438-9adb-9fdcd7d334da")
 		(property "Reference" "J12"
-			(at 227.33 17.7799 0)
+			(at 220.98 110.4899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8293,7 +8495,7 @@
 			)
 		)
 		(property "Value" "Conn_01x01_Socket"
-			(at 227.33 20.3199 0)
+			(at 220.98 113.0299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8304,7 +8506,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 226.06 19.05 0)
+			(at 219.71 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8315,7 +8517,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 226.06 19.05 0)
+			(at 219.71 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8326,7 +8528,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 226.06 19.05 0)
+			(at 219.71 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8508,7 +8710,7 @@
 	)
 	(symbol
 		(lib_id "power:+9V")
-		(at 220.98 15.24 0)
+		(at 214.63 107.95 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8519,7 +8721,7 @@
 		(fields_autoplaced yes)
 		(uuid "5b86973b-0b08-4e94-9095-c346019cc445")
 		(property "Reference" "#PWR034"
-			(at 220.98 19.05 0)
+			(at 214.63 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8530,7 +8732,7 @@
 			)
 		)
 		(property "Value" "+9V"
-			(at 220.98 10.16 0)
+			(at 214.63 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8540,7 +8742,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 220.98 15.24 0)
+			(at 214.63 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8551,7 +8753,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 220.98 15.24 0)
+			(at 214.63 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8562,7 +8764,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 220.98 15.24 0)
+			(at 214.63 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8926,7 +9128,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x01_Socket")
-		(at 226.06 24.13 0)
+		(at 219.71 116.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8937,7 +9139,7 @@
 		(fields_autoplaced yes)
 		(uuid "6083ac7b-1ec3-493d-b72b-fb3cdaa0a8ff")
 		(property "Reference" "J13"
-			(at 227.33 22.8599 0)
+			(at 220.98 115.5699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8948,7 +9150,7 @@
 			)
 		)
 		(property "Value" "Conn_01x01_Socket"
-			(at 227.33 25.3999 0)
+			(at 220.98 118.1099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8959,7 +9161,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 226.06 24.13 0)
+			(at 219.71 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8970,7 +9172,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 226.06 24.13 0)
+			(at 219.71 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8981,7 +9183,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 226.06 24.13 0)
+			(at 219.71 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8998,6 +9200,82 @@
 			(project "Lovers Rock"
 				(path "/3f9730e4-9df3-46ea-b8ca-7b3bc73fee8a"
 					(reference "J13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 252.73 138.43 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "624f780c-57a4-4537-9c2e-531a3906a60c")
+		(property "Reference" "#PWR037"
+			(at 252.73 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 252.222 143.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 252.73 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 252.73 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 252.73 138.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f4546be2-720d-45b7-891f-f6e1d2093d10")
+		)
+		(instances
+			(project "Lovers Rock"
+				(path "/3f9730e4-9df3-46ea-b8ca-7b3bc73fee8a"
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)
@@ -9243,7 +9521,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 220.98 38.1 180)
+		(at 214.63 130.81 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9254,7 +9532,7 @@
 		(fields_autoplaced yes)
 		(uuid "6624f8fc-cf2c-4220-a6e8-4cb93cea74d1")
 		(property "Reference" "R28"
-			(at 223.52 36.8299 0)
+			(at 217.17 129.5399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9265,7 +9543,7 @@
 			)
 		)
 		(property "Value" "1000"
-			(at 223.52 39.3699 0)
+			(at 217.17 132.0799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9276,7 +9554,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 222.758 38.1 90)
+			(at 216.408 130.81 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9287,7 +9565,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 220.98 38.1 0)
+			(at 214.63 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9298,7 +9576,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 220.98 38.1 0)
+			(at 214.63 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10059,7 +10337,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 220.98 27.94 270)
+		(at 214.63 120.65 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10070,7 +10348,7 @@
 		(fields_autoplaced yes)
 		(uuid "6d8b9eb3-ce52-40ce-9a0a-562c23234f08")
 		(property "Reference" "D8"
-			(at 223.52 25.0824 90)
+			(at 217.17 117.7924 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10081,7 +10359,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 223.52 27.6224 90)
+			(at 217.17 120.3324 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10092,7 +10370,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 220.98 27.94 0)
+			(at 214.63 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10103,7 +10381,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 220.98 27.94 0)
+			(at 214.63 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10114,7 +10392,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 220.98 27.94 0)
+			(at 214.63 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10125,7 +10403,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 220.98 27.94 0)
+			(at 214.63 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10423,6 +10701,85 @@
 			(project "Lovers Rock"
 				(path "/3f9730e4-9df3-46ea-b8ca-7b3bc73fee8a"
 					(reference "D2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x01_Socket")
+		(at 257.81 113.03 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7644dbb9-a71d-44dd-872f-36fa9ddd861a")
+		(property "Reference" "J14"
+			(at 259.08 111.7599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x01_Socket"
+			(at 259.08 114.2999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 257.81 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 257.81 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated"
+			(at 257.81 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e182818a-28a3-44c3-8084-9ce0ca265023")
+		)
+		(instances
+			(project "Lovers Rock"
+				(path "/3f9730e4-9df3-46ea-b8ca-7b3bc73fee8a"
+					(reference "J14")
 					(unit 1)
 				)
 			)
@@ -12396,6 +12753,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+9V")
+		(at 252.73 109.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "abffa879-4c43-428c-a142-b2274d91e8b1")
+		(property "Reference" "#PWR036"
+			(at 252.73 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+9V"
+			(at 252.73 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 252.73 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 252.73 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 252.73 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "08421661-637a-4fcc-b1b9-1905fb5c2e5c")
+		)
+		(instances
+			(project "Lovers Rock"
+				(path "/3f9730e4-9df3-46ea-b8ca-7b3bc73fee8a"
+					(reference "#PWR036")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 74.93 134.62 270)
 		(unit 1)
@@ -13293,7 +13727,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 220.98 44.45 0)
+		(at 214.63 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13303,7 +13737,7 @@
 		(dnp no)
 		(uuid "ca57fc44-7431-41cc-95c9-812a9d8a9a0e")
 		(property "Reference" "#PWR035"
-			(at 220.98 50.8 0)
+			(at 214.63 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13314,7 +13748,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 220.472 49.53 0)
+			(at 214.122 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13324,7 +13758,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 220.98 44.45 0)
+			(at 214.63 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13335,7 +13769,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 220.98 44.45 0)
+			(at 214.63 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13346,7 +13780,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 220.98 44.45 0)
+			(at 214.63 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14690,6 +15124,87 @@
 				(path "/3f9730e4-9df3-46ea-b8ca-7b3bc73fee8a"
 					(reference "U2")
 					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 252.73 132.08 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f48053e2-bd38-4622-a244-3e2c548d5b99")
+		(property "Reference" "R29"
+			(at 255.27 130.8099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1000"
+			(at 255.27 133.3499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+			(at 254.508 132.08 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 252.73 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 252.73 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "02c90285-7556-4ca0-b6e6-f0d866d5e6cf")
+		)
+		(pin "2"
+			(uuid "4b3ebbe4-c31e-4d31-b9ef-9b739ca5ea34")
+		)
+		(instances
+			(project "Lovers Rock"
+				(path "/3f9730e4-9df3-46ea-b8ca-7b3bc73fee8a"
+					(reference "R29")
+					(unit 1)
 				)
 			)
 		)
