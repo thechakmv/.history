@@ -4309,7 +4309,7 @@
 	)
 	(global_label "Dout"
 		(shape input)
-		(at 146.05 69.85 90)
+		(at 148.59 69.85 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4319,7 +4319,7 @@
 		)
 		(uuid "a7186994-bc66-400e-92b8-da07e2e05b71")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 146.05 62.5711 90)
+			(at 148.59 62.5711 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
