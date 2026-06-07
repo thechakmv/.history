@@ -23138,5 +23138,24 @@
 		(net "Net-(U3B--)")
 		(uuid "f8ea8c61-ef5d-43ca-971c-fd084d0b22d1")
 	)
+	(zone
+		(layer "F.CrtYd")
+		(uuid "8c00df85-ee19-4b05-a824-1a4487fdfbe4")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0.5)
+		)
+		(min_thickness 0.25)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy 112 79) (xy 222 79) (xy 222 123.5) (xy 112 123.5)
+			)
+		)
+	)
 	(embedded_fonts no)
 )
