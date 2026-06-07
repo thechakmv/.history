@@ -12320,7 +12320,7 @@
 		(descr "Through hole straight socket strip, 1x02, 2.54mm pitch, single row (from Kicad 4.0.7), script generated")
 		(tags "Through hole socket strip THT 1x02 2.54mm single row")
 		(property "Reference" "RV1"
-			(at 0 -3 90)
+			(at 0.065026 -2.683543 90)
 			(layer "F.SilkS")
 			(uuid "1bf62e46-6cde-467e-8d77-ae49fececec5")
 			(effects
