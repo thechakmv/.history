@@ -22279,6 +22279,14 @@
 		(uuid "8d40365d-14bb-4fac-a13a-f6d191d10cff")
 	)
 	(segment
+		(start 177.5 113.5)
+		(end 175.5 111.5)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "Vref")
+		(uuid "8e0d98df-7a57-4d60-9212-6d91a37e9033")
+	)
+	(segment
 		(start 123.862 82.948)
 		(end 137.448 82.948)
 		(width 0.5)
@@ -22304,7 +22312,7 @@
 	)
 	(segment
 		(start 164.81 111.5)
-		(end 176.5 111.5)
+		(end 175.5 111.5)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "Vref")
