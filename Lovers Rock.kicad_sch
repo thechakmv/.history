@@ -3355,6 +3355,16 @@
 	)
 	(wire
 		(pts
+			(xy 262.89 41.91) (xy 273.05 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8c4c9929-62ab-42b9-926c-219261a949b5")
+	)
+	(wire
+		(pts
 			(xy 158.75 78.74) (xy 158.75 80.01)
 		)
 		(stroke
@@ -3792,16 +3802,6 @@
 			(type default)
 		)
 		(uuid "c87cfe2d-5f94-4e5b-9630-d4250fee866a")
-	)
-	(wire
-		(pts
-			(xy 273.05 41.91) (xy 262.89 41.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c8c262b3-52bb-4412-90bc-1778110c63fa")
 	)
 	(wire
 		(pts
@@ -5629,7 +5629,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x01_Socket")
-		(at 267.97 41.91 0)
+		(at 257.81 41.91 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5640,29 +5640,27 @@
 		(fields_autoplaced yes)
 		(uuid "177e16a5-1376-4dd1-b5d4-5d142f70a8cc")
 		(property "Reference" "J17"
-			(at 269.24 40.6399 0)
+			(at 258.445 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "3pdt1 input"
-			(at 269.24 43.1799 0)
+			(at 258.445 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Connector_PinSocket_2.00mm:PinSocket_1x01_P2.00mm_Vertical"
-			(at 267.97 41.91 0)
+			(at 257.81 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5673,7 +5671,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 267.97 41.91 0)
+			(at 257.81 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5684,7 +5682,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 267.97 41.91 0)
+			(at 257.81 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
