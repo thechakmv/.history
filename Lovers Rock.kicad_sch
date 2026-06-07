@@ -2112,12 +2112,6 @@
 		(uuid "25483868-ce56-46f9-abd2-e4324fb77ce1")
 	)
 	(junction
-		(at 114.3 69.85)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2ec61f5e-cf67-4ab2-abd0-458b0ae87aab")
-	)
-	(junction
 		(at 17.78 67.31)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3136,16 +3130,6 @@
 			(type default)
 		)
 		(uuid "63dfc344-6882-446b-b556-6f7727329864")
-	)
-	(wire
-		(pts
-			(xy 114.3 69.85) (xy 115.57 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "64212f06-7fd6-4455-9677-67c0919936a8")
 	)
 	(wire
 		(pts
@@ -12818,7 +12802,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x01_Socket")
-		(at 115.57 64.77 90)
+		(at 118.11 64.77 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12829,7 +12813,7 @@
 		(fields_autoplaced yes)
 		(uuid "c9720b3f-0c6c-4447-8273-8c68c5b5cd64")
 		(property "Reference" "J8"
-			(at 116.84 64.1349 90)
+			(at 119.38 64.1349 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12840,7 +12824,7 @@
 			)
 		)
 		(property "Value" "Conn_01x01_Socket"
-			(at 116.84 66.6749 90)
+			(at 119.38 66.6749 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12851,7 +12835,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 115.57 64.77 0)
+			(at 118.11 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12862,7 +12846,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 115.57 64.77 0)
+			(at 118.11 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12873,7 +12857,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 115.57 64.77 0)
+			(at 118.11 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
