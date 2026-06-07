@@ -2191,6 +2191,12 @@
 		(uuid "7b363e9d-8a4b-49e3-8bcd-50576b4d4635")
 	)
 	(junction
+		(at 15.24 86.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7d9f2424-3dce-4ca5-8fed-43a6f28b7394")
+	)
+	(junction
 		(at 95.25 92.71)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2380,7 +2386,7 @@
 	)
 	(wire
 		(pts
-			(xy 15.24 67.31) (xy 15.24 93.98)
+			(xy 15.24 67.31) (xy 15.24 86.36)
 		)
 		(stroke
 			(width 0)
@@ -2587,6 +2593,16 @@
 			(type default)
 		)
 		(uuid "23da39d0-bf67-49aa-b140-d6d584f46aff")
+	)
+	(wire
+		(pts
+			(xy 15.24 86.36) (xy 15.24 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26f4c060-5b22-4087-aea8-7c7ee4a1b9f3")
 	)
 	(wire
 		(pts
@@ -5775,7 +5791,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x01_Socket")
-		(at 29.21 137.16 0)
+		(at 20.32 86.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5786,7 +5802,7 @@
 		(fields_autoplaced yes)
 		(uuid "1b0d2e3a-964c-45a3-95e3-dcee66c20839")
 		(property "Reference" "J4"
-			(at 30.48 135.8899 0)
+			(at 21.59 85.0899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5797,7 +5813,7 @@
 			)
 		)
 		(property "Value" "Conn_01x01_Socket"
-			(at 30.48 138.4299 0)
+			(at 21.59 87.6299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5808,7 +5824,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 29.21 137.16 0)
+			(at 20.32 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5819,7 +5835,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 29.21 137.16 0)
+			(at 20.32 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5830,7 +5846,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 29.21 137.16 0)
+			(at 20.32 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
