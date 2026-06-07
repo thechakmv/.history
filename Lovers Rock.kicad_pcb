@@ -340,11 +340,11 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "059ad576-277a-412a-bb66-41e809bee161")
-		(at 182.819514 104.77128 90)
+		(at 182.819514 105 90)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R20"
-			(at -1.86296 0.093428 180)
+			(at 3.157862 2.478542 270)
 			(layer "F.SilkS")
 			(uuid "0dae2756-3baa-4080-b50a-4e4034ccbb6f")
 			(effects
@@ -15799,7 +15799,7 @@
 		(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
 		(tags "C Disc series Radial pin pitch 5.00mm diameter 5mm width 2.5mm Capacitor")
 		(property "Reference" "C20"
-			(at 2.5 -2.5 0)
+			(at 1.563574 -2.251314 0)
 			(layer "F.SilkS")
 			(uuid "4f2c6705-359f-4a2c-9017-004acd65837f")
 			(effects
