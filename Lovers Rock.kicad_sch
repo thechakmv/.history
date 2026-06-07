@@ -1995,6 +1995,12 @@
 		(uuid "678bca6d-cf9c-452a-92d2-62824556758b")
 	)
 	(junction
+		(at 212.09 74.93)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6ddf003a-82fb-4205-b2d8-73e329384ad9")
+	)
+	(junction
 		(at 78.74 134.62)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -10806,7 +10812,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x01_Socket")
-		(at 207.01 119.38 0)
+		(at 212.09 80.01 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10817,7 +10823,7 @@
 		(fields_autoplaced yes)
 		(uuid "b05f4e38-9ab3-4f81-a587-ac0cc2aff348")
 		(property "Reference" "J8"
-			(at 208.28 118.1099 0)
+			(at 213.36 78.1049 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10828,7 +10834,7 @@
 			)
 		)
 		(property "Value" "Conn_01x01_Socket"
-			(at 208.28 120.6499 0)
+			(at 213.36 80.6449 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10839,7 +10845,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 207.01 119.38 0)
+			(at 212.09 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10850,7 +10856,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 207.01 119.38 0)
+			(at 212.09 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10861,7 +10867,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 207.01 119.38 0)
+			(at 212.09 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
