@@ -2274,6 +2274,12 @@
 		(uuid "a37276f8-d207-4ec2-a2a3-3400c50d5ef9")
 	)
 	(junction
+		(at 245.11 69.85)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a41c070e-62f2-4d98-91b1-fa9524f4a0d3")
+	)
+	(junction
 		(at 45.72 21.59)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2937,7 +2943,7 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 69.85) (xy 247.65 69.85)
+			(xy 243.84 69.85) (xy 245.11 69.85)
 		)
 		(stroke
 			(width 0)
@@ -4094,6 +4100,16 @@
 			(type default)
 		)
 		(uuid "eb37e68d-bcdb-46c5-a819-15a1ff0bf433")
+	)
+	(wire
+		(pts
+			(xy 245.11 69.85) (xy 247.65 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ecf6b1ed-d16c-49b7-b412-87ed12dbbe78")
 	)
 	(wire
 		(pts
@@ -12141,6 +12157,85 @@
 			(project "Lovers Rock"
 				(path "/3f9730e4-9df3-46ea-b8ca-7b3bc73fee8a"
 					(reference "R5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x01_Socket")
+		(at 245.11 64.77 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b55beca1-17d3-45d5-a0df-e65e6f10bca6")
+		(property "Reference" "J9"
+			(at 246.38 64.1349 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "3pdt2 pcb output"
+			(at 246.38 66.6749 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 245.11 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 245.11 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated"
+			(at 245.11 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b377707a-5d67-4813-9060-a5bd443e1604")
+		)
+		(instances
+			(project "Lovers Rock"
+				(path "/3f9730e4-9df3-46ea-b8ca-7b3bc73fee8a"
+					(reference "J9")
 					(unit 1)
 				)
 			)
