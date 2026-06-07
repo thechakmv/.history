@@ -4705,7 +4705,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "47nF"
+		(property "Value" "100nF"
 			(at 194.31 57.1499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5874,7 +5874,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "47nF"
+		(property "Value" "100nF"
 			(at 182.88 54.6099 0)
 			(show_name no)
 			(do_not_autoplace no)
