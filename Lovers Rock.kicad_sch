@@ -2655,16 +2655,6 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 24.13) (xy 85.09 26.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2af3e557-5627-4347-ac9a-3a0b032827c1")
-	)
-	(wire
-		(pts
 			(xy 29.21 26.67) (xy 29.21 27.94)
 		)
 		(stroke
@@ -5438,7 +5428,7 @@
 	)
 	(symbol
 		(lib_id "power:+9V")
-		(at 85.09 24.13 0)
+		(at 85.09 17.78 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5449,7 +5439,7 @@
 		(fields_autoplaced yes)
 		(uuid "0dad20a7-f250-4555-93cc-ed8cb1388619")
 		(property "Reference" "#PWR031"
-			(at 85.09 27.94 0)
+			(at 85.09 21.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5460,7 +5450,7 @@
 			)
 		)
 		(property "Value" "+9V"
-			(at 85.09 19.05 0)
+			(at 85.09 12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5470,7 +5460,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 85.09 24.13 0)
+			(at 85.09 17.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5481,7 +5471,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 85.09 24.13 0)
+			(at 85.09 17.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5492,7 +5482,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 85.09 24.13 0)
+			(at 85.09 17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
