@@ -1686,7 +1686,7 @@
 		(at 138.175 133.575)
 		(descr "Through hole straight socket strip, 1x01, 2.00mm pitch, single row (from Kicad 4.0.7), script generated")
 		(tags "Through hole socket strip THT 1x01 2.00mm single row")
-		(property "Reference" "S2"
+		(property "Reference" "J14"
 			(at 0 -2.5 0)
 			(layer "F.SilkS")
 			(uuid "e0ba4f12-f467-4f3e-b679-dcbcf164e277")
@@ -1697,7 +1697,7 @@
 				)
 			)
 		)
-		(property "Value" "9V"
+		(property "Value" "3pdt2 9V"
 			(at 0 2.5 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6066,6 +6066,255 @@
 			)
 		)
 	)
+	(footprint "Connector_PinSocket_2.00mm:PinSocket_1x01_P2.00mm_Vertical"
+		(layer "F.Cu")
+		(uuid "4e31683e-de37-490d-9ee9-7df58a065700")
+		(at 211.025 106.525)
+		(descr "Through hole straight socket strip, 1x01, 2.00mm pitch, single row (from Kicad 4.0.7), script generated")
+		(tags "Through hole socket strip THT 1x01 2.00mm single row")
+		(property "Reference" "J9"
+			(at 0 -2.5 0)
+			(layer "F.SilkS")
+			(uuid "1fe90664-5aef-4c24-aa57-6fd8602b56e3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "3pdt2 pcb output"
+			(at 0 2.5 0)
+			(layer "F.Fab")
+			(uuid "cb7f7217-8171-4bfd-85d4-d6ea6978d818")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0ec5d4b0-5998-47eb-82a7-91cf84c76a5e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "728dd4cf-c726-46d9-9ae0-d772995fc42b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "connector/pin_header_socket"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "4bbc15f7-ee3a-4407-bde5-5448373af739")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Connector*:*_1x??_*")
+		(path "/b55beca1-17d3-45d5-a0df-e65e6f10bca6")
+		(sheetname "/")
+		(sheetfile "Lovers Rock.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1")
+			)
+		)
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -1.06 0.94)
+			(end -1.06 1.06)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "6ffe74a7-7586-4a21-a85d-25067573ba1b")
+		)
+		(fp_line
+			(start -1.06 1.06)
+			(end 1.06 1.06)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "53683e9f-f394-4bd8-9442-b026d5c87a38")
+		)
+		(fp_line
+			(start 0 -1.06)
+			(end 1.06 -1.06)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "d112bf37-afd6-4e4d-aa94-7cb18f5767f9")
+		)
+		(fp_line
+			(start 1.06 -1.06)
+			(end 1.06 0)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "767e8ed0-1c91-49a9-a246-15ee3148c013")
+		)
+		(fp_line
+			(start 1.06 0.94)
+			(end 1.06 1.06)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "0bb0eb18-2506-4af7-9507-12b2cf27a2ed")
+		)
+		(fp_line
+			(start -1.5 -1.5)
+			(end 1.5 -1.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "e60d6955-3d4f-4a2b-9075-8cb9f3c2e3b1")
+		)
+		(fp_line
+			(start -1.5 1.5)
+			(end -1.5 -1.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "6415a828-04fd-4810-b82a-b37976466ffe")
+		)
+		(fp_line
+			(start 1.5 -1.5)
+			(end 1.5 1.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "b0f54a29-9f28-4b30-a054-721ac42263cd")
+		)
+		(fp_line
+			(start 1.5 1.5)
+			(end -1.5 1.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "a97a4251-36b0-4561-9fa3-f119e921159c")
+		)
+		(fp_line
+			(start -1 -1)
+			(end 0.5 -1)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "02b0da80-d5e8-4388-baff-f256111872fc")
+		)
+		(fp_line
+			(start -1 1)
+			(end -1 -1)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "2a2a2dbf-a0fb-409b-89b8-0b180adb0cc2")
+		)
+		(fp_line
+			(start 0.5 -1)
+			(end 1 -0.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "5ef6d5ae-16a4-4460-a32a-6a6db375df46")
+		)
+		(fp_line
+			(start 1 -0.5)
+			(end 1 1)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "9107e2b7-8be1-4fdd-87a4-bb2ab9d34695")
+		)
+		(fp_line
+			(start 1 1)
+			(end -1 1)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "69cae109-3c0a-4348-a952-b74e53bbb463")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "d9cb05fd-c646-4551-b388-d99624cb0546")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "1" thru_hole rect
+			(at 0 0)
+			(size 1.35 1.35)
+			(drill 0.8)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "Net-(J9-Pin_1)")
+			(pinfunction "Pin_1_1")
+			(pintype "passive")
+			(uuid "7a900867-4073-4d8d-8edc-6c3b69da02b6")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.00mm.3dshapes/PinSocket_1x01_P2.00mm_Vertical.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "4ed65b4f-e19b-4c60-9e92-7712ce7217f9")
@@ -8289,7 +8538,7 @@
 		(at 133 82.5)
 		(descr "Through hole straight socket strip, 1x01, 2.00mm pitch, single row (from Kicad 4.0.7), script generated")
 		(tags "Through hole socket strip THT 1x01 2.00mm single row")
-		(property "Reference" "S1"
+		(property "Reference" "J4"
 			(at 0 -2.5 0)
 			(layer "F.SilkS")
 			(uuid "4f2ea7c0-4eca-4d35-afa7-cdb26435e7fb")
@@ -8300,7 +8549,7 @@
 				)
 			)
 		)
-		(property "Value" "S1"
+		(property "Value" "3pdt1 input"
 			(at 6.5 -0.5 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -9401,7 +9650,7 @@
 		(at 163 85.5)
 		(descr "Through hole straight socket strip, 1x01, 2.00mm pitch, single row (from Kicad 4.0.7), script generated")
 		(tags "Through hole socket strip THT 1x01 2.00mm single row")
-		(property "Reference" "S3"
+		(property "Reference" "J15"
 			(at 0 -2.5 0)
 			(layer "F.SilkS")
 			(uuid "6f07d3f2-576b-4ca5-9335-106b15d3a1d2")
@@ -9412,7 +9661,7 @@
 				)
 			)
 		)
-		(property "Value" "LED"
+		(property "Value" "3pdt2 LED"
 			(at 2.5 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -13228,7 +13477,7 @@
 		(at 133 85.5)
 		(descr "Through hole straight socket strip, 1x01, 2.00mm pitch, single row (from Kicad 4.0.7), script generated")
 		(tags "Through hole socket strip THT 1x01 2.00mm single row")
-		(property "Reference" "S1"
+		(property "Reference" "J6"
 			(at 0 -2.5 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -13478,7 +13727,7 @@
 		(at 134.125 137.625)
 		(descr "Through hole straight socket strip, 1x01, 2.00mm pitch, single row (from Kicad 4.0.7), script generated")
 		(tags "Through hole socket strip THT 1x01 2.00mm single row")
-		(property "Reference" "S1"
+		(property "Reference" "J12"
 			(at 0 -2.5 0)
 			(layer "F.SilkS")
 			(uuid "c0e8dbce-c65b-4536-9a05-a8127a05413a")
@@ -13489,7 +13738,7 @@
 				)
 			)
 		)
-		(property "Value" "9V"
+		(property "Value" "3pdt1 9V"
 			(at 0 2.5 0)
 			(layer "F.Fab")
 			(uuid "dc20bd88-f99c-42f7-8c7d-d087b758d942")
@@ -14400,7 +14649,7 @@
 		(at 166.5 118.5 -90)
 		(descr "Through hole straight socket strip, 1x01, 2.00mm pitch, single row (from Kicad 4.0.7), script generated")
 		(tags "Through hole socket strip THT 1x01 2.00mm single row")
-		(property "Reference" "S2"
+		(property "Reference" "J11"
 			(at 0 -2.5 90)
 			(layer "F.SilkS")
 			(uuid "8b66c56b-9002-4a53-8695-bcc2dc161e4d")
@@ -14411,7 +14660,7 @@
 				)
 			)
 		)
-		(property "Value" "input"
+		(property "Value" "3pdt2 input"
 			(at 0 2.5 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -16932,7 +17181,7 @@
 		(at 178.5 85.5)
 		(descr "Through hole straight socket strip, 1x01, 2.00mm pitch, single row (from Kicad 4.0.7), script generated")
 		(tags "Through hole socket strip THT 1x01 2.00mm single row")
-		(property "Reference" "S1"
+		(property "Reference" "J13"
 			(at 0 -2.5 0)
 			(layer "F.SilkS")
 			(uuid "b7eefdc9-5ca1-4799-9c64-11f76f95b676")
@@ -16943,7 +17192,7 @@
 				)
 			)
 		)
-		(property "Value" "LED"
+		(property "Value" "3pdt1 LED"
 			(at 0 2.5 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18932,7 +19181,7 @@
 		(at 166.497607 115.393728 -90)
 		(descr "Through hole straight socket strip, 1x01, 2.00mm pitch, single row (from Kicad 4.0.7), script generated")
 		(tags "Through hole socket strip THT 1x01 2.00mm single row")
-		(property "Reference" "S1"
+		(property "Reference" "J8"
 			(at 0 -2.5 90)
 			(layer "F.SilkS")
 			(uuid "bbaf6bc3-e6c0-4481-ba11-4f661f3b5f41")
@@ -18943,7 +19192,7 @@
 				)
 			)
 		)
-		(property "Value" "output"
+		(property "Value" "3pdt1 output"
 			(at 0 2.5 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -19885,7 +20134,7 @@
 		(at 152.5 112)
 		(descr "Through hole straight socket strip, 1x01, 2.00mm pitch, single row (from Kicad 4.0.7), script generated")
 		(tags "Through hole socket strip THT 1x01 2.00mm single row")
-		(property "Reference" "S2"
+		(property "Reference" "J10"
 			(at 1.691484 -0.215103 90)
 			(layer "F.SilkS")
 			(uuid "cc415ed4-4581-4942-8c54-ae4c9ea6b943")
@@ -19896,7 +20145,7 @@
 				)
 			)
 		)
-		(property "Value" "pcb in"
+		(property "Value" "3pdt2 PCB input"
 			(at 0 2.5 0)
 			(layer "F.Fab")
 			(hide yes)
