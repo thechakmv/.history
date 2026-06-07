@@ -22084,6 +22084,14 @@
 		(uuid "1caa9b5f-df0c-44d7-bf85-c3ccb75d1741")
 	)
 	(segment
+		(start 208.118804 118.238804)
+		(end 203.88 114)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "+9V")
+		(uuid "24306649-a46b-45bb-b341-e77fadf49160")
+	)
+	(segment
 		(start 146.178285 96.88)
 		(end 146.021011 96.722726)
 		(width 0.5)
@@ -22122,6 +22130,14 @@
 		(layer "F.Cu")
 		(net "+9V")
 		(uuid "b2efeea7-7d8d-4345-89b8-45d4c9bf331c")
+	)
+	(segment
+		(start 210.118804 118.238804)
+		(end 208.118804 118.238804)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "+9V")
+		(uuid "b48bd125-712b-4f23-b49a-07395c033d05")
 	)
 	(segment
 		(start 146.557101 99.978328)
