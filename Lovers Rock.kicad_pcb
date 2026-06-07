@@ -10947,7 +10947,7 @@
 	(footprint "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "9aea5ba1-c375-4737-80c4-c6c10e96fdc0")
-		(at 182.5 118)
+		(at 169.5 106)
 		(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
 		(tags "C Disc series Radial pin pitch 5.00mm diameter 5mm width 2.5mm Capacitor")
 		(property "Reference" "Cin11"
@@ -22151,14 +22151,6 @@
 		(uuid "2cf57200-d498-4bd4-b613-53386fedbad2")
 	)
 	(segment
-		(start 198.193 121.297)
-		(end 213.203 121.297)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "Vref")
-		(uuid "30158e8d-fc69-466b-a440-ce80ec24bb05")
-	)
-	(segment
 		(start 144.48293 85.644496)
 		(end 145.804426 84.323)
 		(width 0.5)
@@ -22183,6 +22175,14 @@
 		(uuid "397f480e-afd6-4487-9d26-7a52cba87d0c")
 	)
 	(segment
+		(start 188.396 111.5)
+		(end 175.5 111.5)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "Vref")
+		(uuid "3ab96f8f-6d02-405f-9958-c3c2c25cb39b")
+	)
+	(segment
 		(start 144.338434 85.5)
 		(end 144.48293 85.644496)
 		(width 0.5)
@@ -22205,6 +22205,14 @@
 		(layer "F.Cu")
 		(net "Vref")
 		(uuid "49477c2e-27ca-4755-bb57-2acb9e811471")
+	)
+	(segment
+		(start 216.5 118)
+		(end 213.203 121.297)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "Vref")
+		(uuid "66abb6c6-2de6-46b1-b99e-9eaa8f727a9c")
 	)
 	(segment
 		(start 157.532104 120)
@@ -22261,6 +22269,14 @@
 		(layer "F.Cu")
 		(net "Vref")
 		(uuid "8796ade8-694f-4775-89d4-21db7a872d9b")
+	)
+	(segment
+		(start 213.203 121.297)
+		(end 198.193 121.297)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "Vref")
+		(uuid "884598dd-a3be-40fa-9783-91e4fb92179f")
 	)
 	(segment
 		(start 167 98.5)
@@ -22341,6 +22357,14 @@
 		(layer "F.Cu")
 		(net "Vref")
 		(uuid "9e7d2170-d75e-471d-94e6-4f71a1e12a7b")
+	)
+	(segment
+		(start 198.193 121.297)
+		(end 188.396 111.5)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "Vref")
+		(uuid "9fcdf598-8a53-4a57-96b5-c8e8cda729a0")
 	)
 	(segment
 		(start 201.5 86.5)
@@ -22439,14 +22463,6 @@
 		(uuid "ce603abe-26dc-458b-8f8d-f3d021d51c2e")
 	)
 	(segment
-		(start 213.203 121.297)
-		(end 216.5 118)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "Vref")
-		(uuid "d08a1045-d53d-4ef8-bce6-2d3955540478")
-	)
-	(segment
 		(start 122.02547 118.5)
 		(end 117.823 114.29753)
 		(width 0.5)
@@ -22511,14 +22527,6 @@
 		(uuid "d90f84aa-d427-413a-bef1-e90dca973fd0")
 	)
 	(segment
-		(start 188.396 111.5)
-		(end 198.193 121.297)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "Vref")
-		(uuid "daf88155-ef3f-46af-b5a2-a101d6740de7")
-	)
-	(segment
 		(start 164.81 112.722104)
 		(end 162.61465 114.917454)
 		(width 0.5)
@@ -22541,14 +22549,6 @@
 		(layer "F.Cu")
 		(net "Vref")
 		(uuid "e45cc825-be64-42eb-abef-43a69e082fde")
-	)
-	(segment
-		(start 176.5 111.5)
-		(end 188.396 111.5)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "Vref")
-		(uuid "eb742275-f745-49e5-975e-d5bc2f5b8d34")
 	)
 	(segment
 		(start 212.5 98.42)
