@@ -8290,7 +8290,7 @@
 		(property "Reference" "J4"
 			(at 0 -2.5 0)
 			(layer "F.SilkS")
-			(uuid "4d24f181-13ce-40b8-8ff2-77d5f459f631")
+			(uuid "4f2ea7c0-4eca-4d35-afa7-cdb26435e7fb")
 			(effects
 				(font
 					(size 1 1)
@@ -8301,7 +8301,7 @@
 		(property "Value" "3pdt1 input"
 			(at 0 2.5 0)
 			(layer "F.Fab")
-			(uuid "83ecd5d5-6f94-4981-a991-c320cef0df45")
+			(uuid "a955441e-b76f-45b4-b36c-150a5d31f51b")
 			(effects
 				(font
 					(size 1 1)
@@ -8313,7 +8313,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "39056d0d-a6f2-4a4e-9bdf-55be08a88f3f")
+			(uuid "3bd1dcc5-d0c5-496d-9847-7dd20b100c29")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8324,7 +8324,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2f42605f-7454-448f-b52b-7c4597e38af8")
+			(uuid "b9adb641-73ea-400e-ab6a-792b00c57bf2")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21332,8 +21332,8 @@
 		)
 	)
 	(gr_rect
-		(start 115 83.31)
-		(end 215 153.31)
+		(start 114 81)
+		(end 214 151)
 		(stroke
 			(width 0.2)
 			(type solid)
