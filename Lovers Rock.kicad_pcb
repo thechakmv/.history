@@ -1700,6 +1700,7 @@
 		(property "Value" "9V"
 			(at 0 2.5 0)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "a50c152e-45aa-4035-9746-1f8fda88507a")
 			(effects
 				(font
