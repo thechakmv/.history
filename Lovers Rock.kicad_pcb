@@ -21449,6 +21449,18 @@
 			(justify left bottom)
 		)
 	)
+	(gr_text "J\nOut\n"
+		(at 208 83 0)
+		(layer "F.SilkS")
+		(uuid "cae439b2-d903-42a9-b35f-609c0c38a629")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
 	(gr_text "In \nGND"
 		(at 114.5 83.5 0)
 		(layer "F.SilkS")
