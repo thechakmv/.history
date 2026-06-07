@@ -2545,6 +2545,16 @@
 	)
 	(wire
 		(pts
+			(xy 269.24 92.71) (xy 269.24 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3377fd1b-eadb-4d5c-8363-abe8a0885eb1")
+	)
+	(wire
+		(pts
 			(xy 95.25 101.6) (xy 91.44 101.6)
 		)
 		(stroke
@@ -3795,6 +3805,16 @@
 	)
 	(wire
 		(pts
+			(xy 260.35 90.17) (xy 260.35 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e95d48f1-58a3-4f11-aed6-5d22f46385fc")
+	)
+	(wire
+		(pts
 			(xy 201.93 74.93) (xy 200.66 74.93)
 		)
 		(stroke
@@ -4071,7 +4091,7 @@
 	)
 	(global_label "Vref"
 		(shape bidirectional)
-		(at 260.35 85.09 270)
+		(at 260.35 90.17 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4081,7 +4101,7 @@
 		)
 		(uuid "37469f78-a916-4486-8a98-ee02ec5c32d5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 260.35 92.8756 90)
+			(at 260.35 97.9556 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5058,6 +5078,84 @@
 			(project "Lovers Rock"
 				(path "/3f9730e4-9df3-46ea-b8ca-7b3bc73fee8a"
 					(reference "C15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 269.24 93.98 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0d711d6e-6606-40b0-9742-4db2392a4a37")
+		(property "Reference" "#PWR029"
+			(at 269.24 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 269.2401 97.79 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 269.24 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 269.24 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 269.24 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6ab34bca-702a-4d5b-a920-fff44c202372")
+		)
+		(instances
+			(project "Lovers Rock"
+				(path "/3f9730e4-9df3-46ea-b8ca-7b3bc73fee8a"
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -8345,6 +8443,85 @@
 			(project "Lovers Rock"
 				(path "/3f9730e4-9df3-46ea-b8ca-7b3bc73fee8a"
 					(reference "Cin2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 269.24 88.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6b02e4e2-2bd0-4d7b-bebf-6a4c3e1a3494")
+		(property "Reference" "Cin9"
+			(at 276.86 88.9 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 274.32 88.9 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm"
+			(at 270.2052 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 269.24 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 269.24 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3c74fa88-604c-46bd-8b8f-d9afd0a54303")
+		)
+		(pin "2"
+			(uuid "35238d14-c9a7-4402-98e8-62de9a670a36")
+		)
+		(instances
+			(project "Lovers Rock"
+				(path "/3f9730e4-9df3-46ea-b8ca-7b3bc73fee8a"
+					(reference "Cin9")
 					(unit 1)
 				)
 			)
