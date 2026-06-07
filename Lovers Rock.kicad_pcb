@@ -5868,11 +5868,11 @@
 	(footprint "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "4be83532-48d9-4e8b-9d41-f10d61de9465")
-		(at 217.922879 94.676249 -90)
+		(at 190.680055 95.326385)
 		(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
 		(tags "C Disc series Radial pin pitch 5.00mm diameter 5mm width 2.5mm Capacitor")
 		(property "Reference" "C8"
-			(at 2.5 -2.5 90)
+			(at 2.5 -2.5 0)
 			(layer "F.SilkS")
 			(uuid "d8d19981-d922-42a7-99a5-593effc93057")
 			(effects
@@ -5883,7 +5883,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 2.5 2.5 90)
+			(at 2.5 2.5 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d7443f22-4eef-4652-87dc-42e370b7b227")
@@ -5895,7 +5895,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "9d8686d2-4073-43f9-9ff6-5fcd61400ab6")
@@ -5906,7 +5906,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5f0da288-5c0d-4013-a834-ee0cf0cbbd7e")
@@ -5917,7 +5917,7 @@
 			)
 		)
 		(property "KiLib_Generator" "capacitor/THT/other"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "31ffbf33-5b9b-4240-83fd-488da7a6e8dc")
@@ -5941,34 +5941,14 @@
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.12 1.37)
-			(end -0.12 1.033)
+			(start -0.12 -1.37)
+			(end 5.12 -1.37)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "828ec5c0-7f4d-4089-a071-3d5c55418de1")
-		)
-		(fp_line
-			(start 5.12 1.37)
-			(end -0.12 1.37)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "d015369a-3ab1-4582-bb52-28b73ec2feb3")
-		)
-		(fp_line
-			(start 5.12 1.033)
-			(end 5.12 1.37)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "71b9510f-b064-421a-a5d0-d54511cad6ad")
+			(uuid "7aa553d6-ba0c-469b-b777-ac95b4fc3240")
 		)
 		(fp_line
 			(start -0.12 -1.033)
@@ -5981,14 +5961,14 @@
 			(uuid "98d7f35e-50c8-4496-96f7-fa2dddd7ab16")
 		)
 		(fp_line
-			(start -0.12 -1.37)
-			(end 5.12 -1.37)
+			(start -0.12 1.37)
+			(end -0.12 1.033)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "7aa553d6-ba0c-469b-b777-ac95b4fc3240")
+			(uuid "828ec5c0-7f4d-4089-a071-3d5c55418de1")
 		)
 		(fp_line
 			(start 5.12 -1.37)
@@ -5999,6 +5979,26 @@
 			)
 			(layer "F.SilkS")
 			(uuid "63cc5e1e-df71-4a7b-8a83-77424279ea53")
+		)
+		(fp_line
+			(start 5.12 1.033)
+			(end 5.12 1.37)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "71b9510f-b064-421a-a5d0-d54511cad6ad")
+		)
+		(fp_line
+			(start 5.12 1.37)
+			(end -0.12 1.37)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "d015369a-3ab1-4582-bb52-28b73ec2feb3")
 		)
 		(fp_rect
 			(start -1.05 -1.5)
@@ -6023,7 +6023,7 @@
 			(uuid "986b8959-eda0-4e06-8146-aa50de85976f")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 2.5 0 90)
+			(at 2.5 0 0)
 			(layer "F.Fab")
 			(uuid "d2b2ea3b-6094-48ae-b3fb-36a52944fc72")
 			(effects
@@ -6034,7 +6034,7 @@
 			)
 		)
 		(pad "1" thru_hole circle
-			(at 0 0 270)
+			(at 0 0)
 			(size 1.6 1.6)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
@@ -6044,7 +6044,7 @@
 			(uuid "a7484ac9-c2c2-485e-a6f6-945f8f4ba7de")
 		)
 		(pad "2" thru_hole circle
-			(at 5 0 270)
+			(at 5 0)
 			(size 1.6 1.6)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
@@ -10836,7 +10836,7 @@
 	(footprint "Package_DIP:DIP-8_W7.62mm_Socket"
 		(layer "F.Cu")
 		(uuid "977f37bc-097e-4b4c-8214-c6bd9873dbf3")
-		(at 207.19 99.69)
+		(at 187.767121 98.513751)
 		(descr "8-lead though-hole mounted DIP package, row spacing 7.62mm (300 mils), Socket")
 		(tags "THT DIP DIL PDIP 2.54mm 7.62mm 300mil Socket")
 		(property "Reference" "U3"
@@ -11072,7 +11072,7 @@
 			)
 		)
 		(point
-			(at 211 103.5)
+			(at 191.577121 102.323751)
 			(size 1.27)
 			(layer "F.Fab")
 			(uuid "df5dd1d7-2473-45bd-951b-9d192fa0af36")
@@ -15539,7 +15539,7 @@
 	(footprint "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "c47fca36-a5de-46dc-a94e-2f023a8eda4e")
-		(at 207.171284 110.468857)
+		(at 187.748405 109.292608)
 		(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
 		(tags "C Disc series Radial pin pitch 5.00mm diameter 5mm width 2.5mm Capacitor")
 		(property "Reference" "C20"
@@ -21102,7 +21102,7 @@
 		)
 		(fill no)
 		(layer "B.Cu")
-		(net "GND")
+		(net "Net-(J5-Pin_1)")
 		(uuid "b26b9cbe-78e9-41e3-880a-c266d6867e67")
 	)
 	(segment
