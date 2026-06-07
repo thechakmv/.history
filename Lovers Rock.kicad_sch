@@ -2813,6 +2813,16 @@
 	)
 	(wire
 		(pts
+			(xy 251.46 80.01) (xy 251.46 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "68bf5eed-ad33-4be6-80be-b25f17bb67b0")
+	)
+	(wire
+		(pts
 			(xy 95.25 92.71) (xy 95.25 101.6)
 		)
 		(stroke
