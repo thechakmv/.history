@@ -5046,11 +5046,11 @@
 	(footprint "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "45099729-1da8-475f-8c8c-98893e4f5035")
-		(at 204 93 180)
+		(at 198.146017 95.944924 90)
 		(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
 		(tags "C Disc series Radial pin pitch 5.00mm diameter 5mm width 2.5mm Capacitor")
 		(property "Reference" "Cin7"
-			(at 7.624428 -0.270536 90)
+			(at 7.624428 -0.270536 0)
 			(layer "F.SilkS")
 			(uuid "56ca43f2-6486-47d1-bb5c-cf25997f10e8")
 			(effects
@@ -5061,7 +5061,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 2.5 2.5 0)
+			(at 2.5 2.5 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "0e021007-2492-4e48-94ef-6041993c9858")
@@ -5073,7 +5073,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "18f8daeb-5ab6-4291-8976-c51c4f0018af")
@@ -5084,7 +5084,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "6aeb3cdc-4de5-48e2-aaba-42b30361a807")
@@ -5095,7 +5095,7 @@
 			)
 		)
 		(property "KiLib_Generator" "capacitor/THT/other"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "e6355a6e-b975-4cca-ac0f-07151db40e9c")
@@ -5119,26 +5119,6 @@
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start 5.12 1.37)
-			(end -0.12 1.37)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "4925fff4-1e0e-4ea8-8b32-f29c1dc8b751")
-		)
-		(fp_line
-			(start 5.12 1.033)
-			(end 5.12 1.37)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "f1c7c0c5-1e1c-4f64-9385-5fad59dcbea9")
-		)
-		(fp_line
 			(start 5.12 -1.37)
 			(end 5.12 -1.033)
 			(stroke
@@ -5149,14 +5129,14 @@
 			(uuid "d83b3473-305b-49f1-8bbf-c68114277951")
 		)
 		(fp_line
-			(start -0.12 1.37)
-			(end -0.12 1.033)
+			(start -0.12 -1.37)
+			(end 5.12 -1.37)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "56f603dc-b228-4a35-a32a-6001d59037dd")
+			(uuid "b401db9d-1622-42a8-9a4a-10eb71b0ad17")
 		)
 		(fp_line
 			(start -0.12 -1.033)
@@ -5169,14 +5149,34 @@
 			(uuid "6211cd9b-34b7-47a2-80ee-5b067fbd78c6")
 		)
 		(fp_line
-			(start -0.12 -1.37)
-			(end 5.12 -1.37)
+			(start 5.12 1.033)
+			(end 5.12 1.37)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "b401db9d-1622-42a8-9a4a-10eb71b0ad17")
+			(uuid "f1c7c0c5-1e1c-4f64-9385-5fad59dcbea9")
+		)
+		(fp_line
+			(start 5.12 1.37)
+			(end -0.12 1.37)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "4925fff4-1e0e-4ea8-8b32-f29c1dc8b751")
+		)
+		(fp_line
+			(start -0.12 1.37)
+			(end -0.12 1.033)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "56f603dc-b228-4a35-a32a-6001d59037dd")
 		)
 		(fp_rect
 			(start -1.05 -1.5)
@@ -5201,7 +5201,7 @@
 			(uuid "a006e399-4b96-47b5-afa8-e6b21b0bfd4f")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 2.5 0 0)
+			(at 2.5 0 90)
 			(layer "F.Fab")
 			(uuid "944f3121-f35b-428c-9b64-d210d251ed9e")
 			(effects
@@ -5212,7 +5212,7 @@
 			)
 		)
 		(pad "1" thru_hole circle
-			(at 0 0 180)
+			(at 0 0 90)
 			(size 1.6 1.6)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
@@ -5222,7 +5222,7 @@
 			(uuid "c70a5746-5616-43ea-bf41-d0d0fe98c3b8")
 		)
 		(pad "2" thru_hole circle
-			(at 5 0 180)
+			(at 5 0 90)
 			(size 1.6 1.6)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
@@ -16418,7 +16418,7 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "c7263589-8a45-4d63-9326-f61f13e681f6")
-		(at 212.5 94.5 180)
+		(at 208.807028 94.516814 180)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R24"
