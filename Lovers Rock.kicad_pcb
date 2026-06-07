@@ -20127,7 +20127,7 @@
 		(at 134.125 129.525)
 		(descr "Through hole straight socket strip, 1x01, 2.00mm pitch, single row (from Kicad 4.0.7), script generated")
 		(tags "Through hole socket strip THT 1x01 2.00mm single row")
-		(property "Reference" "J10"
+		(property "Reference" "S2"
 			(at 0 -2.5 0)
 			(layer "F.SilkS")
 			(uuid "cc415ed4-4581-4942-8c54-ae4c9ea6b943")
@@ -20138,9 +20138,10 @@
 				)
 			)
 		)
-		(property "Value" "3pdt2 PCB input"
+		(property "Value" "pcb in"
 			(at 0 2.5 0)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "e73ea427-d18e-478d-b0be-e42c24928143")
 			(effects
 				(font
