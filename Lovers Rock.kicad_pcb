@@ -17532,7 +17532,7 @@
 		(property "Reference" "J18"
 			(at 0 -2.5 0)
 			(layer "F.SilkS")
-			(uuid "dea429d1-0c5e-40de-a02f-4dd51cd3e7b2")
+			(uuid "fac11455-9c2b-4cee-8564-2b2dd72b6d4a")
 			(effects
 				(font
 					(size 1 1)
@@ -17541,9 +17541,9 @@
 			)
 		)
 		(property "Value" "input gnd"
-			(at -2.122388 -0.602299 90)
+			(at -1.075429 2.051382 180)
 			(layer "F.Fab")
-			(uuid "4511a739-7883-48fd-89ba-297d90e51321")
+			(uuid "86634168-2ba5-4254-8edd-bab84497dc8e")
 			(effects
 				(font
 					(size 1 1)
@@ -17555,7 +17555,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "68717493-8652-4081-92bd-c5879bae64a1")
+			(uuid "5ff407d3-31a1-460e-9b1f-66f948157114")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17566,7 +17566,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "fcfe3cf1-c5a5-4c0a-beb4-cdb77895ba80")
+			(uuid "aa152ebf-cac2-46f6-9321-16a7ce40fad7")
 			(effects
 				(font
 					(size 1.27 1.27)
