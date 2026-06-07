@@ -5901,7 +5901,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x01_Socket"
+		(property "Value" "3pdt1 input"
 			(at 21.59 87.6299 0)
 			(show_name no)
 			(do_not_autoplace no)
