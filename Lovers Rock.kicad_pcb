@@ -22772,6 +22772,22 @@
 		(uuid "6b0b1f4c-a6b9-475a-b562-b9d47232c036")
 	)
 	(segment
+		(start 201.98417 98.926835)
+		(end 202.002009 98.944674)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "Sumout")
+		(uuid "2d3b8bc0-c6ef-44d8-9fc9-4cc52e4c8917")
+	)
+	(segment
+		(start 198.768144 98.926835)
+		(end 201.98417 98.926835)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "Sumout")
+		(uuid "4ebdb4b1-a173-4391-9db2-38496c2ae9a9")
+	)
+	(segment
 		(start 154.855504 85.644496)
 		(end 155 85.5)
 		(width 0.25)
