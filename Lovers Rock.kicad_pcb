@@ -22268,6 +22268,22 @@
 		(uuid "c0c2a153-e2e9-48b7-aad6-d710d0502ffc")
 	)
 	(segment
+		(start 141.618107 109.124018)
+		(end 141.672595 109.06953)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "ODout")
+		(uuid "dbfa6879-5620-4c5a-8af0-315b50c2ac48")
+	)
+	(segment
+		(start 141.618107 112.013968)
+		(end 141.618107 109.124018)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "ODout")
+		(uuid "f667d548-ccf3-4c67-a3f8-40da154533f5")
+	)
+	(segment
 		(start 141.618107 112.013968)
 		(end 141.618107 111.881893)
 		(width 0.25)
