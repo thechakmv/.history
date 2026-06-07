@@ -6699,7 +6699,7 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R16"
-			(at 3.81 -2.37 90)
+			(at -2 -3.5 180)
 			(layer "F.SilkS")
 			(uuid "8c41c614-8f4f-4f21-8308-2fdf4f379dba")
 			(effects
@@ -10402,7 +10402,7 @@
 		(descr "8-lead though-hole mounted DIP package, row spacing 7.62mm (300 mils), Socket")
 		(tags "THT DIP DIL PDIP 2.54mm 7.62mm 300mil Socket")
 		(property "Reference" "U3"
-			(at -2.523554 0.015743 0)
+			(at 3 -2.5 0)
 			(layer "F.SilkS")
 			(uuid "866dc89c-987f-4907-b954-20eed3569896")
 			(effects
