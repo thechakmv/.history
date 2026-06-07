@@ -2221,7 +2221,7 @@
 		(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
 		(tags "C Disc series Radial pin pitch 5.00mm diameter 5mm width 2.5mm Capacitor")
 		(property "Reference" "Cin9"
-			(at 2 3 90)
+			(at 2 2.5 90)
 			(layer "F.SilkS")
 			(uuid "485c5c42-04f9-4070-a61b-6a366e54ca4d")
 			(effects
