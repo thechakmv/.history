@@ -4465,7 +4465,7 @@
 				)
 			)
 		)
-		(property "Value" "0-500K"
+		(property "Value" "0-250K"
 			(at 91.44 115.57 90)
 			(show_name no)
 			(do_not_autoplace no)
