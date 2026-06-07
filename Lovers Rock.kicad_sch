@@ -2160,6 +2160,12 @@
 		(uuid "5440357e-3596-451b-9658-d098c7d87486")
 	)
 	(junction
+		(at 118.11 69.85)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "54a8aa70-c05b-4320-b196-44d8af07b842")
+	)
+	(junction
 		(at 147.32 81.28)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3883,6 +3889,16 @@
 	)
 	(wire
 		(pts
+			(xy 118.11 69.85) (xy 119.38 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1a2bce3-7c0c-4b9a-9681-a21c4b5c51c5")
+	)
+	(wire
+		(pts
 			(xy 144.78 81.28) (xy 147.32 81.28)
 		)
 		(stroke
@@ -3933,7 +3949,7 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 69.85) (xy 119.38 69.85)
+			(xy 115.57 69.85) (xy 118.11 69.85)
 		)
 		(stroke
 			(width 0)
@@ -13721,7 +13737,7 @@
 			)
 		)
 		(property "Value" "3pdt1 output"
-			(at 119.126 78.74 90)
+			(at 130.302 75.946 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
