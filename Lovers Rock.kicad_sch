@@ -6025,7 +6025,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x01_Socket"
+		(property "Value" "3pdt2 LED"
 			(at 259.08 119.3799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9972,7 +9972,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x01_Socket"
+		(property "Value" "3pdt2 9V"
 			(at 259.08 114.2999 0)
 			(show_name no)
 			(do_not_autoplace no)
