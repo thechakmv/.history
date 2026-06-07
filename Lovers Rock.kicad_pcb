@@ -7086,7 +7086,7 @@
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "Net-(U2A-+)")
+			(net "Vref")
 			(pintype "passive")
 			(uuid "fb0711d7-8151-4fc2-91a4-0ace984c7895")
 		)
