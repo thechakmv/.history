@@ -15335,7 +15335,7 @@
 	(footprint "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "c0efab3e-0e0f-486b-b36c-43e3970771b3")
-		(at 168.5 85.5 180)
+		(at 160 85.5 180)
 		(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
 		(tags "C Disc series Radial pin pitch 5.00mm diameter 5mm width 2.5mm Capacitor")
 		(property "Reference" "C21"
@@ -21645,14 +21645,6 @@
 		(layer "F.Cu")
 		(net "Net-(D3-K)")
 		(uuid "21fd20e7-b9c7-49ac-aef2-711d251a079b")
-	)
-	(segment
-		(start 163.355504 85.644496)
-		(end 163.5 85.5)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "Net-(D3-K)")
-		(uuid "56eede27-99a3-4ae0-8f14-5ff627376267")
 	)
 	(segment
 		(start 152.12 88.5)
