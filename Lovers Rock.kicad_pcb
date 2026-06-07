@@ -21740,14 +21740,6 @@
 		(uuid "0797063f-d847-4ed9-a5e6-af35af22ee75")
 	)
 	(segment
-		(start 189.200817 89.5)
-		(end 187.63064 87.929823)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "Vref")
-		(uuid "0a40e326-6d06-44bf-ba13-cd1d7144b1fa")
-	)
-	(segment
 		(start 117 89.81)
 		(end 119 87.81)
 		(width 0.5)
