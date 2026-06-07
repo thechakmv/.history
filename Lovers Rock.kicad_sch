@@ -13103,7 +13103,7 @@
 				)
 			)
 		)
-		(property "Value" "output"
+		(property "Value" "output jack"
 			(at 259.715 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
