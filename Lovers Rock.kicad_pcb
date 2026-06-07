@@ -21375,6 +21375,14 @@
 		(uuid "79c853af-3889-4de8-9310-e7f1959ff2a4")
 	)
 	(via
+		(at 165.46981 100.96047)
+		(size 0.9)
+		(drill 0.4)
+		(layers "F.Cu" "B.Cu")
+		(net "")
+		(uuid "a24e9abd-a369-4a07-90e2-0e0945d70f3e")
+	)
+	(via
 		(at 121 93)
 		(size 0.9)
 		(drill 0.4)
@@ -21397,6 +21405,14 @@
 		(layers "F.Cu" "B.Cu")
 		(net "")
 		(uuid "d1f5ae79-6f60-457b-8f3d-d2df79d444f1")
+	)
+	(via
+		(at 163.238803 107.583771)
+		(size 0.9)
+		(drill 0.4)
+		(layers "F.Cu" "B.Cu")
+		(net "")
+		(uuid "ed89e512-f6a8-473b-bdb8-9109aa6cbe22")
 	)
 	(via
 		(at 122.744363 112.333305)
