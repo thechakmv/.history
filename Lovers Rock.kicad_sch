@@ -12172,7 +12172,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "b55beca1-17d3-45d5-a0df-e65e6f10bca6")
 		(property "Reference" "J9"
 			(at 246.38 64.1349 90)
@@ -12186,7 +12185,7 @@
 			)
 		)
 		(property "Value" "3pdt2 pcb output"
-			(at 246.38 66.6749 90)
+			(at 243.586 59.69 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
