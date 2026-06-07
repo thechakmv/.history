@@ -7165,11 +7165,11 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "5691df2f-6382-498f-ae86-12d1e535fadd")
-		(at 202.002009 98.944674 -90)
+		(at 202.002009 98.944674)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R16"
-			(at 3.81 -2.37 90)
+			(at 3.81 -2.37 0)
 			(layer "F.SilkS")
 			(uuid "8c41c614-8f4f-4f21-8308-2fdf4f379dba")
 			(effects
@@ -7180,7 +7180,7 @@
 			)
 		)
 		(property "Value" "1K"
-			(at 3.81 2.37 90)
+			(at 3.81 2.37 0)
 			(layer "F.Fab")
 			(uuid "b96d0cb9-1399-46fb-bfe7-2a84c0ef3612")
 			(effects
@@ -7191,7 +7191,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "6d6d4417-cd55-42b7-935a-bea1e52d5fc5")
@@ -7202,7 +7202,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3bc9d350-e20a-4bc7-920e-e772d0cebb4e")
@@ -7213,7 +7213,7 @@
 			)
 		)
 		(property "KiLib_Generator" "resistor/THT"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "26230390-4e73-4316-a3cf-771e1bacea1a")
@@ -7237,34 +7237,14 @@
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start 0.54 1.37)
-			(end 7.08 1.37)
+			(start 0.54 -1.37)
+			(end 7.08 -1.37)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "9d2c32d1-e296-4cf4-9f07-4974d4b82c0c")
-		)
-		(fp_line
-			(start 7.08 1.37)
-			(end 7.08 1.04)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "d717eac8-31a8-43d4-b5f6-e1366314cdc9")
-		)
-		(fp_line
-			(start 0.54 1.04)
-			(end 0.54 1.37)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "1452f7de-ef04-4422-b49a-ab4a43286c82")
+			(uuid "2f055e4d-e792-40a3-8ed6-8fdb015e309d")
 		)
 		(fp_line
 			(start 0.54 -1.04)
@@ -7277,14 +7257,24 @@
 			(uuid "2dd5236e-2d30-4c43-aee5-f5a36c5166a7")
 		)
 		(fp_line
-			(start 0.54 -1.37)
-			(end 7.08 -1.37)
+			(start 0.54 1.04)
+			(end 0.54 1.37)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "2f055e4d-e792-40a3-8ed6-8fdb015e309d")
+			(uuid "1452f7de-ef04-4422-b49a-ab4a43286c82")
+		)
+		(fp_line
+			(start 0.54 1.37)
+			(end 7.08 1.37)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "9d2c32d1-e296-4cf4-9f07-4974d4b82c0c")
 		)
 		(fp_line
 			(start 7.08 -1.37)
@@ -7295,6 +7285,16 @@
 			)
 			(layer "F.SilkS")
 			(uuid "bebdda52-4dfc-47e8-a5a0-d1c1eb5f8617")
+		)
+		(fp_line
+			(start 7.08 1.37)
+			(end 7.08 1.04)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "d717eac8-31a8-43d4-b5f6-e1366314cdc9")
 		)
 		(fp_rect
 			(start -1.05 -1.5)
@@ -7339,7 +7339,7 @@
 			(uuid "29f1752c-cd04-497a-bea5-c7450b747c18")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 3.81 0 90)
+			(at 3.81 0 0)
 			(layer "F.Fab")
 			(uuid "1bd1bf41-3550-47a0-b805-3da71fb0af56")
 			(effects
@@ -7350,7 +7350,7 @@
 			)
 		)
 		(pad "1" thru_hole circle
-			(at 0 0 270)
+			(at 0 0)
 			(size 1.6 1.6)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
@@ -7360,7 +7360,7 @@
 			(uuid "c5932ef7-64e0-4809-a823-93edbf8ab62e")
 		)
 		(pad "2" thru_hole circle
-			(at 7.62 0 270)
+			(at 7.62 0)
 			(size 1.6 1.6)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
@@ -22770,22 +22770,6 @@
 		(layer "F.Cu")
 		(net "Sumin")
 		(uuid "6b0b1f4c-a6b9-475a-b562-b9d47232c036")
-	)
-	(segment
-		(start 201.98417 98.926835)
-		(end 202.002009 98.944674)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "Sumout")
-		(uuid "2d3b8bc0-c6ef-44d8-9fc9-4cc52e4c8917")
-	)
-	(segment
-		(start 198.768144 98.926835)
-		(end 201.98417 98.926835)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "Sumout")
-		(uuid "4ebdb4b1-a173-4391-9db2-38496c2ae9a9")
 	)
 	(segment
 		(start 154.855504 85.644496)
