@@ -1622,6 +1622,12 @@
 		(uuid "59dc4378-f335-4e43-a96f-d17ba1aadbb7")
 	)
 	(junction
+		(at 78.74 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5c8781a0-e75b-46d0-9b7c-ddd5478d0b79")
+	)
+	(junction
 		(at 170.18 34.29)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1818,12 +1824,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ef6d6727-0df8-4b59-8d9e-db2de25d9c3a")
-	)
-	(junction
-		(at 78.74 109.22)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ef715117-7195-4b0c-843f-8349fbceff5f")
 	)
 	(junction
 		(at 78.74 82.55)
@@ -2319,6 +2319,16 @@
 	)
 	(wire
 		(pts
+			(xy 78.74 109.22) (xy 78.74 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46b67d0b-8206-45b5-a396-ec713b4bacd6")
+	)
+	(wire
+		(pts
 			(xy 217.17 57.15) (xy 217.17 55.88)
 		)
 		(stroke
@@ -2426,6 +2436,16 @@
 			(type default)
 		)
 		(uuid "55a80b98-639f-4c33-abfa-9708c677bcf3")
+	)
+	(wire
+		(pts
+			(xy 78.74 109.22) (xy 87.63 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56f6e800-e2d3-4a0b-adf6-95f5cc849f6b")
 	)
 	(wire
 		(pts
@@ -2689,16 +2709,6 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 109.22) (xy 87.63 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "75484d8f-9b37-4ed4-9ee8-fbf3750090f8")
-	)
-	(wire
-		(pts
 			(xy 175.26 69.85) (xy 175.26 74.93)
 		)
 		(stroke
@@ -2886,16 +2896,6 @@
 			(type default)
 		)
 		(uuid "91d65488-a219-4bbc-ae58-900320e80f7c")
-	)
-	(wire
-		(pts
-			(xy 78.74 109.22) (xy 78.74 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "94c61f66-b42f-41ea-acb1-cdb04653be3a")
 	)
 	(wire
 		(pts
@@ -10956,85 +10956,6 @@
 			(project "Lovers Rock"
 				(path "/3f9730e4-9df3-46ea-b8ca-7b3bc73fee8a"
 					(reference "R19")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 82.55 109.22 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d4eecb81-bc97-4ba2-8591-77e0f15695b3")
-		(property "Reference" "R4"
-			(at 82.55 102.87 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "51K"
-			(at 82.55 105.41 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 82.55 110.998 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 82.55 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 82.55 109.22 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "eca38f43-adf2-41d6-a414-572145bf9f92")
-		)
-		(pin "2"
-			(uuid "8a0ed484-26a0-4594-9793-cbc19aeb57fe")
-		)
-		(instances
-			(project "Lovers Rock"
-				(path "/3f9730e4-9df3-46ea-b8ca-7b3bc73fee8a"
-					(reference "R4")
 					(unit 1)
 				)
 			)
