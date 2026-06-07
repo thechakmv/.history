@@ -4107,13 +4107,13 @@
 	(footprint "Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "3f5836e3-424d-47c1-bbf0-98225278de0c")
-		(at 197 117.46)
+		(at 201 117.46)
 		(descr "Through hole straight socket strip, 1x02, 2.54mm pitch, single row (from Kicad 4.0.7), script generated")
 		(tags "Through hole socket strip THT 1x02 2.54mm single row")
 		(property "Reference" "J3"
 			(at 2.5 1.35 90)
 			(layer "F.SilkS")
-			(uuid "68f08905-1f79-43e5-948e-5d63b6f94c16")
+			(uuid "96438a52-50a5-48d3-a7c0-46125019bcea")
 			(effects
 				(font
 					(size 1 1)
@@ -4125,7 +4125,7 @@
 			(at 0 -2.96 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e1be9ee4-c49e-4876-8d7e-63c3158b3981")
+			(uuid "8a268241-004f-4195-80d6-514d5be4c5d7")
 			(effects
 				(font
 					(size 1 1)
@@ -4137,7 +4137,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "668ee017-d076-4dc1-9187-c2bccd8b46e6")
+			(uuid "16289b5a-2c9b-4b09-a47c-b1cf3760eea6")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4148,7 +4148,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a3b9de77-c256-44c1-853e-c5d1413b4797")
+			(uuid "771ee84a-9c3e-4439-96e2-039ed7aedade")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20674,11 +20674,11 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "fc4bf0a2-3714-456b-b2b0-204b31117e9e")
-		(at 194.38 118.5)
+		(at 205.5 120.12 90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D5"
-			(at 3.81 -2.12 0)
+			(at 3.81 -2.12 90)
 			(layer "F.SilkS")
 			(uuid "aa23fd45-24d5-43aa-9a54-cd1d4e9e867c")
 			(effects
@@ -20689,7 +20689,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 3.81 2.12 0)
+			(at 3.81 2.12 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "98dc6e7f-0c69-453b-ad06-1450db2c63a8")
@@ -20701,7 +20701,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c8fa88b3-4e50-4dc9-8c5b-9261876f6b3f")
@@ -20712,7 +20712,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e0ce4c26-cab7-44f9-a4ee-d97033729bbe")
@@ -20723,7 +20723,7 @@
 			)
 		)
 		(property "KiLib_Generator" "diode/THT"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "350f4252-ddcb-4c83-a018-f081e725d03b")
@@ -20735,7 +20735,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -20748,7 +20748,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -20773,24 +20773,14 @@
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start 1.04 0)
-			(end 1.69 0)
+			(start 2.53 -1.12)
+			(end 2.53 1.12)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "530671ce-9ec9-4b24-a115-3f9643044ee6")
-		)
-		(fp_line
-			(start 2.29 -1.12)
-			(end 2.29 1.12)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "c2ce2e2b-7439-4844-aa06-078feb27c305")
+			(uuid "f304b2ab-e988-4803-a9b3-e4fbddf807bd")
 		)
 		(fp_line
 			(start 2.41 -1.12)
@@ -20803,14 +20793,14 @@
 			(uuid "c81eea5a-7f83-427c-aaf5-ee1ae9c2c3cb")
 		)
 		(fp_line
-			(start 2.53 -1.12)
-			(end 2.53 1.12)
+			(start 2.29 -1.12)
+			(end 2.29 1.12)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "f304b2ab-e988-4803-a9b3-e4fbddf807bd")
+			(uuid "c2ce2e2b-7439-4844-aa06-078feb27c305")
 		)
 		(fp_line
 			(start 6.58 0)
@@ -20821,6 +20811,16 @@
 			)
 			(layer "F.SilkS")
 			(uuid "4e24424e-a7a0-404d-a7ed-3818f3084bbb")
+		)
+		(fp_line
+			(start 1.04 0)
+			(end 1.69 0)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "530671ce-9ec9-4b24-a115-3f9643044ee6")
 		)
 		(fp_rect
 			(start 1.69 -1.12)
@@ -20845,24 +20845,14 @@
 			(uuid "d514e5db-91be-4958-add4-7adfe40aba29")
 		)
 		(fp_line
-			(start 0 0)
-			(end 1.81 0)
+			(start 2.51 -1)
+			(end 2.51 1)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "d1d1e304-e2ad-4843-a40b-da6bc4acbdea")
-		)
-		(fp_line
-			(start 2.31 -1)
-			(end 2.31 1)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "213d9b88-11c4-487c-aa8c-35a59b0d61d5")
+			(uuid "84ea564c-85e5-41d2-ba90-aed8c62fc30c")
 		)
 		(fp_line
 			(start 2.41 -1)
@@ -20875,14 +20865,14 @@
 			(uuid "76081bd7-4d79-4415-abbd-adeda70e6e88")
 		)
 		(fp_line
-			(start 2.51 -1)
-			(end 2.51 1)
+			(start 2.31 -1)
+			(end 2.31 1)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "84ea564c-85e5-41d2-ba90-aed8c62fc30c")
+			(uuid "213d9b88-11c4-487c-aa8c-35a59b0d61d5")
 		)
 		(fp_line
 			(start 7.62 0)
@@ -20893,6 +20883,16 @@
 			)
 			(layer "F.Fab")
 			(uuid "49b9a5c6-3c00-41b4-a2c4-a0cf1aa7b0e4")
+		)
+		(fp_line
+			(start 0 0)
+			(end 1.81 0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "d1d1e304-e2ad-4843-a40b-da6bc4acbdea")
 		)
 		(fp_rect
 			(start 1.81 -1)
@@ -20906,7 +20906,7 @@
 			(uuid "fb3623e4-3519-438c-974c-fd4e3d682374")
 		)
 		(fp_text user "K"
-			(at 0 -1.8 0)
+			(at 0 -1.8 90)
 			(layer "F.SilkS")
 			(uuid "1214c868-3664-4474-b10b-65a85403024e")
 			(effects
@@ -20917,7 +20917,7 @@
 			)
 		)
 		(fp_text user "K"
-			(at 0 -1.8 0)
+			(at 0 -1.8 90)
 			(layer "F.Fab")
 			(uuid "d53b1483-770c-4519-aef9-ea4de3e93c8c")
 			(effects
@@ -20928,7 +20928,7 @@
 			)
 		)
 		(fp_text user "${REFERENCE}"
-			(at 4.11 0 0)
+			(at 4.11 0 90)
 			(layer "F.Fab")
 			(uuid "88860d62-bc02-49b3-a72d-778803bfa4c0")
 			(effects
@@ -20939,7 +20939,7 @@
 			)
 		)
 		(pad "1" thru_hole roundrect
-			(at 0 0)
+			(at 0 0 90)
 			(size 1.6 1.6)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
@@ -20951,7 +20951,7 @@
 			(uuid "3ec338c0-71cb-43be-b234-80640f366df1")
 		)
 		(pad "2" thru_hole circle
-			(at 7.62 0)
+			(at 7.62 0 90)
 			(size 1.6 1.6)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
