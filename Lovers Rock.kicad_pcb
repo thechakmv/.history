@@ -1937,7 +1937,7 @@
 		(descr "Through hole straight socket strip, 1x02, 2.00mm pitch, single row (from Kicad 4.0.7), script generated")
 		(tags "Through hole socket strip THT 1x02 2.00mm single row")
 		(property "Reference" "D9"
-			(at -2.048232 -0.290612 180)
+			(at -2.548232 -0.290612 180)
 			(layer "F.SilkS")
 			(uuid "98cfdeb2-c809-47f5-9705-fee039054ca5")
 			(effects
@@ -21129,7 +21129,7 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R29"
-			(at 3.81 -2.37 0)
+			(at 1.910612 -2.37 0)
 			(layer "F.SilkS")
 			(uuid "6fc13b3b-4e1a-45fd-8ca2-4a1d18251928")
 			(effects
@@ -21142,6 +21142,7 @@
 		(property "Value" "1000"
 			(at 3.81 2.37 0)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "5d3ba3f1-a474-4465-aec0-641e69142189")
 			(effects
 				(font
