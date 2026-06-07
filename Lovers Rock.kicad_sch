@@ -10464,7 +10464,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "0-50K"
+		(property "Value" "0-100K"
 			(at 248.92 77.4699 0)
 			(show_name no)
 			(do_not_autoplace no)
