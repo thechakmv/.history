@@ -13727,7 +13727,7 @@
 			)
 		)
 		(property "Value" "3pdt2 PCB input"
-			(at 131.572 75.946 90)
+			(at 131.064 77.978 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
