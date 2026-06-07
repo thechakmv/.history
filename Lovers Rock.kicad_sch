@@ -4083,7 +4083,7 @@
 	)
 	(global_label "DCout"
 		(shape input)
-		(at 170.18 69.85 90)
+		(at 172.72 69.85 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4093,7 +4093,7 @@
 		)
 		(uuid "ea8bc011-3d46-4f60-adb9-76c4b46adfaf")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 170.18 61.3011 90)
+			(at 172.72 61.3011 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
