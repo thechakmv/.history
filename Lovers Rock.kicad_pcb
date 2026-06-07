@@ -565,9 +565,9 @@
 		(descr "CP, Radial series, Radial, pin pitch=1.50mm, diameter=4mm, height=7mm, Electrolytic Capacitor")
 		(tags "CP Radial series Radial pin pitch 1.50mm diameter 4mm height 7mm Electrolytic Capacitor")
 		(property "Reference" "C14"
-			(at 0 0 0)
+			(at 0.75 -3.25 0)
 			(layer "F.SilkS")
-			(uuid "71d8fe26-0edb-41ab-86a1-2af796c5efb1")
+			(uuid "2198bded-190f-4c46-8566-259cc12694c0")
 			(effects
 				(font
 					(size 1 1)
@@ -578,7 +578,7 @@
 		(property "Value" "47uF"
 			(at 0.75 3.25 0)
 			(layer "F.Fab")
-			(uuid "bdb6035a-0ce0-4d3c-9354-dde0a52d3509")
+			(uuid "950713cf-9bf5-4a1f-8e9f-2190531bda46")
 			(effects
 				(font
 					(size 1 1)
@@ -590,7 +590,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2c9aeabc-5250-4067-906c-363e12de6401")
+			(uuid "5901c5d6-af3b-4173-9574-9ab8ac8750b1")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -601,7 +601,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "906af5b7-a02a-4a82-8345-b9684ec991fe")
+			(uuid "08fd35f1-ccab-495a-84f0-f819f50a0fd9")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20138,7 +20138,7 @@
 		(descr "Through hole straight socket strip, 1x01, 2.00mm pitch, single row (from Kicad 4.0.7), script generated")
 		(tags "Through hole socket strip THT 1x01 2.00mm single row")
 		(property "Reference" "J10"
-			(at 1.691484 -0.215103 90)
+			(at 2 -0.215103 90)
 			(layer "F.SilkS")
 			(uuid "cc415ed4-4581-4942-8c54-ae4c9ea6b943")
 			(effects
