@@ -6290,11 +6290,11 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "5003270a-3a8f-4a4d-acf9-377c5ec7da7c")
-		(at 219.176157 108.31)
+		(at 198.501185 106.404739 90)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R25"
-			(at 3.81 -2.37 0)
+			(at 3.81 -2.37 90)
 			(layer "F.SilkS")
 			(uuid "21b590dc-9985-4096-b92d-52d59726cc01")
 			(effects
@@ -6305,7 +6305,7 @@
 			)
 		)
 		(property "Value" "100K"
-			(at 3.81 2.37 0)
+			(at 3.81 2.37 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "778e34f5-de0b-4822-9302-7f32fce84d7c")
@@ -6317,7 +6317,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "556082be-c66b-4fb0-93da-a882ad1ff586")
@@ -6328,7 +6328,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "9ae1a776-1da2-4d69-8ded-e56a63e96d85")
@@ -6339,7 +6339,7 @@
 			)
 		)
 		(property "KiLib_Generator" "resistor/THT"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "b59246b4-882b-4ded-8389-df004e897fb3")
@@ -6362,6 +6362,16 @@
 		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start 7.08 -1.37)
+			(end 7.08 -1.04)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "80780ffb-317f-4f83-811e-3eed67cc7e54")
+		)
 		(fp_line
 			(start 0.54 -1.37)
 			(end 7.08 -1.37)
@@ -6393,26 +6403,6 @@
 			(uuid "0a3583d2-539e-4592-96a6-9cc68e4336a5")
 		)
 		(fp_line
-			(start 0.54 1.37)
-			(end 7.08 1.37)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "ac462829-af5f-4b5b-bb51-89afae7ff36d")
-		)
-		(fp_line
-			(start 7.08 -1.37)
-			(end 7.08 -1.04)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "80780ffb-317f-4f83-811e-3eed67cc7e54")
-		)
-		(fp_line
 			(start 7.08 1.37)
 			(end 7.08 1.04)
 			(stroke
@@ -6421,6 +6411,16 @@
 			)
 			(layer "F.SilkS")
 			(uuid "71037a6e-86a0-4c6d-9b5f-d7c206efb91d")
+		)
+		(fp_line
+			(start 0.54 1.37)
+			(end 7.08 1.37)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "ac462829-af5f-4b5b-bb51-89afae7ff36d")
 		)
 		(fp_rect
 			(start -1.05 -1.5)
@@ -6434,16 +6434,6 @@
 			(uuid "68941b8b-ea88-45a5-b9b2-5707f0459471")
 		)
 		(fp_line
-			(start 0 0)
-			(end 0.66 0)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "0d0e82e6-220f-48c6-9f59-63fe2140693a")
-		)
-		(fp_line
 			(start 7.62 0)
 			(end 6.96 0)
 			(stroke
@@ -6452,6 +6442,16 @@
 			)
 			(layer "F.Fab")
 			(uuid "b7f5f86a-f13d-457a-937c-82ecdddb8052")
+		)
+		(fp_line
+			(start 0 0)
+			(end 0.66 0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "0d0e82e6-220f-48c6-9f59-63fe2140693a")
 		)
 		(fp_rect
 			(start 0.66 -1.25)
@@ -6465,7 +6465,7 @@
 			(uuid "a9d77414-3ce2-46b9-9900-f746d9243a9d")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 3.81 0 0)
+			(at 3.81 0 90)
 			(layer "F.Fab")
 			(uuid "e39512bc-913a-49b1-8316-9b2ef43b23a2")
 			(effects
@@ -6476,7 +6476,7 @@
 			)
 		)
 		(pad "1" thru_hole circle
-			(at 0 0)
+			(at 0 0 90)
 			(size 1.6 1.6)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
@@ -6486,7 +6486,7 @@
 			(uuid "6c0d5dd1-ac39-43af-a75d-90c9f6491cf3")
 		)
 		(pad "2" thru_hole circle
-			(at 7.62 0)
+			(at 7.62 0 90)
 			(size 1.6 1.6)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
@@ -6913,7 +6913,7 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "5691df2f-6382-498f-ae86-12d1e535fadd")
-		(at 222.296157 102.62 90)
+		(at 206 106 90)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R16"
