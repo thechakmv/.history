@@ -3933,7 +3933,7 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 69.85) (xy 119.38 69.85)
+			(xy 115.57 69.85) (xy 119.38 69.85)
 		)
 		(stroke
 			(width 0)
@@ -12812,7 +12812,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x01_Socket")
-		(at 118.11 64.77 90)
+		(at 115.57 64.77 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12822,7 +12822,7 @@
 		(dnp no)
 		(uuid "c9720b3f-0c6c-4447-8273-8c68c5b5cd64")
 		(property "Reference" "J8"
-			(at 119.38 64.1349 90)
+			(at 116.84 64.1349 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12833,7 +12833,7 @@
 			)
 		)
 		(property "Value" "3pdt1 output"
-			(at 117.094 60.96 90)
+			(at 114.554 60.96 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12844,7 +12844,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 118.11 64.77 0)
+			(at 115.57 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12855,7 +12855,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 118.11 64.77 0)
+			(at 115.57 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12866,7 +12866,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 118.11 64.77 0)
+			(at 115.57 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13693,6 +13693,84 @@
 			(project "Lovers Rock"
 				(path "/3f9730e4-9df3-46ea-b8ca-7b3bc73fee8a"
 					(reference "RV3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x01_Socket")
+		(at 118.11 74.93 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ddf51590-10de-4dab-b1b9-43a4e6deeccf")
+		(property "Reference" "J10"
+			(at 116.84 75.5651 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "3pdt1 output"
+			(at 119.126 78.74 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 118.11 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 118.11 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated"
+			(at 118.11 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fcaf803a-9a9c-4ba0-8ff4-7afdc4524871")
+		)
+		(instances
+			(project "Lovers Rock"
+				(path "/3f9730e4-9df3-46ea-b8ca-7b3bc73fee8a"
+					(reference "J10")
 					(unit 1)
 				)
 			)
