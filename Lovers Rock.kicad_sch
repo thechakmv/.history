@@ -5339,7 +5339,7 @@
 				)
 			)
 		)
-		(property "Value" "19K"
+		(property "Value" "10K"
 			(at 179.07 62.23 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6571,7 +6571,7 @@
 				)
 			)
 		)
-		(property "Value" "100"
+		(property "Value" "10K"
 			(at 205.74 60.96 90)
 			(show_name no)
 			(do_not_autoplace no)
