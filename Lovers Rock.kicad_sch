@@ -3705,7 +3705,7 @@
 			)
 		)
 	)
-	(global_label "Vref"
+	(global_label "Sumin"
 		(shape bidirectional)
 		(at 212.09 64.77 90)
 		(fields_autoplaced yes)
@@ -3717,7 +3717,7 @@
 		)
 		(uuid "234a5b51-acb7-4dbf-b6c1-9a8107a444dd")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 212.09 56.9844 90)
+			(at 212.09 54.8679 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
