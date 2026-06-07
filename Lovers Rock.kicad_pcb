@@ -21165,7 +21165,7 @@
 			(width 0.2)
 			(type solid)
 		)
-		(fill no)
+		(fill hatch)
 		(layer "B.Cu")
 		(net "Net-(J4-Pin_1)")
 		(uuid "b26b9cbe-78e9-41e3-880a-c266d6867e67")
