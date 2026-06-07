@@ -3423,6 +3423,16 @@
 	)
 	(wire
 		(pts
+			(xy 78.74 134.62) (xy 78.74 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d4d8cfb5-9433-4477-9224-be0401c5d20e")
+	)
+	(wire
+		(pts
 			(xy 29.21 21.59) (xy 33.02 21.59)
 		)
 		(stroke
@@ -3813,7 +3823,7 @@
 	)
 	(global_label "Vref"
 		(shape bidirectional)
-		(at 78.74 135.89 0)
+		(at 78.74 137.16 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3823,7 +3833,7 @@
 		)
 		(uuid "403bf7ea-4df0-4c34-bb5d-011eba830484")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 86.5256 135.89 0)
+			(at 86.5256 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9255,6 +9265,85 @@
 			(project "Lovers Rock"
 				(path "/3f9730e4-9df3-46ea-b8ca-7b3bc73fee8a"
 					(reference "R25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 74.93 134.62 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ade43ed0-ae9d-490f-8524-ac6c8413d198")
+		(property "Reference" "C10"
+			(at 74.93 127 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "47nF"
+			(at 74.93 129.54 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:C_Disc_D3.8mm_W2.6mm_P2.50mm"
+			(at 71.12 135.5852 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 74.93 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 74.93 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1c795ba3-3b72-46b1-b8da-5dc41e0bca5e")
+		)
+		(pin "2"
+			(uuid "68f9f73a-fddc-4c8d-bf9f-9b5e9a61c7b6")
+		)
+		(instances
+			(project "Lovers Rock"
+				(path "/3f9730e4-9df3-46ea-b8ca-7b3bc73fee8a"
+					(reference "C10")
 					(unit 1)
 				)
 			)
