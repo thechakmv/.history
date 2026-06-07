@@ -21158,18 +21158,6 @@
 			)
 		)
 	)
-	(gr_rect
-		(start 112 79)
-		(end 222 123.5)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
-		(fill no)
-		(layer "B.Cu")
-		(net "Net-(J4-Pin_1)")
-		(uuid "b26b9cbe-78e9-41e3-880a-c266d6867e67")
-	)
 	(via
 		(at 212.615503 107.557056)
 		(size 0.9)
