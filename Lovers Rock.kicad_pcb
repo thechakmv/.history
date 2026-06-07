@@ -22644,6 +22644,22 @@
 		(uuid "fc673ddc-2bf2-4cfd-8d9c-bd40b4e9d32c")
 	)
 	(segment
+		(start 176.296157 101.97313)
+		(end 183.78687 101.97313)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "Net-(U3B-+)")
+		(uuid "12dcaa5c-d89c-4c19-8347-e5751f5bc6af")
+	)
+	(segment
+		(start 183.78687 101.97313)
+		(end 187.38 98.38)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "Net-(U3B-+)")
+		(uuid "90f1dc27-330a-40f4-b492-6996c5f3482a")
+	)
+	(segment
 		(start 198.768144 106.546835)
 		(end 195.681309 103.46)
 		(width 0.25)
