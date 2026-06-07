@@ -7818,7 +7818,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x01_Socket"
+		(property "Value" "3pdt1 9V"
 			(at 220.98 113.0299 0)
 			(show_name no)
 			(do_not_autoplace no)
