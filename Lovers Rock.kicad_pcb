@@ -17275,13 +17275,13 @@
 	(footprint "Connector_PinSocket_2.00mm:PinSocket_1x01_P2.00mm_Vertical"
 		(layer "F.Cu")
 		(uuid "e8da9af3-c467-40ca-a4b7-aa9afedc7bcd")
-		(at 125.156835 85.009882)
+		(at 118.703592 83.95123)
 		(descr "Through hole straight socket strip, 1x01, 2.00mm pitch, single row (from Kicad 4.0.7), script generated")
 		(tags "Through hole socket strip THT 1x01 2.00mm single row")
 		(property "Reference" "J18"
 			(at 0 -2.5 0)
 			(layer "F.SilkS")
-			(uuid "6c7e6c15-1b74-4d32-bebb-0bde94ba91f6")
+			(uuid "dea429d1-0c5e-40de-a02f-4dd51cd3e7b2")
 			(effects
 				(font
 					(size 1 1)
@@ -17292,7 +17292,7 @@
 		(property "Value" "input gnd"
 			(at 0 2.5 0)
 			(layer "F.Fab")
-			(uuid "d73d545f-d158-4a19-a3a0-2eb192fd5deb")
+			(uuid "4511a739-7883-48fd-89ba-297d90e51321")
 			(effects
 				(font
 					(size 1 1)
@@ -17304,7 +17304,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f9a13984-ae72-493a-a344-c87711f45de0")
+			(uuid "68717493-8652-4081-92bd-c5879bae64a1")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17315,7 +17315,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c7a3dc37-f94f-4597-8195-8224cb4dd4d4")
+			(uuid "fcfe3cf1-c5a5-4c0a-beb4-cdb77895ba80")
 			(effects
 				(font
 					(size 1.27 1.27)
