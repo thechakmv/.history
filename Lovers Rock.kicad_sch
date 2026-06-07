@@ -2485,16 +2485,6 @@
 	)
 	(wire
 		(pts
-			(xy 273.05 52.07) (xy 273.05 54.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "175f8ccc-7c27-44ae-b6b1-8c3e1c0f364b")
-	)
-	(wire
-		(pts
 			(xy 33.02 67.31) (xy 39.37 67.31)
 		)
 		(stroke
@@ -3352,16 +3342,6 @@
 			(type default)
 		)
 		(uuid "8c149753-db59-454a-868c-f06746b611a5")
-	)
-	(wire
-		(pts
-			(xy 262.89 41.91) (xy 273.05 41.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8c4c9929-62ab-42b9-926c-219261a949b5")
 	)
 	(wire
 		(pts
@@ -5699,99 +5679,6 @@
 			(project "Lovers Rock"
 				(path "/3f9730e4-9df3-46ea-b8ca-7b3bc73fee8a"
 					(reference "J17")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Audio:NMJ6HFD2")
-		(at 278.13 46.99 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1a127b5d-945c-4cd8-8710-f48da6620c19")
-		(property "Reference" "J2"
-			(at 285.75 49.53 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "NMJ6HFD2"
-			(at 285.75 46.99 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Connector_Audio:Jack_6.35mm_Neutrik_NMJ6HFD2_Horizontal"
-			(at 278.13 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.neutrik.com/en/product/nmj6hfd2"
-			(at 278.13 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 278.13 46.99 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "R"
-			(uuid "2067ec1d-406a-44ec-a1d6-a2a70049efe8")
-		)
-		(pin "RN"
-			(uuid "4fe8a002-bdf0-4d02-acf6-b3d188348a33")
-		)
-		(pin "S"
-			(uuid "87d27ef3-579d-4492-9ee7-0d0a233b27d4")
-		)
-		(pin "SN"
-			(uuid "d10140c9-0ec8-4cbd-adde-549b351bcd7f")
-		)
-		(pin "T"
-			(uuid "aa0a2a81-35ef-422d-b431-89f606f4e954")
-		)
-		(pin "TN"
-			(uuid "fb560a9e-5208-4c24-83ae-87c6372a8aaa")
-		)
-		(instances
-			(project "Lovers Rock"
-				(path "/3f9730e4-9df3-46ea-b8ca-7b3bc73fee8a"
-					(reference "J2")
 					(unit 1)
 				)
 			)
