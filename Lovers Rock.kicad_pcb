@@ -22258,14 +22258,6 @@
 		(uuid "c06ec3b3-f6d2-421e-9e25-5449a6d83f4d")
 	)
 	(segment
-		(start 180 114)
-		(end 174 108)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "+9V")
-		(uuid "c2b2fe70-b1a3-41ba-b7c2-66c88fc490f1")
-	)
-	(segment
 		(start 187.327922 106.052078)
 		(end 187.38 106)
 		(width 0.5)
