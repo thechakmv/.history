@@ -565,7 +565,7 @@
 		(descr "CP, Radial series, Radial, pin pitch=1.50mm, diameter=4mm, height=7mm, Electrolytic Capacitor")
 		(tags "CP Radial series Radial pin pitch 1.50mm diameter 4mm height 7mm Electrolytic Capacitor")
 		(property "Reference" "C14"
-			(at 0.75 -3.25 0)
+			(at 0 0 0)
 			(layer "F.SilkS")
 			(uuid "71d8fe26-0edb-41ab-86a1-2af796c5efb1")
 			(effects
@@ -3752,7 +3752,7 @@
 	(footprint "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "220f0f76-d5dd-4394-8132-86671787d0ab")
-		(at 161.522985 107.617581 180)
+		(at 161.671864 107.60562 180)
 		(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
 		(tags "C Disc series Radial pin pitch 5.00mm diameter 5mm width 2.5mm Capacitor")
 		(property "Reference" "C13"
