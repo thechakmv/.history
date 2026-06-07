@@ -2871,6 +2871,16 @@
 	)
 	(wire
 		(pts
+			(xy 153.67 80.01) (xy 158.75 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b2da19b-bc6f-4edf-aa39-6d6fbd0556e3")
+	)
+	(wire
+		(pts
 			(xy 121.92 50.8) (xy 120.65 50.8)
 		)
 		(stroke
@@ -3561,7 +3571,7 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 78.74) (xy 153.67 77.47)
+			(xy 153.67 87.63) (xy 153.67 88.9)
 		)
 		(stroke
 			(width 0)
@@ -8875,7 +8885,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 153.67 77.47 180)
+		(at 153.67 88.9 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8886,7 +8896,7 @@
 		(fields_autoplaced yes)
 		(uuid "8eedde2a-5e81-47f3-92ad-e4c5c11f6537")
 		(property "Reference" "#PWR04"
-			(at 153.67 71.12 0)
+			(at 153.67 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8897,7 +8907,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 153.6699 73.66 90)
+			(at 153.6701 92.71 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8908,7 +8918,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 153.67 77.47 0)
+			(at 153.67 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8919,7 +8929,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 153.67 77.47 0)
+			(at 153.67 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8930,7 +8940,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 153.67 77.47 0)
+			(at 153.67 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10358,7 +10368,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 153.67 82.55 180)
+		(at 153.67 83.82 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10369,7 +10379,7 @@
 		(fields_autoplaced yes)
 		(uuid "c34ea435-2d4a-40b5-8823-76fc8367f801")
 		(property "Reference" "Cin4"
-			(at 146.05 82.55 90)
+			(at 161.29 83.82 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10379,7 +10389,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 148.59 82.55 90)
+			(at 158.75 83.82 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10389,7 +10399,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm"
-			(at 152.7048 78.74 0)
+			(at 154.6352 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10400,7 +10410,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 153.67 82.55 0)
+			(at 153.67 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10411,7 +10421,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 153.67 82.55 0)
+			(at 153.67 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
