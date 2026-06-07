@@ -21343,15 +21343,15 @@
 		)
 	)
 	(gr_rect
-		(start 119.790612 84.951768)
-		(end 219.790612 154.951768)
+		(start 116.5 82)
+		(end 216.5 152)
 		(stroke
 			(width 0.2)
 			(type solid)
 		)
 		(fill no)
 		(layer "B.Cu")
-		(net "Net-(J5-Pin_1)")
+		(net "Net-(J4-Pin_1)")
 		(uuid "b26b9cbe-78e9-41e3-880a-c266d6867e67")
 	)
 	(segment
