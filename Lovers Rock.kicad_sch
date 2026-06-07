@@ -5878,7 +5878,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinSocket_2.00mm:PinSocket_1x01_P2.00mm_Vertical"
 			(at 20.32 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -6036,7 +6036,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinSocket_2.00mm:PinSocket_1x01_P2.00mm_Vertical"
 			(at 257.81 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -7243,7 +7243,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinSocket_2.00mm:PinSocket_1x02_P2.00mm_Vertical"
 			(at 252.73 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -7336,7 +7336,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinSocket_2.00mm:PinSocket_1x01_P2.00mm_Vertical"
 			(at 15.24 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -7829,7 +7829,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinSocket_2.00mm:PinSocket_1x01_P2.00mm_Vertical"
 			(at 219.71 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -7908,7 +7908,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinSocket_2.00mm:PinSocket_1x01_P2.00mm_Vertical"
 			(at 247.65 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -8484,7 +8484,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinSocket_2.00mm:PinSocket_1x01_P2.00mm_Vertical"
 			(at 219.71 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -9612,7 +9612,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinSocket_2.00mm:PinSocket_1x02_P2.00mm_Vertical"
 			(at 214.63 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -9983,7 +9983,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinSocket_2.00mm:PinSocket_1x01_P2.00mm_Vertical"
 			(at 257.81 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -11191,7 +11191,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinSocket_2.00mm:PinSocket_1x01_P2.00mm_Vertical"
 			(at 114.3 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -12014,7 +12014,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinSocket_2.00mm:PinSocket_1x01_P2.00mm_Vertical"
 			(at 119.38 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -12173,7 +12173,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinSocket_2.00mm:PinSocket_1x01_P2.00mm_Vertical"
 			(at 245.11 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -12908,7 +12908,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinSocket_2.00mm:PinSocket_1x01_P2.00mm_Vertical"
 			(at 115.57 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -13796,7 +13796,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinSocket_2.00mm:PinSocket_1x01_P2.00mm_Vertical"
 			(at 123.19 74.93 0)
 			(hide yes)
 			(show_name no)
