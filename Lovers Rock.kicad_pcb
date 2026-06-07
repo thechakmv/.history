@@ -5046,7 +5046,7 @@
 	(footprint "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "45099729-1da8-475f-8c8c-98893e4f5035")
-		(at 198.5 109.5 180)
+		(at 200.62 106.5 180)
 		(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
 		(tags "C Disc series Radial pin pitch 5.00mm diameter 5mm width 2.5mm Capacitor")
 		(property "Reference" "Cin7"
@@ -16418,7 +16418,7 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "c7263589-8a45-4d63-9326-f61f13e681f6")
-		(at 209 109.5 180)
+		(at 211.12 106.5 180)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R24"
@@ -22042,14 +22042,6 @@
 		(layer "F.Cu")
 		(net "Vref")
 		(uuid "e3d619cb-3f0c-4f96-8ad2-c1f8bbecfe83")
-	)
-	(segment
-		(start 198.848703 119.651297)
-		(end 209 109.5)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "Vref")
-		(uuid "e5e6daa3-b191-4004-9369-d3f1463211b6")
 	)
 	(segment
 		(start 187.63064 88.36936)
