@@ -21367,12 +21367,28 @@
 		(uuid "42c33772-3bc2-4e84-885b-d53308c6986e")
 	)
 	(via
+		(at 181.226294 109.303505)
+		(size 0.9)
+		(drill 0.4)
+		(layers "F.Cu" "B.Cu")
+		(net "")
+		(uuid "48153a1a-00dc-417b-9fea-8dba3b9a9cb2")
+	)
+	(via
 		(at 155.197884 107.723209)
 		(size 0.9)
 		(drill 0.4)
 		(layers "F.Cu" "B.Cu")
 		(net "")
 		(uuid "79c853af-3889-4de8-9310-e7f1959ff2a4")
+	)
+	(via
+		(at 189.290453 109.233786)
+		(size 0.9)
+		(drill 0.4)
+		(layers "F.Cu" "B.Cu")
+		(net "")
+		(uuid "9b21d333-05c2-4d13-8c62-c6804e344e9d")
 	)
 	(via
 		(at 165.46981 100.96047)
