@@ -1950,6 +1950,7 @@
 		(property "Value" "LED"
 			(at 0 4.5 90)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "0ddd914a-e2bf-4667-af5d-b8d47eed7d7f")
 			(effects
 				(font
@@ -9414,6 +9415,7 @@
 		(property "Value" "LED"
 			(at 2.5 0 90)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "2ef6a8c7-f15f-45d0-be3c-c43b020e30b6")
 			(effects
 				(font
@@ -9864,6 +9866,7 @@
 		(property "Value" "LED"
 			(at 0 4.5 90)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "d6e1e304-bdaf-4fef-8413-0893781a326d")
 			(effects
 				(font
