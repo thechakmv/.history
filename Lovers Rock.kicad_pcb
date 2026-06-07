@@ -21130,19 +21130,18 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 		(layer "B.Cu")
 		(uuid "4a57057d-1ccd-444e-bc65-8655b16ea39a")
-		(at 172.69 114.5 180)
+		(at 175.5 126 180)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R2"
-			(at 3.81 2.37 0)
-			(layer "B.SilkS")
+			(at 3.81 2.37 -0)
+			(layer "F.SilkS")
 			(uuid "dc4eedb7-7dd9-43a2-849d-8796bbb762d8")
 			(effects
 				(font
 					(size 1 1)
 					(thickness 0.15)
 				)
-				(justify mirror)
 			)
 		)
 		(property "Value" "10K"
