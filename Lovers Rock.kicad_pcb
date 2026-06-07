@@ -21676,6 +21676,14 @@
 		(uuid "f57c4f0b-5d36-46d3-b8f8-131d4d7706c1")
 	)
 	(segment
+		(start 216.5 105)
+		(end 212.5 101)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "Vref")
+		(uuid "0338e727-405b-4fd7-ad24-6b1480c5d647")
+	)
+	(segment
 		(start 201 86.5)
 		(end 199.570177 87.929823)
 		(width 0.5)
@@ -21820,6 +21828,14 @@
 		(uuid "739266c5-5108-4764-9870-8a92e102fd4d")
 	)
 	(segment
+		(start 216.5 111)
+		(end 216.5 105)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "Vref")
+		(uuid "848420ca-44f9-4550-a28c-bb5a0fdc91dc")
+	)
+	(segment
 		(start 208.5 86.5)
 		(end 205 86.5)
 		(width 0.5)
@@ -21866,6 +21882,14 @@
 		(layer "F.Cu")
 		(net "Vref")
 		(uuid "8f4ee16d-00b7-41ef-b477-75e7141b9686")
+	)
+	(segment
+		(start 216.5 114)
+		(end 216.5 111)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "Vref")
+		(uuid "8fe1049d-e487-4801-bef2-6c24b767d60a")
 	)
 	(segment
 		(start 162.61465 114.917454)
@@ -22042,6 +22066,14 @@
 		(layer "F.Cu")
 		(net "Vref")
 		(uuid "fbb74c75-7583-4d24-857c-f16a0d562cc0")
+	)
+	(segment
+		(start 216.5 118)
+		(end 216.5 114)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "Vref")
+		(uuid "fd70706a-63ff-489c-a2ef-cebed171ef36")
 	)
 	(segment
 		(start 117 93.81)
