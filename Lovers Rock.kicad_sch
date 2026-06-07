@@ -2136,6 +2136,12 @@
 		(uuid "4c13dff6-5a78-4999-807e-600623f5ac0d")
 	)
 	(junction
+		(at 124.46 69.85)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4c887090-f552-4586-b777-6a9850186e1a")
+	)
+	(junction
 		(at 57.15 69.85)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2260,12 +2266,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9cdb6d4e-5074-45df-b963-f56ca9895886")
-	)
-	(junction
-		(at 119.38 69.85)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9ea85c4e-c81e-433e-ac91-84fcffebbffe")
 	)
 	(junction
 		(at 247.65 69.85)
@@ -2736,16 +2736,6 @@
 			(type default)
 		)
 		(uuid "303fc90c-7f20-486c-b7fa-c10ea115865e")
-	)
-	(wire
-		(pts
-			(xy 124.46 69.85) (xy 119.38 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "31ed74e7-e9ec-4cdb-b60f-4ccb0558c663")
 	)
 	(wire
 		(pts
@@ -3949,7 +3939,7 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 69.85) (xy 119.38 69.85)
+			(xy 115.57 69.85) (xy 124.46 69.85)
 		)
 		(stroke
 			(width 0)
@@ -12839,7 +12829,7 @@
 			)
 		)
 		(property "Value" "3pdt1 output"
-			(at 114.554 60.96 90)
+			(at 106.172 59.69 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13706,7 +13696,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x01_Socket")
-		(at 119.38 74.93 270)
+		(at 124.46 74.93 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13716,7 +13706,7 @@
 		(dnp no)
 		(uuid "ddf51590-10de-4dab-b1b9-43a4e6deeccf")
 		(property "Reference" "J10"
-			(at 118.11 75.5651 90)
+			(at 123.19 75.5651 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13727,7 +13717,7 @@
 			)
 		)
 		(property "Value" "3pdt2 PCB input"
-			(at 131.064 77.978 90)
+			(at 136.144 77.978 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13738,7 +13728,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 119.38 74.93 0)
+			(at 124.46 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13749,7 +13739,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 119.38 74.93 0)
+			(at 124.46 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13760,7 +13750,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 119.38 74.93 0)
+			(at 124.46 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
