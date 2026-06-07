@@ -5649,7 +5649,7 @@
 				)
 			)
 		)
-		(property "Value" "3pdt1 input"
+		(property "Value" "output gnd"
 			(at 258.445 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
