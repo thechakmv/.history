@@ -7598,7 +7598,7 @@
 	(footprint "Connector_PinSocket_2.00mm:PinSocket_1x01_P2.00mm_Vertical"
 		(layer "F.Cu")
 		(uuid "6d157c72-dc02-48a3-9ab8-ecdf1f8d3d30")
-		(at 129 84)
+		(at 128.5 85)
 		(descr "Through hole straight socket strip, 1x01, 2.00mm pitch, single row (from Kicad 4.0.7), script generated")
 		(tags "Through hole socket strip THT 1x01 2.00mm single row")
 		(property "Reference" "J4"
@@ -14686,7 +14686,7 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "Rpull1"
-			(at 3.275313 2.151068 0)
+			(at 2.87378 2.208429 0)
 			(layer "F.SilkS")
 			(uuid "be14722e-9052-4fce-9197-bfcfe8bc6538")
 			(effects
