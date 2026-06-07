@@ -1684,11 +1684,11 @@
 	(footprint "Connector_PinSocket_2.00mm:PinSocket_1x01_P2.00mm_Vertical"
 		(layer "F.Cu")
 		(uuid "0b22cf6f-abe0-41d7-8cae-56c1b40bf988")
-		(at 194 107.5)
+		(at 187.5 114 90)
 		(descr "Through hole straight socket strip, 1x01, 2.00mm pitch, single row (from Kicad 4.0.7), script generated")
 		(tags "Through hole socket strip THT 1x01 2.00mm single row")
 		(property "Reference" "J14"
-			(at 0 -2.5 0)
+			(at 0 -2.5 90)
 			(layer "F.SilkS")
 			(uuid "e0ba4f12-f467-4f3e-b679-dcbcf164e277")
 			(effects
@@ -1699,7 +1699,7 @@
 			)
 		)
 		(property "Value" "3pdt2 9V"
-			(at 0 2.5 0)
+			(at 0 2.5 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a50c152e-45aa-4035-9746-1f8fda88507a")
@@ -1711,7 +1711,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7e769ff5-b067-4335-b2ea-41ac885258b9")
@@ -1722,7 +1722,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "2db4f744-2f67-4186-8a0c-d8fb86a6a1f6")
@@ -1733,7 +1733,7 @@
 			)
 		)
 		(property "KiLib_Generator" "connector/pin_header_socket"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "a67d2f78-3cdf-40f5-8334-6150d1c81353")
@@ -1757,6 +1757,36 @@
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
+			(start 1.06 -1.06)
+			(end 1.06 0)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "f59404a8-edf0-40a7-9a12-e31100c39662")
+		)
+		(fp_line
+			(start 0 -1.06)
+			(end 1.06 -1.06)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "6ba8ddd1-2c68-4e9f-b712-09099b655b71")
+		)
+		(fp_line
+			(start 1.06 0.94)
+			(end 1.06 1.06)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "7ab8e0fd-8926-49ca-8813-20397b2eb602")
+		)
+		(fp_line
 			(start -1.06 0.94)
 			(end -1.06 1.06)
 			(stroke
@@ -1777,34 +1807,14 @@
 			(uuid "7dc45641-683c-4e8b-8238-764422f4dad5")
 		)
 		(fp_line
-			(start 0 -1.06)
-			(end 1.06 -1.06)
+			(start 1.5 -1.5)
+			(end 1.5 1.5)
 			(stroke
-				(width 0.12)
+				(width 0.05)
 				(type solid)
 			)
-			(layer "F.SilkS")
-			(uuid "6ba8ddd1-2c68-4e9f-b712-09099b655b71")
-		)
-		(fp_line
-			(start 1.06 -1.06)
-			(end 1.06 0)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "f59404a8-edf0-40a7-9a12-e31100c39662")
-		)
-		(fp_line
-			(start 1.06 0.94)
-			(end 1.06 1.06)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "7ab8e0fd-8926-49ca-8813-20397b2eb602")
+			(layer "F.CrtYd")
+			(uuid "c481fb16-219d-401c-9393-a3986d749a9d")
 		)
 		(fp_line
 			(start -1.5 -1.5)
@@ -1817,26 +1827,6 @@
 			(uuid "3c73fb10-f86a-47fb-b707-33891fbedb7b")
 		)
 		(fp_line
-			(start -1.5 1.5)
-			(end -1.5 -1.5)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "acf628db-ebc8-4585-b890-a2e5a90b0b0c")
-		)
-		(fp_line
-			(start 1.5 -1.5)
-			(end 1.5 1.5)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "c481fb16-219d-401c-9393-a3986d749a9d")
-		)
-		(fp_line
 			(start 1.5 1.5)
 			(end -1.5 1.5)
 			(stroke
@@ -1847,24 +1837,14 @@
 			(uuid "894990fb-64ef-42ac-9707-df629186e301")
 		)
 		(fp_line
-			(start -1 -1)
-			(end 0.5 -1)
+			(start -1.5 1.5)
+			(end -1.5 -1.5)
 			(stroke
-				(width 0.1)
+				(width 0.05)
 				(type solid)
 			)
-			(layer "F.Fab")
-			(uuid "1c71c632-95d0-4401-922a-961dea79d8e8")
-		)
-		(fp_line
-			(start -1 1)
-			(end -1 -1)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "37c58717-0c47-4b6c-afff-d220718b7e12")
+			(layer "F.CrtYd")
+			(uuid "acf628db-ebc8-4585-b890-a2e5a90b0b0c")
 		)
 		(fp_line
 			(start 0.5 -1)
@@ -1875,6 +1855,16 @@
 			)
 			(layer "F.Fab")
 			(uuid "933a2305-b82a-4750-8291-5820f9f22182")
+		)
+		(fp_line
+			(start -1 -1)
+			(end 0.5 -1)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "1c71c632-95d0-4401-922a-961dea79d8e8")
 		)
 		(fp_line
 			(start 1 -0.5)
@@ -1896,8 +1886,18 @@
 			(layer "F.Fab")
 			(uuid "efbe5d83-7e40-491e-916c-f066e47606fe")
 		)
+		(fp_line
+			(start -1 1)
+			(end -1 -1)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "37c58717-0c47-4b6c-afff-d220718b7e12")
+		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "01bbad34-cba7-4d88-9b2b-c617765be128")
 			(effects
@@ -1908,7 +1908,7 @@
 			)
 		)
 		(pad "1" thru_hole rect
-			(at 0 0)
+			(at 0 0 90)
 			(size 1.35 1.35)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
@@ -13041,11 +13041,11 @@
 	(footprint "Connector_PinSocket_2.00mm:PinSocket_1x01_P2.00mm_Vertical"
 		(layer "F.Cu")
 		(uuid "a72b47d3-5caf-4264-92b9-4dc784a6a448")
-		(at 190.5 107.5)
+		(at 187.5 117.5 90)
 		(descr "Through hole straight socket strip, 1x01, 2.00mm pitch, single row (from Kicad 4.0.7), script generated")
 		(tags "Through hole socket strip THT 1x01 2.00mm single row")
 		(property "Reference" "J12"
-			(at -1.5 2.5 0)
+			(at -1.5 2.5 90)
 			(layer "F.SilkS")
 			(uuid "c0e8dbce-c65b-4536-9a05-a8127a05413a")
 			(effects
@@ -13056,7 +13056,7 @@
 			)
 		)
 		(property "Value" "3pdt1 9V"
-			(at 0 2.5 0)
+			(at 0 2.5 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "dc20bd88-f99c-42f7-8c7d-d087b758d942")
@@ -13068,7 +13068,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "9bf9a122-becf-4d7e-9a70-9b48370a0cbc")
@@ -13079,7 +13079,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "015469a8-3228-4ac3-a007-483d311c6bb4")
@@ -13090,7 +13090,7 @@
 			)
 		)
 		(property "KiLib_Generator" "connector/pin_header_socket"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "2402c475-2859-43a1-845c-a5a3ed705ae4")
@@ -13114,6 +13114,36 @@
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
+			(start 1.06 -1.06)
+			(end 1.06 0)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "66c2fcdb-f6a3-43d2-94fc-c44dcd3d0077")
+		)
+		(fp_line
+			(start 0 -1.06)
+			(end 1.06 -1.06)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "b40e250c-4adb-4c9c-b29c-8433c512a29c")
+		)
+		(fp_line
+			(start 1.06 0.94)
+			(end 1.06 1.06)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "e5a7145a-f886-4a97-a721-2fa1da417f91")
+		)
+		(fp_line
 			(start -1.06 0.94)
 			(end -1.06 1.06)
 			(stroke
@@ -13134,34 +13164,14 @@
 			(uuid "6d60f7a0-20df-4f8e-a496-c55b4f0745ae")
 		)
 		(fp_line
-			(start 0 -1.06)
-			(end 1.06 -1.06)
+			(start 1.5 -1.5)
+			(end 1.5 1.5)
 			(stroke
-				(width 0.12)
+				(width 0.05)
 				(type solid)
 			)
-			(layer "F.SilkS")
-			(uuid "b40e250c-4adb-4c9c-b29c-8433c512a29c")
-		)
-		(fp_line
-			(start 1.06 -1.06)
-			(end 1.06 0)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "66c2fcdb-f6a3-43d2-94fc-c44dcd3d0077")
-		)
-		(fp_line
-			(start 1.06 0.94)
-			(end 1.06 1.06)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "e5a7145a-f886-4a97-a721-2fa1da417f91")
+			(layer "F.CrtYd")
+			(uuid "91d9bb9e-4600-4e20-b020-4abba60e4860")
 		)
 		(fp_line
 			(start -1.5 -1.5)
@@ -13174,26 +13184,6 @@
 			(uuid "e921f4cb-eda9-42c2-a2ff-bbe900af7ae9")
 		)
 		(fp_line
-			(start -1.5 1.5)
-			(end -1.5 -1.5)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "5a76b5b7-d720-4cb3-98e7-439f994c6d30")
-		)
-		(fp_line
-			(start 1.5 -1.5)
-			(end 1.5 1.5)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "91d9bb9e-4600-4e20-b020-4abba60e4860")
-		)
-		(fp_line
 			(start 1.5 1.5)
 			(end -1.5 1.5)
 			(stroke
@@ -13204,24 +13194,14 @@
 			(uuid "67279cee-cb2e-4f29-a5f0-4407d2588320")
 		)
 		(fp_line
-			(start -1 -1)
-			(end 0.5 -1)
+			(start -1.5 1.5)
+			(end -1.5 -1.5)
 			(stroke
-				(width 0.1)
+				(width 0.05)
 				(type solid)
 			)
-			(layer "F.Fab")
-			(uuid "d9c6fef0-44dd-4683-92a5-b8891ec3782d")
-		)
-		(fp_line
-			(start -1 1)
-			(end -1 -1)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "972710bf-4e41-41e8-ac51-684f1d3f4c4e")
+			(layer "F.CrtYd")
+			(uuid "5a76b5b7-d720-4cb3-98e7-439f994c6d30")
 		)
 		(fp_line
 			(start 0.5 -1)
@@ -13232,6 +13212,16 @@
 			)
 			(layer "F.Fab")
 			(uuid "a9004b84-442d-458c-99c0-d7016ac2a027")
+		)
+		(fp_line
+			(start -1 -1)
+			(end 0.5 -1)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "d9c6fef0-44dd-4683-92a5-b8891ec3782d")
 		)
 		(fp_line
 			(start 1 -0.5)
@@ -13253,8 +13243,18 @@
 			(layer "F.Fab")
 			(uuid "c4a8b69a-b748-4ee5-9298-98f4f0768a66")
 		)
+		(fp_line
+			(start -1 1)
+			(end -1 -1)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "972710bf-4e41-41e8-ac51-684f1d3f4c4e")
+		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "ce05699a-60b8-48da-a179-454a89311831")
 			(effects
@@ -13265,7 +13265,7 @@
 			)
 		)
 		(pad "1" thru_hole rect
-			(at 0 0)
+			(at 0 0 90)
 			(size 1.35 1.35)
 			(drill 0.8)
 			(layers "*.Cu" "*.Mask")
@@ -21722,28 +21722,12 @@
 		(uuid "117ead08-fe30-498c-8448-895c5c6d3ad3")
 	)
 	(segment
-		(start 172.353306 110.935493)
-		(end 172 110.935493)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "Vref")
-		(uuid "1184f7bb-b6c9-4d5c-9246-0398bc9e1966")
-	)
-	(segment
 		(start 212.08 98)
 		(end 212.08 100.58)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "Vref")
 		(uuid "1bb03e66-0bf5-44e1-a9d5-5550584ecab9")
-	)
-	(segment
-		(start 172.38 110.962187)
-		(end 172.353306 110.935493)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "Vref")
-		(uuid "1d95429e-d1a8-4425-99f2-e9fb3ebde9fa")
 	)
 	(segment
 		(start 184.296157 91.703843)
