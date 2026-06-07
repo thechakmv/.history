@@ -21868,6 +21868,14 @@
 		(uuid "1b98fca1-5c42-45ab-9792-d9c963f652ba")
 	)
 	(segment
+		(start 174 107)
+		(end 170.5 107)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "+9V")
+		(uuid "263a2fc9-b1cc-4f03-8cc7-b65a9ebdeaf9")
+	)
+	(segment
 		(start 174 108)
 		(end 174 107)
 		(width 0.5)
