@@ -6919,7 +6919,7 @@
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D3"
-			(at 9.62 0 90)
+			(at 5.084528 -2.177833 180)
 			(layer "F.SilkS")
 			(uuid "c77d2816-d686-4f89-885a-b063e8ea582b")
 			(effects
@@ -9450,7 +9450,7 @@
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D4"
-			(at -1.98293 -0.144496 90)
+			(at 2.617074 -2.12972 180)
 			(layer "F.SilkS")
 			(uuid "3eba9a1b-aeb3-4adf-8e76-a93d50d45fdf")
 			(effects
