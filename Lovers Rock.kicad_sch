@@ -3763,6 +3763,16 @@
 	)
 	(wire
 		(pts
+			(xy 123.19 69.85) (xy 124.46 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bec2010a-ed64-4ce4-a493-b44c85a95c3f")
+	)
+	(wire
+		(pts
 			(xy 74.93 67.31) (xy 78.74 67.31)
 		)
 		(stroke
@@ -13768,7 +13778,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x01_Socket")
-		(at 124.46 74.93 270)
+		(at 123.19 74.93 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13778,7 +13788,7 @@
 		(dnp no)
 		(uuid "ddf51590-10de-4dab-b1b9-43a4e6deeccf")
 		(property "Reference" "J10"
-			(at 123.19 75.5651 90)
+			(at 121.92 75.5651 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13789,7 +13799,7 @@
 			)
 		)
 		(property "Value" "3pdt2 PCB input"
-			(at 136.144 77.978 90)
+			(at 134.874 77.978 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13800,7 +13810,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 124.46 74.93 0)
+			(at 123.19 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13811,7 +13821,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 124.46 74.93 0)
+			(at 123.19 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13822,7 +13832,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 124.46 74.93 0)
+			(at 123.19 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
