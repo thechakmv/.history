@@ -5820,7 +5820,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "3pdt1 input"
+		(property "Value" "input jack"
 			(at 21.59 87.6299 0)
 			(show_name no)
 			(do_not_autoplace no)
