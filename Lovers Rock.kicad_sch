@@ -3813,7 +3813,7 @@
 	)
 	(global_label "Vref"
 		(shape bidirectional)
-		(at 78.74 132.08 0)
+		(at 78.74 135.89 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3823,7 +3823,7 @@
 		)
 		(uuid "403bf7ea-4df0-4c34-bb5d-011eba830484")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 86.5256 132.08 0)
+			(at 86.5256 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
