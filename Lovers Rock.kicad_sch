@@ -2250,6 +2250,12 @@
 		(uuid "90d09abb-a050-43c4-b357-15e0b9c29ede")
 	)
 	(junction
+		(at 119.38 69.85)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "997ba2ab-93e4-4f6d-a27c-88692e4d8d66")
+	)
+	(junction
 		(at 200.66 43.18)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3709,6 +3715,16 @@
 	)
 	(wire
 		(pts
+			(xy 119.38 69.85) (xy 124.46 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc4bccb5-a6b2-4542-9faf-f11dc0f334c2")
+	)
+	(wire
+		(pts
 			(xy 252.73 128.27) (xy 252.73 125.73)
 		)
 		(stroke
@@ -3939,7 +3955,7 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 69.85) (xy 124.46 69.85)
+			(xy 115.57 69.85) (xy 119.38 69.85)
 		)
 		(stroke
 			(width 0)
@@ -11990,6 +12006,84 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Conn_01x01_Socket")
+		(at 119.38 64.77 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "af703ca6-37eb-4ccb-8bc5-63b95d3bdf57")
+		(property "Reference" "J11"
+			(at 120.65 64.1349 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "3pdt1 output"
+			(at 107.95 60.452 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 119.38 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated"
+			(at 119.38 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0a510201-6cac-45ed-8f05-41f30f5ac141")
+		)
+		(instances
+			(project "Lovers Rock"
+				(path "/3f9730e4-9df3-46ea-b8ca-7b3bc73fee8a"
+					(reference "J11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 78.74 118.11 180)
 		(unit 1)
@@ -12829,7 +12923,7 @@
 			)
 		)
 		(property "Value" "3pdt1 output"
-			(at 106.172 59.69 90)
+			(at 104.14 60.452 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
