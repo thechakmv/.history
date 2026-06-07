@@ -21159,8 +21159,8 @@
 		)
 	)
 	(gr_rect
-		(start 111 78.5)
-		(end 221 123)
+		(start 112 79)
+		(end 222 123.5)
 		(stroke
 			(width 0.2)
 			(type solid)
