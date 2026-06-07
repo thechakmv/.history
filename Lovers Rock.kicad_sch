@@ -2352,12 +2352,6 @@
 		(uuid "ec5d98d7-fc8a-4e66-825e-430c6f326059")
 	)
 	(junction
-		(at 184.15 97.79)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ef6d6727-0df8-4b59-8d9e-db2de25d9c3a")
-	)
-	(junction
 		(at 78.74 82.55)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5566,104 +5560,6 @@
 			(project "Lovers Rock"
 				(path "/3f9730e4-9df3-46ea-b8ca-7b3bc73fee8a"
 					(reference "R11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Amplifier_Operational:TL072")
-		(at 191.77 100.33 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "10f87d1b-0e69-428f-8254-cb37b5d1c329")
-		(property "Reference" "U3"
-			(at 191.77 90.17 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TL072"
-			(at 191.77 92.71 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_DIP:DIP-8_W7.62mm_Socket"
-			(at 191.77 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tl071.pdf"
-			(at 191.77 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Dual Low-Noise JFET-Input Operational Amplifiers, DIP-8/SOIC-8"
-			(at 191.77 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "7"
-			(uuid "710a7ec4-5482-420e-a3b4-328754745164")
-		)
-		(pin "6"
-			(uuid "c5cfadbe-3cd1-423a-87bc-dcb8f5baedf6")
-		)
-		(pin "2"
-			(uuid "728f1a8a-2e97-4b71-a853-5701a5314bd7")
-		)
-		(pin "4"
-			(uuid "deba61b2-c53f-4355-a23b-d4adfaacbde8")
-		)
-		(pin "1"
-			(uuid "0750c60f-a03c-4fca-841f-0a4375300606")
-		)
-		(pin "3"
-			(uuid "f6efcc50-5bf2-4b17-af97-4b33cc16e405")
-		)
-		(pin "8"
-			(uuid "8fe06187-b91e-421a-b06d-c71082a77df6")
-		)
-		(pin "5"
-			(uuid "5948dc9c-b217-4981-8182-fa9bc22fc10a")
-		)
-		(instances
-			(project "Lovers Rock"
-				(path "/3f9730e4-9df3-46ea-b8ca-7b3bc73fee8a"
-					(reference "U3")
 					(unit 1)
 				)
 			)
@@ -10101,6 +9997,104 @@
 			(project "Lovers Rock"
 				(path "/3f9730e4-9df3-46ea-b8ca-7b3bc73fee8a"
 					(reference "#PWR028")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Amplifier_Operational:TL072")
+		(at 184.15 127 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7b8ae8e6-127d-4626-8afc-5e5ac51b95e5")
+		(property "Reference" "U3"
+			(at 184.15 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TL072"
+			(at 184.15 119.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_DIP:DIP-8_W7.62mm_Socket"
+			(at 184.15 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tl071.pdf"
+			(at 184.15 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Dual Low-Noise JFET-Input Operational Amplifiers, DIP-8/SOIC-8"
+			(at 184.15 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "7"
+			(uuid "710a7ec4-5482-420e-a3b4-328754745164")
+		)
+		(pin "6"
+			(uuid "c5cfadbe-3cd1-423a-87bc-dcb8f5baedf6")
+		)
+		(pin "2"
+			(uuid "bad2a7f4-0887-47df-80be-66806a2fd464")
+		)
+		(pin "4"
+			(uuid "deba61b2-c53f-4355-a23b-d4adfaacbde8")
+		)
+		(pin "1"
+			(uuid "216f8900-24c1-4d9f-a43a-e349262279ec")
+		)
+		(pin "3"
+			(uuid "20241531-b612-4026-aec2-48d0e611ad83")
+		)
+		(pin "8"
+			(uuid "8fe06187-b91e-421a-b06d-c71082a77df6")
+		)
+		(pin "5"
+			(uuid "5948dc9c-b217-4981-8182-fa9bc22fc10a")
+		)
+		(instances
+			(project "Lovers Rock"
+				(path "/3f9730e4-9df3-46ea-b8ca-7b3bc73fee8a"
+					(reference "U3")
 					(unit 1)
 				)
 			)
