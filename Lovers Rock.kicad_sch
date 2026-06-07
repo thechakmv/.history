@@ -12832,7 +12832,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Conn_01x01_Socket"
+		(property "Value" "3pdt1 output"
 			(at 117.094 60.96 90)
 			(show_name no)
 			(do_not_autoplace no)
