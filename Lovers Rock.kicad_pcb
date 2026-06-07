@@ -22676,6 +22676,22 @@
 		(uuid "ff8039a0-9922-487d-84f2-c25d1d9386fb")
 	)
 	(segment
+		(start 171.5 101.12)
+		(end 175.078472 104.698472)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "Sumin")
+		(uuid "2e124459-0ef5-4ef9-998c-c71b1b7477ad")
+	)
+	(segment
+		(start 175.078472 104.698472)
+		(end 179.491241 104.698472)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "Sumin")
+		(uuid "6b0b1f4c-a6b9-475a-b562-b9d47232c036")
+	)
+	(segment
 		(start 154.855504 85.644496)
 		(end 155 85.5)
 		(width 0.25)
