@@ -4218,7 +4218,7 @@
 		(dnp no)
 		(uuid "009254d3-27b7-46be-87f9-e81fd2a28763")
 		(property "Reference" "C21"
-			(at 166.3699 66.04 90)
+			(at 168.402 64.516 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
