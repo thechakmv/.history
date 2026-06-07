@@ -2352,6 +2352,12 @@
 		(uuid "ec5d98d7-fc8a-4e66-825e-430c6f326059")
 	)
 	(junction
+		(at 132.08 62.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ee50b84e-c3cc-4988-b7f7-a777efea14a7")
+	)
+	(junction
 		(at 78.74 82.55)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2545,6 +2551,16 @@
 	)
 	(wire
 		(pts
+			(xy 134.62 59.69) (xy 134.62 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b8f1b00-8bac-47e8-84d9-e6c99f2f3088")
+	)
+	(wire
+		(pts
 			(xy 158.75 80.01) (xy 158.75 81.28)
 		)
 		(stroke
@@ -2735,6 +2751,16 @@
 	)
 	(wire
 		(pts
+			(xy 151.13 59.69) (xy 152.4 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "37604920-1a26-468a-b9f8-60a945186377")
+	)
+	(wire
+		(pts
 			(xy 276.86 76.2) (xy 280.67 76.2)
 		)
 		(stroke
@@ -2852,6 +2878,16 @@
 			(type default)
 		)
 		(uuid "4894b168-6a08-4760-be48-08ae5a44cc34")
+	)
+	(wire
+		(pts
+			(xy 143.51 59.69) (xy 134.62 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4903c581-a76a-4424-afce-5af85a356487")
 	)
 	(wire
 		(pts
@@ -3075,7 +3111,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 59.69) (xy 132.08 67.31)
+			(xy 132.08 59.69) (xy 132.08 62.23)
 		)
 		(stroke
 			(width 0)
@@ -3425,6 +3461,16 @@
 	)
 	(wire
 		(pts
+			(xy 134.62 62.23) (xy 132.08 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "987a905a-ad7c-49de-b7f4-cc547d176ac8")
+	)
+	(wire
+		(pts
 			(xy 212.09 72.39) (xy 212.09 74.93)
 		)
 		(stroke
@@ -3632,6 +3678,16 @@
 			(type default)
 		)
 		(uuid "b59fbb40-f81b-4450-9646-e8a78797a13b")
+	)
+	(wire
+		(pts
+			(xy 132.08 62.23) (xy 132.08 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b8f7f447-ba95-4bf8-ba29-a778dcfead60")
 	)
 	(wire
 		(pts
@@ -7733,6 +7789,85 @@
 	)
 	(symbol
 		(lib_id "Device:C")
+		(at 147.32 59.69 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "58be057e-3162-4d44-9eca-db6f45fa15cc")
+		(property "Reference" "Cin10"
+			(at 147.32 52.07 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 147.32 54.61 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
+			(at 151.13 58.7248 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 147.32 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 147.32 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d61cfaad-6d5f-44fd-8e31-b4c2d4a1fc13")
+		)
+		(pin "2"
+			(uuid "779f7479-96c9-42a6-b277-af94d6166660")
+		)
+		(instances
+			(project "Lovers Rock"
+				(path "/3f9730e4-9df3-46ea-b8ca-7b3bc73fee8a"
+					(reference "Cin10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
 		(at 133.35 39.37 90)
 		(unit 1)
 		(body_style 1)
@@ -10635,6 +10770,84 @@
 			(project "Lovers Rock"
 				(path "/3f9730e4-9df3-46ea-b8ca-7b3bc73fee8a"
 					(reference "#PWR04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 152.4 59.69 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "95883185-863c-4f53-a3d2-72ff3f6520ab")
+		(property "Reference" "#PWR016"
+			(at 158.75 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 156.21 59.6899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 152.4 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 152.4 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 152.4 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "217ae61c-40bd-4229-9bf8-9164a4645257")
+		)
+		(instances
+			(project "Lovers Rock"
+				(path "/3f9730e4-9df3-46ea-b8ca-7b3bc73fee8a"
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
