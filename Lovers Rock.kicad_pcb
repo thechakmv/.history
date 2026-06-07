@@ -1684,7 +1684,7 @@
 	(footprint "Connector_PinSocket_2.00mm:PinSocket_1x01_P2.00mm_Vertical"
 		(layer "F.Cu")
 		(uuid "0b22cf6f-abe0-41d7-8cae-56c1b40bf988")
-		(at 191 118)
+		(at 174 107)
 		(descr "Through hole straight socket strip, 1x01, 2.00mm pitch, single row (from Kicad 4.0.7), script generated")
 		(tags "Through hole socket strip THT 1x01 2.00mm single row")
 		(property "Reference" "J14"
@@ -13729,7 +13729,7 @@
 	(footprint "Connector_PinSocket_2.00mm:PinSocket_1x01_P2.00mm_Vertical"
 		(layer "F.Cu")
 		(uuid "a72b47d3-5caf-4264-92b9-4dc784a6a448")
-		(at 185.908431 118.128165)
+		(at 170.5 107)
 		(descr "Through hole straight socket strip, 1x01, 2.00mm pitch, single row (from Kicad 4.0.7), script generated")
 		(tags "Through hole socket strip THT 1x01 2.00mm single row")
 		(property "Reference" "J12"
@@ -13746,6 +13746,7 @@
 		(property "Value" "3pdt1 9V"
 			(at 0 2.5 0)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "dc20bd88-f99c-42f7-8c7d-d087b758d942")
 			(effects
 				(font
