@@ -22215,7 +22215,7 @@
 		)
 	)
 	(gr_text "Lovers Rock\nPCB\n"
-		(at 162.5 80 0)
+		(at 142 80 0)
 		(layer "F.SilkS")
 		(uuid "2572b566-a145-4b96-8803-173bc4dfb0bf")
 		(effects
