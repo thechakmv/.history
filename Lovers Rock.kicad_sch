@@ -2450,6 +2450,12 @@
 		(uuid "c8d2cae9-0c4b-4f7e-8f4b-dd4b2ca74c75")
 	)
 	(junction
+		(at 46.99 165.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c9ddc0d6-4a6c-42be-842f-4f5f34eacf9e")
+	)
+	(junction
 		(at 102.87 87.63)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2689,6 +2695,16 @@
 	)
 	(wire
 		(pts
+			(xy 38.1 171.45) (xy 35.56 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1dc71c91-e06e-4614-b8e0-45627017324c")
+	)
+	(wire
+		(pts
 			(xy 191.77 80.01) (xy 191.77 81.28)
 		)
 		(stroke
@@ -2739,7 +2755,7 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 170.18) (xy 35.56 171.45)
+			(xy 38.1 170.18) (xy 38.1 171.45)
 		)
 		(stroke
 			(width 0)
@@ -3196,16 +3212,6 @@
 			(type default)
 		)
 		(uuid "601f4649-0f89-4df1-bddc-08bdc929f127")
-	)
-	(wire
-		(pts
-			(xy 44.45 165.1) (xy 54.61 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "606ab989-961b-4248-9912-a5bb7558cec3")
 	)
 	(wire
 		(pts
@@ -4049,7 +4055,7 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 165.1) (xy 39.37 165.1)
+			(xy 38.1 165.1) (xy 39.37 165.1)
 		)
 		(stroke
 			(width 0)
@@ -4356,6 +4362,16 @@
 			(type default)
 		)
 		(uuid "f9fab15a-0fbb-4812-9c9a-aae6d03fe340")
+	)
+	(wire
+		(pts
+			(xy 46.99 165.1) (xy 54.61 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa9c2c74-d87d-40b6-bc2a-2ac2bdaaa0d3")
 	)
 	(wire
 		(pts
@@ -5602,7 +5618,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Jack-DC")
-		(at 27.94 167.64 0)
+		(at 30.48 167.64 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5613,7 +5629,7 @@
 		(fields_autoplaced yes)
 		(uuid "0de412ee-8a39-450c-9148-71bcc9442132")
 		(property "Reference" "J3"
-			(at 27.94 158.75 0)
+			(at 30.48 158.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5623,7 +5639,7 @@
 			)
 		)
 		(property "Value" "Jack-DC"
-			(at 27.94 161.29 0)
+			(at 30.48 161.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5633,7 +5649,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical"
-			(at 29.21 168.656 0)
+			(at 31.75 168.656 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5644,7 +5660,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 29.21 168.656 0)
+			(at 31.75 168.656 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5655,7 +5671,7 @@
 			)
 		)
 		(property "Description" "DC Barrel Jack"
-			(at 27.94 167.64 0)
+			(at 30.48 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
