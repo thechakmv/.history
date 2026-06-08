@@ -2127,7 +2127,7 @@
 		)
 		(uuid "c00d08dc-11fa-4a0b-91fa-91f0ca5767ab")
 	)
-	(text "Input Buffer\n"
+	(text "Gyrator Filter Network\nPeats at 159Hz, 3386Hz"
 		(exclude_from_sim no)
 		(at 221.742 18.796 0)
 		(effects
