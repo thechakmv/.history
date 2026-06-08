@@ -2083,7 +2083,7 @@
 	)
 	(text "Gyrator Filter Network\n"
 		(exclude_from_sim no)
-		(at 275.59 151.13 0)
+		(at 252.73 140.462 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -2095,7 +2095,7 @@
 	)
 	(text "Peats at 159Hz, 3386Hz\nFeeds into Inverting Op amp Summer circuit"
 		(exclude_from_sim no)
-		(at 277.368 158.242 0)
+		(at 254.508 147.574 0)
 		(effects
 			(font
 				(size 1.905 1.905)
