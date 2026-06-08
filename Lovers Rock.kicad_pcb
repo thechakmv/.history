@@ -24684,6 +24684,22 @@
 		(uuid "ecde4eb8-de2f-42d9-b7ce-8cc1d86634d7")
 	)
 	(segment
+		(start 186.290612 84.951768)
+		(end 187.552956 84.951768)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "Net-(D8-A)")
+		(uuid "069809df-2c92-402d-974d-85bb5a83af91")
+	)
+	(segment
+		(start 187.552956 84.951768)
+		(end 189.004724 83.5)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "Net-(D8-A)")
+		(uuid "bddb5264-826f-414a-98b2-568c73bda707")
+	)
+	(segment
 		(start 131.5 118.5)
 		(end 134.5 118.5)
 		(width 0.25)
