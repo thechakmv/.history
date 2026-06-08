@@ -23408,22 +23408,6 @@
 		(uuid "5ed3ad35-3c0c-48d6-9249-72edae9ed781")
 	)
 	(segment
-		(start 172.88 102.5)
-		(end 171.5 101.12)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "Sumin")
-		(uuid "761caeac-e6b4-420c-be56-3cb14d1eae85")
-	)
-	(segment
-		(start 174 102.5)
-		(end 172.88 102.5)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "Sumin")
-		(uuid "7c6466a7-277d-441e-a813-afe58cfdeb3e")
-	)
-	(segment
 		(start 198.768144 99.691856)
 		(end 198.768144 99)
 		(width 0.25)
