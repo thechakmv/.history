@@ -3995,7 +3995,7 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 44.45) (xy 134.62 44.45)
+			(xy 142.24 101.6) (xy 146.05 101.6)
 		)
 		(stroke
 			(width 0)
@@ -12286,7 +12286,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x01_Socket")
-		(at 134.62 39.37 90)
+		(at 146.05 96.52 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12296,7 +12296,7 @@
 		(dnp no)
 		(uuid "af703ca6-37eb-4ccb-8bc5-63b95d3bdf57")
 		(property "Reference" "J11"
-			(at 135.89 38.7349 90)
+			(at 147.32 95.8849 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12307,7 +12307,7 @@
 			)
 		)
 		(property "Value" "3pdt2 input"
-			(at 136.144 36.322 90)
+			(at 147.574 93.472 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12318,7 +12318,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinSocket_2.00mm:PinSocket_1x01_P2.00mm_Vertical"
-			(at 134.62 39.37 0)
+			(at 146.05 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12329,7 +12329,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 134.62 39.37 0)
+			(at 146.05 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12340,7 +12340,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 134.62 39.37 0)
+			(at 146.05 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13179,7 +13179,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x01_Socket")
-		(at 130.81 39.37 90)
+		(at 142.24 96.52 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13189,7 +13189,7 @@
 		(dnp no)
 		(uuid "c9720b3f-0c6c-4447-8273-8c68c5b5cd64")
 		(property "Reference" "J8"
-			(at 132.08 38.7349 90)
+			(at 143.51 95.8849 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13200,7 +13200,7 @@
 			)
 		)
 		(property "Value" "3pdt1 output"
-			(at 119.38 35.052 90)
+			(at 130.81 92.202 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13211,7 +13211,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinSocket_2.00mm:PinSocket_1x01_P2.00mm_Vertical"
-			(at 130.81 39.37 0)
+			(at 142.24 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13222,7 +13222,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 130.81 39.37 0)
+			(at 142.24 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13233,7 +13233,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 130.81 39.37 0)
+			(at 142.24 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
