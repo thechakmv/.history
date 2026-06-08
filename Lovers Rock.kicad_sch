@@ -2244,6 +2244,12 @@
 		(uuid "90d09abb-a050-43c4-b357-15e0b9c29ede")
 	)
 	(junction
+		(at 21.59 85.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "92346357-9877-4d3d-8f16-5e9ed0fbdb2a")
+	)
+	(junction
 		(at 232.41 39.37)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2296,6 +2302,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b0010b40-ab09-48a5-b4c9-04f9981c7935")
+	)
+	(junction
+		(at 68.58 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b0fcaf80-2498-4dd1-adba-fcd1e2e6e901")
 	)
 	(junction
 		(at 163.83 48.26)
@@ -2418,16 +2430,6 @@
 			(type default)
 		)
 		(uuid "065e43aa-23b4-4bf1-81b5-253b560746a1")
-	)
-	(wire
-		(pts
-			(xy 22.86 63.5) (xy 25.4 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "06b2698c-6860-4b78-a03b-0db8c3a37243")
 	)
 	(wire
 		(pts
@@ -2811,6 +2813,16 @@
 	)
 	(wire
 		(pts
+			(xy 21.59 85.09) (xy 21.59 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3c920138-ce53-4042-bacb-05f8aad80d69")
+	)
+	(wire
+		(pts
 			(xy 201.93 30.48) (xy 210.82 30.48)
 		)
 		(stroke
@@ -3051,7 +3063,7 @@
 	)
 	(wire
 		(pts
-			(xy 29.21 85.09) (xy 20.32 85.09)
+			(xy 29.21 85.09) (xy 21.59 85.09)
 		)
 		(stroke
 			(width 0)
@@ -3651,6 +3663,16 @@
 	)
 	(wire
 		(pts
+			(xy 21.59 63.5) (xy 25.4 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2be3f4c-7f47-4b59-8472-553ab84bd13e")
+	)
+	(wire
+		(pts
 			(xy 238.76 130.81) (xy 242.57 130.81)
 		)
 		(stroke
@@ -3878,6 +3900,16 @@
 			(type default)
 		)
 		(uuid "cb4ab421-cd5d-4de5-a568-0b158f3b0d68")
+	)
+	(wire
+		(pts
+			(xy 21.59 85.09) (xy 20.32 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb9e9434-b217-4c90-bc75-f9e4d41f9a65")
 	)
 	(wire
 		(pts
@@ -14348,7 +14380,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x01_Socket")
-		(at 68.58 67.31 270)
+		(at 68.58 71.12 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14358,7 +14390,7 @@
 		(dnp no)
 		(uuid "e40d573e-271a-4c59-9cd3-31e518cd0338")
 		(property "Reference" "J6"
-			(at 69.85 65.4049 90)
+			(at 69.85 69.2149 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14369,7 +14401,7 @@
 			)
 		)
 		(property "Value" "3pdt1 pcb input"
-			(at 66.294 71.882 90)
+			(at 66.294 75.692 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14380,7 +14412,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinSocket_2.00mm:PinSocket_1x01_P2.00mm_Vertical"
-			(at 68.58 67.31 0)
+			(at 68.58 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14391,7 +14423,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 68.58 67.31 0)
+			(at 68.58 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14402,7 +14434,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 68.58 67.31 0)
+			(at 68.58 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
