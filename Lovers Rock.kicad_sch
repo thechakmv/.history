@@ -3371,7 +3371,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 19.05) (xy 99.06 19.05)
+			(xy 95.25 19.05) (xy 99.06 19.05)
 		)
 		(stroke
 			(width 0)
@@ -3831,7 +3831,7 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 29.21) (xy 99.06 29.21)
+			(xy 95.25 29.21) (xy 99.06 29.21)
 		)
 		(stroke
 			(width 0)
@@ -5675,7 +5675,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x01_Socket")
-		(at 83.82 19.05 180)
+		(at 90.17 19.05 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5686,7 +5686,7 @@
 		(fields_autoplaced yes)
 		(uuid "177e16a5-1376-4dd1-b5d4-5d142f70a8cc")
 		(property "Reference" "J17"
-			(at 84.455 13.97 0)
+			(at 90.805 13.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5696,7 +5696,7 @@
 			)
 		)
 		(property "Value" "output gnd"
-			(at 84.455 16.51 0)
+			(at 90.805 16.51 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5706,7 +5706,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinSocket_2.00mm:PinSocket_1x01_P2.00mm_Vertical"
-			(at 83.82 19.05 0)
+			(at 90.17 19.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5717,7 +5717,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 83.82 19.05 0)
+			(at 90.17 19.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5728,7 +5728,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 83.82 19.05 0)
+			(at 90.17 19.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13439,7 +13439,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x01_Socket")
-		(at 85.09 29.21 180)
+		(at 90.17 29.21 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13450,7 +13450,7 @@
 		(fields_autoplaced yes)
 		(uuid "cfe77fac-ae29-434f-a354-9c1fb8cbf356")
 		(property "Reference" "J19"
-			(at 85.725 24.13 0)
+			(at 90.805 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13460,7 +13460,7 @@
 			)
 		)
 		(property "Value" "output jack"
-			(at 85.725 26.67 0)
+			(at 90.805 26.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13470,7 +13470,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinSocket_2.00mm:PinSocket_1x01_P2.00mm_Vertical"
-			(at 85.09 29.21 0)
+			(at 90.17 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13481,7 +13481,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 85.09 29.21 0)
+			(at 90.17 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13492,7 +13492,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 85.09 29.21 0)
+			(at 90.17 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
