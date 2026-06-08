@@ -2086,7 +2086,7 @@
 		(at 75.184 110.49 0)
 		(effects
 			(font
-				(size 2.54 2.54)
+				(size 2.032 2.032)
 				(thickness 0.508)
 				(bold yes)
 			)
@@ -2098,7 +2098,7 @@
 		(at 76.962 117.602 0)
 		(effects
 			(font
-				(size 1.905 1.905)
+				(size 1.524 1.524)
 			)
 		)
 		(uuid "6486e6d7-6e5a-47ea-8a7c-aba930954d45")
