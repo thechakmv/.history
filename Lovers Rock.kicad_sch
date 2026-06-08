@@ -15032,10 +15032,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "f48053e2-bd38-4622-a244-3e2c548d5b99")
 		(property "Reference" "R29"
-			(at 40.64 129.5401 0)
+			(at 49.53 129.794 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15046,7 +15045,7 @@
 			)
 		)
 		(property "Value" "1000"
-			(at 40.64 127.0001 0)
+			(at 50.292 126.746 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
