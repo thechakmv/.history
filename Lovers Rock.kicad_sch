@@ -2147,7 +2147,7 @@
 		)
 		(uuid "9a58da74-55b8-402a-852a-35399906ddc3")
 	)
-	(text "Input Buffer\n"
+	(text "Power"
 		(exclude_from_sim no)
 		(at 36.322 152.654 0)
 		(effects
