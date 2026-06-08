@@ -23416,14 +23416,6 @@
 		(uuid "88785f11-c330-46b2-9815-f467c4a7550f")
 	)
 	(segment
-		(start 175.078472 104.698472)
-		(end 179.491241 104.698472)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "Sumin")
-		(uuid "91debad1-3958-4d56-a47c-bafdca5f6335")
-	)
-	(segment
 		(start 193.512 104.948)
 		(end 195 103.46)
 		(width 0.25)
@@ -23438,14 +23430,6 @@
 		(layer "F.Cu")
 		(net "Sumin")
 		(uuid "b1567489-2427-4c7a-9e11-84c0c95b1f8f")
-	)
-	(segment
-		(start 171.5 101.12)
-		(end 175.078472 104.698472)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "Sumin")
-		(uuid "b74720fa-c6ca-4190-82c3-6386e11be4d4")
 	)
 	(segment
 		(start 186.944247 104.948)
