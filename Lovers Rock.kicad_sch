@@ -6483,7 +6483,7 @@
 		(dnp no)
 		(uuid "2dfabf68-87f1-4fe9-a088-b06c22359002")
 		(property "Reference" "Rpull1"
-			(at 20.32 59.69 0)
+			(at 10.414 59.436 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6494,7 +6494,7 @@
 			)
 		)
 		(property "Value" "1M"
-			(at 20.32 62.23 0)
+			(at 12.446 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7310,7 +7310,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "4a3783fe-fd6b-4891-b0bc-f32b6eadb20d")
 		(property "Reference" "J6"
 			(at 16.51 70.4849 90)
@@ -7324,7 +7323,7 @@
 			)
 		)
 		(property "Value" "3pdt1 pcb input"
-			(at 16.51 73.0249 90)
+			(at 12.954 76.962 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
