@@ -2105,7 +2105,7 @@
 		)
 		(uuid "9a58da74-55b8-402a-852a-35399906ddc3")
 	)
-	(text "Input Buffer\n"
+	(text "Distortion Circuit\n"
 		(exclude_from_sim no)
 		(at 166.878 34.544 0)
 		(effects
