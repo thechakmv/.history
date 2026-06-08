@@ -2052,7 +2052,7 @@
 		)
 	)
 	(junction
-		(at 95.25 82.55)
+		(at 95.25 78.74)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "052aa46e-0d93-4281-bc26-1df067aac3fe")
@@ -2068,6 +2068,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0d4cf87a-228f-4350-8a12-faa49736ddda")
+	)
+	(junction
+		(at 78.74 92.71)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0e2cfc73-171d-4ed6-a375-11e7b855734e")
 	)
 	(junction
 		(at 190.5 34.29)
@@ -2223,7 +2229,7 @@
 		(at 95.25 92.71)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "85b31539-d874-452c-b828-872e998d4c8b")
+		(uuid "7fff4c35-3a8c-4ada-9c81-4c7f6868448e")
 	)
 	(junction
 		(at 158.75 69.85)
@@ -2304,12 +2310,6 @@
 		(uuid "bb6f3b68-f591-47d3-b035-6a5cacbb9e7e")
 	)
 	(junction
-		(at 78.74 92.71)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bb8eee22-ef04-4818-8c33-4ace349c6ee0")
-	)
-	(junction
 		(at 190.5 78.74)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2334,6 +2334,12 @@
 		(uuid "c8d2cae9-0c4b-4f7e-8f4b-dd4b2ca74c75")
 	)
 	(junction
+		(at 95.25 69.85)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "dc60105e-562f-42f8-9787-a15ea43b31b9")
+	)
+	(junction
 		(at 200.66 78.74)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2352,13 +2358,7 @@
 		(uuid "ec3e5b2d-e37b-4854-bf8a-c5ec73c6bf60")
 	)
 	(junction
-		(at 95.25 69.85)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ec5d98d7-fc8a-4e66-825e-430c6f326059")
-	)
-	(junction
-		(at 78.74 82.55)
+		(at 78.74 78.74)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f6ba08b5-3917-4e90-8b2a-b13c12e6a4ba")
@@ -2741,7 +2741,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 82.55) (xy 83.82 82.55)
+			(xy 78.74 78.74) (xy 83.82 78.74)
 		)
 		(stroke
 			(width 0)
@@ -3121,7 +3121,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 72.39) (xy 78.74 82.55)
+			(xy 78.74 72.39) (xy 78.74 78.74)
 		)
 		(stroke
 			(width 0)
@@ -3261,7 +3261,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 82.55) (xy 78.74 92.71)
+			(xy 78.74 78.74) (xy 78.74 92.71)
 		)
 		(stroke
 			(width 0)
@@ -3311,7 +3311,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 82.55) (xy 95.25 82.55)
+			(xy 91.44 78.74) (xy 95.25 78.74)
 		)
 		(stroke
 			(width 0)
@@ -3571,7 +3571,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 69.85) (xy 95.25 82.55)
+			(xy 95.25 69.85) (xy 95.25 78.74)
 		)
 		(stroke
 			(width 0)
@@ -3861,7 +3861,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 82.55) (xy 95.25 92.71)
+			(xy 95.25 78.74) (xy 95.25 92.71)
 		)
 		(stroke
 			(width 0)
@@ -14431,7 +14431,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 87.63 82.55 90)
+		(at 87.63 78.74 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14442,7 +14442,7 @@
 		(fields_autoplaced yes)
 		(uuid "e9b85bde-a22e-4f3b-8758-7749be69e661")
 		(property "Reference" "C2"
-			(at 87.63 74.93 90)
+			(at 87.63 71.12 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14452,7 +14452,7 @@
 			)
 		)
 		(property "Value" "51pF"
-			(at 87.63 77.47 90)
+			(at 87.63 73.66 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14462,7 +14462,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
-			(at 91.44 81.5848 0)
+			(at 91.44 77.7748 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14473,7 +14473,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 87.63 82.55 0)
+			(at 87.63 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14484,7 +14484,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 87.63 82.55 0)
+			(at 87.63 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
