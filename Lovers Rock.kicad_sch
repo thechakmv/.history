@@ -2063,6 +2063,16 @@
 	)
 	(text "\nUnity gain, so doesn't affect output\nNeeded due to high impedance of guitar"
 		(exclude_from_sim no)
+		(at 221.234 18.796 0)
+		(effects
+			(font
+				(size 1.905 1.905)
+			)
+		)
+		(uuid "17d4f5d7-d476-44e5-b221-d388432fbba6")
+	)
+	(text "\nUnity gain, so doesn't affect output\nNeeded due to high impedance of guitar"
+		(exclude_from_sim no)
 		(at 46.482 34.036 0)
 		(effects
 			(font
@@ -2116,6 +2126,18 @@
 			)
 		)
 		(uuid "c00d08dc-11fa-4a0b-91fa-91f0ca5767ab")
+	)
+	(text "Input Buffer\n"
+		(exclude_from_sim no)
+		(at 219.456 11.684 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(thickness 0.508)
+				(bold yes)
+			)
+		)
+		(uuid "c04bac45-7723-4917-b061-7044d6bd155f")
 	)
 	(junction
 		(at 119.38 77.47)
