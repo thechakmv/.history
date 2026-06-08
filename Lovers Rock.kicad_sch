@@ -7400,10 +7400,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "49d2914f-2e51-4458-a0a1-54854253c372")
 		(property "Reference" "D9"
-			(at 40.64 141.2876 90)
+			(at 48.768 139.7 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7414,7 +7413,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 40.64 138.7476 90)
+			(at 49.276 137.668 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
