@@ -2081,6 +2081,16 @@
 		)
 		(uuid "2fff41f4-d9c4-4109-83dc-421636586960")
 	)
+	(text "\nUnity gain, so doesn't affect output\nNeeded due to high impedance of guitar"
+		(exclude_from_sim no)
+		(at 123.952 126.492 0)
+		(effects
+			(font
+				(size 1.905 1.905)
+			)
+		)
+		(uuid "39fbb42e-4379-40fc-8522-deb30748be16")
+	)
 	(text "LED Indicators"
 		(exclude_from_sim no)
 		(at 76.454 119.888 0)
@@ -2158,6 +2168,18 @@
 			)
 		)
 		(uuid "9a58da74-55b8-402a-852a-35399906ddc3")
+	)
+	(text "Input Buffer\n"
+		(exclude_from_sim no)
+		(at 122.174 119.38 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(thickness 0.508)
+				(bold yes)
+			)
+		)
+		(uuid "9d859c49-f1ca-488a-abb0-176785128267")
 	)
 	(text "Power"
 		(exclude_from_sim no)
