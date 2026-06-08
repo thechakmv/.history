@@ -2073,7 +2073,7 @@
 		)
 		(uuid "7e37a1eb-b53d-4213-a6df-ed41f717f223")
 	)
-	(text "\nUnity gain, so doesn't affect output\nNeeded due to high impedance of guitar"
+	(text "Soft clipping Diodes\nVariable gain with Pot1\n330pF cap cuts out high frequencies"
 		(exclude_from_sim no)
 		(at 111.506 49.276 0)
 		(effects
@@ -2085,7 +2085,7 @@
 	)
 	(text "Overdrive Circuit"
 		(exclude_from_sim no)
-		(at 109.728 42.164 0)
+		(at 111.506 40.386 0)
 		(effects
 			(font
 				(size 2.54 2.54)
