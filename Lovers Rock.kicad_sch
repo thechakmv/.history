@@ -4457,17 +4457,17 @@
 	)
 	(global_label "Input"
 		(shape input)
-		(at 16.51 76.2 0)
+		(at 26.67 85.09 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "71123465-ccad-4018-938b-0188a884252b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 24.2727 76.2 0)
+			(at 26.67 92.8527 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4475,7 +4475,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
