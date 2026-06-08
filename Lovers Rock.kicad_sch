@@ -2081,6 +2081,28 @@
 		)
 		(uuid "2fff41f4-d9c4-4109-83dc-421636586960")
 	)
+	(text "Gyrator Filter Network\n"
+		(exclude_from_sim no)
+		(at 275.59 151.13 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(thickness 0.508)
+				(bold yes)
+			)
+		)
+		(uuid "67202729-035e-45c0-be2b-a9ea0dcc5bb5")
+	)
+	(text "Peats at 159Hz, 3386Hz\nFeeds into Inverting Op amp Summer circuit"
+		(exclude_from_sim no)
+		(at 277.368 158.242 0)
+		(effects
+			(font
+				(size 1.905 1.905)
+			)
+		)
+		(uuid "6a40c723-e2eb-43a6-a348-4ee8d18a1385")
+	)
 	(text "Input Buffer\n"
 		(exclude_from_sim no)
 		(at 44.704 26.924 0)
