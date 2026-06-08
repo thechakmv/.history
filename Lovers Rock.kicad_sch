@@ -14316,10 +14316,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "deffd90d-ce36-4037-be55-143a738853e8")
 		(property "Reference" "D3"
-			(at 194.31 73.66 90)
+			(at 186.944 73.66 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14330,7 +14329,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 194.31 76.2 90)
+			(at 183.896 77.216 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
