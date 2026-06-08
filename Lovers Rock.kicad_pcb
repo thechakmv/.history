@@ -22214,7 +22214,7 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "Lovers Rock				Aaron Chakma\nPCB\n"
+	(gr_text "Lovers Rock			Aaron Chakma\nPCB					6/8/26\n"
 		(at 142 80 0)
 		(layer "F.SilkS")
 		(uuid "2572b566-a145-4b96-8803-173bc4dfb0bf")
