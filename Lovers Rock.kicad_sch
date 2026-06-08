@@ -12333,7 +12333,7 @@
 			)
 		)
 		(property "Value" "3pdt2 input"
-			(at 123.19 58.928 90)
+			(at 120.904 61.722 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
