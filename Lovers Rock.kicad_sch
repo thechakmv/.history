@@ -14480,7 +14480,7 @@
 		(dnp no)
 		(uuid "e7560815-0222-400b-b5a5-6975ede29be2")
 		(property "Reference" "J20"
-			(at 83.82 71.7549 90)
+			(at 76.962 70.104 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
