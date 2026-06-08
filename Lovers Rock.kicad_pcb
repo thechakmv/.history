@@ -21906,11 +21906,11 @@
 		)
 	)
 	(gr_rect
-		(start 112.5 79.5)
-		(end 221.5 123)
+		(start 112.5 70)
+		(end 221.5 125)
 		(stroke
 			(width 0.1)
-			(type default)
+			(type solid)
 		)
 		(fill no)
 		(layer "Edge.Cuts")
