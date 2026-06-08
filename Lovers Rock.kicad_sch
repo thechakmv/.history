@@ -2611,16 +2611,6 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 12.7) (xy 53.34 20.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "26f4c060-5b22-4087-aea8-7c7ee4a1b9f3")
-	)
-	(wire
-		(pts
 			(xy 232.41 69.85) (xy 232.41 81.28)
 		)
 		(stroke
@@ -5855,7 +5845,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x01_Socket")
-		(at 58.42 12.7 0)
+		(at 48.26 20.32 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5866,29 +5856,27 @@
 		(fields_autoplaced yes)
 		(uuid "1b0d2e3a-964c-45a3-95e3-dcee66c20839")
 		(property "Reference" "J4"
-			(at 59.69 11.4299 0)
+			(at 48.895 15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "input jack"
-			(at 59.69 13.9699 0)
+			(at 48.895 17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Connector_PinSocket_2.00mm:PinSocket_1x01_P2.00mm_Vertical"
-			(at 58.42 12.7 0)
+			(at 48.26 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5899,7 +5887,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 58.42 12.7 0)
+			(at 48.26 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5910,7 +5898,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 58.42 12.7 0)
+			(at 48.26 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
