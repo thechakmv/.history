@@ -21799,6 +21799,17 @@
 			)
 		)
 	)
+	(gr_rect
+		(start 112.5 79.5)
+		(end 221.5 123)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "e11a1b38-649f-4a90-a3a6-fcc4d70ed7a2")
+	)
 	(gr_text "S1\nPCB Out"
 		(at 163.980294 122.805611 0)
 		(layer "F.SilkS")
