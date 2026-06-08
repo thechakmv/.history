@@ -2148,12 +2148,6 @@
 		(uuid "4d8bdc42-b968-42c3-8019-8082f5e932df")
 	)
 	(junction
-		(at 46.99 66.04)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4e8b843f-bb5b-48aa-9521-bdf252b428d3")
-	)
-	(junction
 		(at 62.23 165.1)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2200,6 +2194,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "64f37576-93c3-4166-9c1d-f085b427caab")
+	)
+	(junction
+		(at 64.77 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "724f5475-53b5-41c9-9220-c2d4556f96d6")
 	)
 	(junction
 		(at 54.61 99.06)
@@ -2268,6 +2268,12 @@
 		(uuid "9cdb6d4e-5074-45df-b963-f56ca9895886")
 	)
 	(junction
+		(at 46.99 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9f8a1b13-02e0-4cdc-8a1b-2acc4ad57380")
+	)
+	(junction
 		(at 207.01 66.04)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2334,12 +2340,6 @@
 		(uuid "c8d2cae9-0c4b-4f7e-8f4b-dd4b2ca74c75")
 	)
 	(junction
-		(at 64.77 66.04)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "cfef6efd-5cf1-453c-bd2d-c5409323a078")
-	)
-	(junction
 		(at 80.01 85.09)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2393,7 +2393,7 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 66.04) (xy 64.77 66.04)
+			(xy 57.15 66.04) (xy 64.77 66.04)
 		)
 		(stroke
 			(width 0)
@@ -3993,7 +3993,7 @@
 	)
 	(wire
 		(pts
-			(xy 46.99 66.04) (xy 54.61 66.04)
+			(xy 46.99 66.04) (xy 49.53 66.04)
 		)
 		(stroke
 			(width 0)
@@ -8529,7 +8529,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 58.42 66.04 90)
+		(at 53.34 66.04 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8540,7 +8540,7 @@
 		(fields_autoplaced yes)
 		(uuid "6541599a-ecc8-489b-aa0e-8c18b987f98c")
 		(property "Reference" "R3"
-			(at 58.42 59.69 90)
+			(at 53.34 59.69 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8550,7 +8550,7 @@
 			)
 		)
 		(property "Value" "470"
-			(at 58.42 62.23 90)
+			(at 53.34 62.23 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8560,7 +8560,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 58.42 67.818 90)
+			(at 53.34 67.818 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8571,7 +8571,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 58.42 66.04 0)
+			(at 53.34 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8582,7 +8582,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 58.42 66.04 0)
+			(at 53.34 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
