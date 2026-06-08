@@ -2051,7 +2051,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "Input Buffer circuit\nUnity gain, so doesn't affect output\nNeeded due to high impedance of guitar"
+	(text "\nUnity gain, so doesn't affect output\nNeeded due to high impedance of guitar"
 		(exclude_from_sim no)
 		(at 46.482 34.036 0)
 		(effects
