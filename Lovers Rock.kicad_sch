@@ -2362,12 +2362,6 @@
 		(uuid "7322a6fa-13c0-4a33-ad97-a624b1cf1641")
 	)
 	(junction
-		(at 213.36 137.16)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "77f67b94-48c7-4949-ae57-e4f74e12441a")
-	)
-	(junction
 		(at 187.96 147.32)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3261,7 +3255,7 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 137.16) (xy 227.33 137.16)
+			(xy 213.36 137.16) (xy 224.79 137.16)
 		)
 		(stroke
 			(width 0)
@@ -3701,7 +3695,7 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 147.32) (xy 227.33 147.32)
+			(xy 222.25 147.32) (xy 224.79 147.32)
 		)
 		(stroke
 			(width 0)
@@ -5905,7 +5899,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x01_Socket")
-		(at 215.9 147.32 180)
+		(at 217.17 147.32 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5916,7 +5910,7 @@
 		(fields_autoplaced yes)
 		(uuid "177e16a5-1376-4dd1-b5d4-5d142f70a8cc")
 		(property "Reference" "J17"
-			(at 216.535 142.24 0)
+			(at 217.805 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5926,7 +5920,7 @@
 			)
 		)
 		(property "Value" "output gnd"
-			(at 216.535 144.78 0)
+			(at 217.805 144.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5936,7 +5930,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinSocket_2.00mm:PinSocket_1x01_P2.00mm_Vertical"
-			(at 215.9 147.32 0)
+			(at 217.17 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5947,7 +5941,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 215.9 147.32 0)
+			(at 217.17 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5958,7 +5952,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 215.9 147.32 0)
+			(at 217.17 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5982,7 +5976,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Audio:NMJ6HFD2")
-		(at 232.41 142.24 180)
+		(at 229.87 142.24 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5992,7 +5986,7 @@
 		(dnp no)
 		(uuid "1a127b5d-945c-4cd8-8710-f48da6620c19")
 		(property "Reference" "J2"
-			(at 240.03 139.7 0)
+			(at 237.49 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6003,7 +5997,7 @@
 			)
 		)
 		(property "Value" "NMJ6HFD2"
-			(at 240.03 142.24 0)
+			(at 237.49 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6014,7 +6008,7 @@
 			)
 		)
 		(property "Footprint" "Connector_Audio:Jack_6.35mm_Neutrik_NMJ6HFD2_Horizontal"
-			(at 232.41 142.24 0)
+			(at 229.87 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6025,7 +6019,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.neutrik.com/en/product/nmj6hfd2"
-			(at 232.41 142.24 0)
+			(at 229.87 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6036,7 +6030,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 232.41 142.24 0)
+			(at 229.87 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
