@@ -8913,10 +8913,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "67bf5837-bda3-476c-9a3c-96e5a634e593")
 		(property "Reference" "Cin1"
-			(at 27.94 59.69 90)
+			(at 27.94 70.358 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8926,7 +8925,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 27.94 62.23 90)
+			(at 27.686 72.644 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
