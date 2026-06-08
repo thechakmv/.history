@@ -2093,9 +2093,9 @@
 		)
 		(uuid "67202729-035e-45c0-be2b-a9ea0dcc5bb5")
 	)
-	(text "Peats at 159Hz, 3386Hz\nFeeds into Inverting Op amp Summer circuit"
+	(text "The pin sockets that I added are not intended \nto actually house pins for the most part.\n\nInstead solder the wires to directly connect\nthe external components like 3PDT, Potentiometers\n& DC Jack"
 		(exclude_from_sim no)
-		(at 254.508 147.574 0)
+		(at 246.634 153.416 0)
 		(effects
 			(font
 				(size 1.905 1.905)
