@@ -4385,7 +4385,7 @@
 	)
 	(global_label "Vref"
 		(shape bidirectional)
-		(at 50.8 102.87 270)
+		(at 50.8 102.87 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4395,7 +4395,7 @@
 		)
 		(uuid "403bf7ea-4df0-4c34-bb5d-011eba830484")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 50.8 110.6556 90)
+			(at 43.0144 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6744,7 +6744,7 @@
 		(dnp no)
 		(uuid "33ba37fc-aeea-4a4d-a2a9-2d4c53609ab6")
 		(property "Reference" "C3"
-			(at 60.96 106.68 0)
+			(at 58.674 107.188 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
