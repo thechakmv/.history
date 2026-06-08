@@ -2083,7 +2083,7 @@
 	)
 	(text "\nUnity gain, so doesn't affect output\nNeeded due to high impedance of guitar"
 		(exclude_from_sim no)
-		(at 123.952 126.492 0)
+		(at 212.852 119.634 0)
 		(effects
 			(font
 				(size 1.905 1.905)
@@ -2171,7 +2171,7 @@
 	)
 	(text "Volume Control"
 		(exclude_from_sim no)
-		(at 122.174 119.38 0)
+		(at 211.074 112.522 0)
 		(effects
 			(font
 				(size 2.54 2.54)
