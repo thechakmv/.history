@@ -2061,7 +2061,7 @@
 		)
 		(uuid "093edb21-f33f-47dc-a8fd-3cd957a272ed")
 	)
-	(text "Peats at 159Hz, 3386Hz"
+	(text "Peats at 159Hz, 3386Hz\nFeeds into Inverting Op amp Summer circuit"
 		(exclude_from_sim no)
 		(at 223.52 25.908 0)
 		(effects
