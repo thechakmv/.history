@@ -2051,7 +2051,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "\nUnity gain, so doesn't affect output\nNeeded due to high impedance of guitar"
+	(text "Hard Clipping Diodes\nVariable gain with Pot 2\n100pF cuts high frequencies\n"
 		(exclude_from_sim no)
 		(at 168.656 41.656 0)
 		(effects
