@@ -2070,12 +2070,6 @@
 		(uuid "0d4cf87a-228f-4350-8a12-faa49736ddda")
 	)
 	(junction
-		(at 78.74 92.71)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0e2cfc73-171d-4ed6-a375-11e7b855734e")
-	)
-	(junction
 		(at 190.5 34.29)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2130,10 +2124,16 @@
 		(uuid "3468ae6f-bb19-4051-948e-8c5494b0af3e")
 	)
 	(junction
-		(at 78.74 101.6)
+		(at 78.74 97.79)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "392017de-2f83-48bc-b2b4-1ba1a3a45760")
+	)
+	(junction
+		(at 78.74 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "43022eac-d23d-41c0-b2ed-5f88b63b6aae")
 	)
 	(junction
 		(at 158.75 80.01)
@@ -2178,12 +2178,6 @@
 		(uuid "59dc4378-f335-4e43-a96f-d17ba1aadbb7")
 	)
 	(junction
-		(at 78.74 109.22)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5c8781a0-e75b-46d0-9b7c-ddd5478d0b79")
-	)
-	(junction
 		(at 170.18 34.29)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2224,12 +2218,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7b363e9d-8a4b-49e3-8bcd-50576b4d4635")
-	)
-	(junction
-		(at 95.25 92.71)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7fff4c35-3a8c-4ada-9c81-4c7f6868448e")
 	)
 	(junction
 		(at 158.75 69.85)
@@ -2310,6 +2298,12 @@
 		(uuid "bb6f3b68-f591-47d3-b035-6a5cacbb9e7e")
 	)
 	(junction
+		(at 95.25 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bc934324-dc22-4bb1-803f-957fefdded48")
+	)
+	(junction
 		(at 190.5 78.74)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2332,6 +2326,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c8d2cae9-0c4b-4f7e-8f4b-dd4b2ca74c75")
+	)
+	(junction
+		(at 78.74 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d48c57f3-93d8-4fcf-8155-cef481bf59ed")
 	)
 	(junction
 		(at 95.25 69.85)
@@ -2364,7 +2364,7 @@
 		(uuid "f6ba08b5-3917-4e90-8b2a-b13c12e6a4ba")
 	)
 	(junction
-		(at 95.25 101.6)
+		(at 95.25 97.79)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fabd7a0b-fddb-4597-893e-b0d399da4819")
@@ -2711,7 +2711,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 92.71) (xy 83.82 92.71)
+			(xy 78.74 88.9) (xy 83.82 88.9)
 		)
 		(stroke
 			(width 0)
@@ -2731,7 +2731,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 101.6) (xy 91.44 101.6)
+			(xy 95.25 97.79) (xy 91.44 97.79)
 		)
 		(stroke
 			(width 0)
@@ -3031,16 +3031,6 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 92.71) (xy 78.74 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5a4a0e0e-7377-4747-af63-592c473fca7a")
-	)
-	(wire
-		(pts
 			(xy 140.97 87.63) (xy 147.32 87.63)
 		)
 		(stroke
@@ -3151,16 +3141,6 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 92.71) (xy 95.25 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "69f7a852-1c11-433d-a552-65c009a4c1a4")
-	)
-	(wire
-		(pts
 			(xy 153.67 80.01) (xy 158.75 80.01)
 		)
 		(stroke
@@ -3241,7 +3221,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 92.71) (xy 95.25 92.71)
+			(xy 91.44 88.9) (xy 95.25 88.9)
 		)
 		(stroke
 			(width 0)
@@ -3261,7 +3241,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 78.74) (xy 78.74 92.71)
+			(xy 78.74 78.74) (xy 78.74 88.9)
 		)
 		(stroke
 			(width 0)
@@ -3291,7 +3271,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 101.6) (xy 83.82 101.6)
+			(xy 78.74 97.79) (xy 83.82 97.79)
 		)
 		(stroke
 			(width 0)
@@ -3398,6 +3378,16 @@
 			(type default)
 		)
 		(uuid "8d2a5031-33c8-4e65-93f9-268c644179a0")
+	)
+	(wire
+		(pts
+			(xy 95.25 88.9) (xy 95.25 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8fa3ba7c-f3ba-478c-b960-95cdcebb68fe")
 	)
 	(wire
 		(pts
@@ -3601,7 +3591,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 101.6) (xy 95.25 105.41)
+			(xy 95.25 97.79) (xy 95.25 105.41)
 		)
 		(stroke
 			(width 0)
@@ -3801,6 +3791,16 @@
 	)
 	(wire
 		(pts
+			(xy 78.74 88.9) (xy 78.74 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c34f9d4a-bdab-44b6-b1f3-e084c0a570a1")
+	)
+	(wire
+		(pts
 			(xy 184.15 78.74) (xy 173.99 78.74)
 		)
 		(stroke
@@ -3861,7 +3861,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 78.74) (xy 95.25 92.71)
+			(xy 95.25 78.74) (xy 95.25 88.9)
 		)
 		(stroke
 			(width 0)
@@ -4141,7 +4141,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 101.6) (xy 78.74 109.22)
+			(xy 78.74 97.79) (xy 78.74 109.22)
 		)
 		(stroke
 			(width 0)
@@ -8252,7 +8252,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 87.63 92.71 0)
+		(at 87.63 88.9 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8263,7 +8263,7 @@
 		(fields_autoplaced yes)
 		(uuid "5f3eff68-dee8-48ea-8a81-6d464cebd4ed")
 		(property "Reference" "D1"
-			(at 87.63 86.36 0)
+			(at 87.63 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8273,7 +8273,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 87.63 88.9 0)
+			(at 87.63 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8283,7 +8283,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 87.63 92.71 0)
+			(at 87.63 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8294,7 +8294,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 87.63 92.71 0)
+			(at 87.63 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8305,7 +8305,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 87.63 92.71 0)
+			(at 87.63 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8315,7 +8315,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 87.63 92.71 0)
+			(at 87.63 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8326,7 +8326,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 87.63 92.71 0)
+			(at 87.63 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9752,7 +9752,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 87.63 101.6 180)
+		(at 87.63 97.79 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9763,7 +9763,7 @@
 		(fields_autoplaced yes)
 		(uuid "75310970-c639-4daf-bbf2-da703d3541e6")
 		(property "Reference" "D2"
-			(at 87.63 95.25 0)
+			(at 87.63 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9773,7 +9773,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 87.63 97.79 0)
+			(at 87.63 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9783,7 +9783,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 87.63 101.6 0)
+			(at 87.63 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9794,7 +9794,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 87.63 101.6 0)
+			(at 87.63 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9805,7 +9805,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 87.63 101.6 0)
+			(at 87.63 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9815,7 +9815,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 87.63 101.6 0)
+			(at 87.63 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9826,7 +9826,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 87.63 101.6 0)
+			(at 87.63 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
