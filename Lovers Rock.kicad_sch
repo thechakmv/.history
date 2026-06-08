@@ -2083,7 +2083,7 @@
 	)
 	(text "Input Buffer\n"
 		(exclude_from_sim no)
-		(at 48.514 122.682 0)
+		(at 75.184 110.49 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -2095,7 +2095,7 @@
 	)
 	(text "\nUnity gain, so doesn't affect output\nNeeded due to high impedance of guitar"
 		(exclude_from_sim no)
-		(at 50.292 129.794 0)
+		(at 76.962 117.602 0)
 		(effects
 			(font
 				(size 1.905 1.905)
