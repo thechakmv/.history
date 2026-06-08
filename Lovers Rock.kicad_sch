@@ -2081,6 +2081,28 @@
 		)
 		(uuid "2fff41f4-d9c4-4109-83dc-421636586960")
 	)
+	(text "Input Buffer\n"
+		(exclude_from_sim no)
+		(at 48.514 122.682 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(thickness 0.508)
+				(bold yes)
+			)
+		)
+		(uuid "59269972-8a48-482f-9218-66e0d9755bb8")
+	)
+	(text "\nUnity gain, so doesn't affect output\nNeeded due to high impedance of guitar"
+		(exclude_from_sim no)
+		(at 50.292 129.794 0)
+		(effects
+			(font
+				(size 1.905 1.905)
+			)
+		)
+		(uuid "6486e6d7-6e5a-47ea-8a7c-aba930954d45")
+	)
 	(text "Notes"
 		(exclude_from_sim no)
 		(at 245.364 140.208 0)
@@ -2105,7 +2127,7 @@
 	)
 	(text "Wire external DC Jack or\nBatttery Connection here"
 		(exclude_from_sim no)
-		(at 34.036 159.512 0)
+		(at 33.274 159.512 0)
 		(effects
 			(font
 				(size 1.905 1.905)
@@ -2149,7 +2171,7 @@
 	)
 	(text "Power"
 		(exclude_from_sim no)
-		(at 32.258 152.4 0)
+		(at 31.496 152.4 0)
 		(effects
 			(font
 				(size 2.54 2.54)
