@@ -3051,7 +3051,7 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 20.32) (xy 53.34 20.32)
+			(xy 29.21 82.55) (xy 24.13 82.55)
 		)
 		(stroke
 			(width 0)
@@ -4031,7 +4031,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 30.48) (xy 58.42 30.48)
+			(xy 24.13 92.71) (xy 29.21 92.71)
 		)
 		(stroke
 			(width 0)
@@ -5845,7 +5845,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x01_Socket")
-		(at 48.26 20.32 180)
+		(at 19.05 82.55 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5856,7 +5856,7 @@
 		(fields_autoplaced yes)
 		(uuid "1b0d2e3a-964c-45a3-95e3-dcee66c20839")
 		(property "Reference" "J4"
-			(at 48.895 15.24 0)
+			(at 19.685 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5866,7 +5866,7 @@
 			)
 		)
 		(property "Value" "input jack"
-			(at 48.895 17.78 0)
+			(at 19.685 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5876,7 +5876,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinSocket_2.00mm:PinSocket_1x01_P2.00mm_Vertical"
-			(at 48.26 20.32 0)
+			(at 19.05 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5887,7 +5887,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 48.26 20.32 0)
+			(at 19.05 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5898,7 +5898,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 48.26 20.32 0)
+			(at 19.05 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10515,7 +10515,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x01_Socket")
-		(at 48.26 30.48 180)
+		(at 19.05 92.71 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10526,7 +10526,7 @@
 		(fields_autoplaced yes)
 		(uuid "8a83be57-4f5a-42f4-a71b-42ee0d2f8fb1")
 		(property "Reference" "J18"
-			(at 48.895 25.4 0)
+			(at 19.685 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10536,7 +10536,7 @@
 			)
 		)
 		(property "Value" "input gnd"
-			(at 48.895 27.94 0)
+			(at 19.685 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10546,7 +10546,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinSocket_2.00mm:PinSocket_1x01_P2.00mm_Vertical"
-			(at 48.26 30.48 0)
+			(at 19.05 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10557,7 +10557,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 48.26 30.48 0)
+			(at 19.05 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10568,7 +10568,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 48.26 30.48 0)
+			(at 19.05 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10669,7 +10669,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Audio:NMJ6HFD2")
-		(at 63.5 25.4 180)
+		(at 34.29 87.63 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10679,7 +10679,7 @@
 		(dnp no)
 		(uuid "8e59e153-2a2b-4933-90da-ea24f7a700fc")
 		(property "Reference" "J1"
-			(at 71.12 22.86 0)
+			(at 41.91 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10690,7 +10690,7 @@
 			)
 		)
 		(property "Value" "NMJ6HFD2"
-			(at 71.12 25.4 0)
+			(at 41.91 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10701,7 +10701,7 @@
 			)
 		)
 		(property "Footprint" "Connector_Audio:Jack_6.35mm_Neutrik_NMJ6HFD2_Horizontal"
-			(at 63.5 25.4 0)
+			(at 34.29 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10712,7 +10712,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.neutrik.com/en/product/nmj6hfd2"
-			(at 63.5 25.4 0)
+			(at 34.29 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10723,7 +10723,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 63.5 25.4 0)
+			(at 34.29 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
