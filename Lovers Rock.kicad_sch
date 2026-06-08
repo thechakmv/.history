@@ -2061,6 +2061,16 @@
 		)
 		(uuid "2fff41f4-d9c4-4109-83dc-421636586960")
 	)
+	(text "Input Buffer\n"
+		(exclude_from_sim no)
+		(at 44.704 26.924 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+		)
+		(uuid "7e37a1eb-b53d-4213-a6df-ed41f717f223")
+	)
 	(junction
 		(at 119.38 77.47)
 		(diameter 0)
