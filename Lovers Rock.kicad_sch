@@ -8869,7 +8869,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 29.972 59.944 90)
+			(at 30.226 68.834 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
