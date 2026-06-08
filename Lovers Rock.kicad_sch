@@ -2051,6 +2051,16 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "Input Buffer circuit\nUnity gain, so doesn't affect output\nNeeded due to high impedance of guitar"
+		(exclude_from_sim no)
+		(at 43.18 34.036 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "2fff41f4-d9c4-4109-83dc-421636586960")
+	)
 	(junction
 		(at 111.76 76.2)
 		(diameter 0)
