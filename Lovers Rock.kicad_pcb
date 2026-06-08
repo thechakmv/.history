@@ -5507,11 +5507,11 @@
 	(footprint "Connector_PinSocket_2.00mm:PinSocket_1x01_P2.00mm_Vertical"
 		(layer "F.Cu")
 		(uuid "4b46f560-afee-494b-9801-3ce0ce09a752")
-		(at 98.925 58.625)
+		(at 122.594949 115.155762)
 		(descr "Through hole straight socket strip, 1x01, 2.00mm pitch, single row (from Kicad 4.0.7), script generated")
 		(tags "Through hole socket strip THT 1x01 2.00mm single row")
 		(property "Reference" "J20"
-			(at 0 -2.5 0)
+			(at 3.055126 1.006802 0)
 			(layer "F.SilkS")
 			(uuid "1981ee04-af4c-4fa0-bf56-2b701b9bf930")
 			(effects
