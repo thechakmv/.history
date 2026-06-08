@@ -2901,6 +2901,16 @@
 	)
 	(wire
 		(pts
+			(xy 46.99 30.48) (xy 59.69 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d504c7c-05f5-421d-adc1-2a4c5d835807")
+	)
+	(wire
+		(pts
 			(xy 176.53 97.79) (xy 184.15 97.79)
 		)
 		(stroke
@@ -3511,6 +3521,16 @@
 	)
 	(wire
 		(pts
+			(xy 59.69 30.48) (xy 58.42 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ffb354a-3d59-42de-b379-f8a059775310")
+	)
+	(wire
+		(pts
 			(xy 214.63 72.39) (xy 214.63 81.28)
 		)
 		(stroke
@@ -3588,6 +3608,16 @@
 			(type default)
 		)
 		(uuid "a78ed59c-f533-47b0-a109-58b4fc895bf1")
+	)
+	(wire
+		(pts
+			(xy 46.99 30.48) (xy 46.99 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aa476324-846d-45c7-9184-01166094f965")
 	)
 	(wire
 		(pts
@@ -4041,7 +4071,7 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 30.48) (xy 58.42 33.02)
+			(xy 46.99 30.48) (xy 41.91 30.48)
 		)
 		(stroke
 			(width 0)
@@ -10530,7 +10560,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x01_Socket")
-		(at 58.42 38.1 270)
+		(at 36.83 30.48 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10541,29 +10571,27 @@
 		(fields_autoplaced yes)
 		(uuid "8a83be57-4f5a-42f4-a71b-42ee0d2f8fb1")
 		(property "Reference" "J18"
-			(at 59.69 36.1949 90)
+			(at 37.465 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "input gnd"
-			(at 59.69 38.7349 90)
+			(at 37.465 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Connector_PinSocket_2.00mm:PinSocket_1x01_P2.00mm_Vertical"
-			(at 58.42 38.1 0)
+			(at 36.83 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10574,7 +10602,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 58.42 38.1 0)
+			(at 36.83 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10585,7 +10613,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 58.42 38.1 0)
+			(at 36.83 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
