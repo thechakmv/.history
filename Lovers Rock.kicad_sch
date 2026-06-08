@@ -12480,7 +12480,7 @@
 		(dnp no)
 		(uuid "b55beca1-17d3-45d5-a0df-e65e6f10bca6")
 		(property "Reference" "J9"
-			(at 240.03 117.4749 90)
+			(at 244.094 62.992 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
