@@ -2103,9 +2103,9 @@
 		)
 		(uuid "6a40c723-e2eb-43a6-a348-4ee8d18a1385")
 	)
-	(text "\nUnity gain, so doesn't affect output\nNeeded due to high impedance of guitar"
+	(text "Wire external DC Jack or\nBatttery Connection here"
 		(exclude_from_sim no)
-		(at 38.1 159.766 0)
+		(at 34.036 159.512 0)
 		(effects
 			(font
 				(size 1.905 1.905)
@@ -2149,7 +2149,7 @@
 	)
 	(text "Power"
 		(exclude_from_sim no)
-		(at 36.322 152.654 0)
+		(at 32.258 152.4 0)
 		(effects
 			(font
 				(size 2.54 2.54)
