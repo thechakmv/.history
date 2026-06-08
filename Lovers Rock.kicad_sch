@@ -2083,7 +2083,7 @@
 		)
 		(uuid "875c2433-b2b4-4de9-a8b1-08ed2bedf78b")
 	)
-	(text "Input Buffer\n"
+	(text "Overdrive Circuit"
 		(exclude_from_sim no)
 		(at 109.728 42.164 0)
 		(effects
