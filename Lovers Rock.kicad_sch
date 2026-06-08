@@ -2169,7 +2169,7 @@
 		)
 		(uuid "9a58da74-55b8-402a-852a-35399906ddc3")
 	)
-	(text "Input Buffer\n"
+	(text "Volume Control"
 		(exclude_from_sim no)
 		(at 122.174 119.38 0)
 		(effects
