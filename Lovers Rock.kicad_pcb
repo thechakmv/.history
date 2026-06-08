@@ -5524,6 +5524,7 @@
 		(property "Value" "3pdt1 Input"
 			(at 0 2.5 0)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "13d7abca-777f-4f5c-a011-1e3be03e64ba")
 			(effects
 				(font
@@ -24187,6 +24188,22 @@
 		(layer "F.Cu")
 		(net "Input")
 		(uuid "fef1d5da-e04e-482a-9a53-f139ac0d8981")
+	)
+	(segment
+		(start 120.345762 115.155762)
+		(end 119.266579 114.076579)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "Net-(J20-Pin_1)")
+		(uuid "3279a3e2-8d59-4106-b790-36245d6f9fb8")
+	)
+	(segment
+		(start 122.594949 115.155762)
+		(end 120.345762 115.155762)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "Net-(J20-Pin_1)")
+		(uuid "d39a30e0-57c5-443f-a345-366618a0233e")
 	)
 	(zone
 		(net "GND")
