@@ -2218,12 +2218,6 @@
 		(uuid "c04bac45-7723-4917-b061-7044d6bd155f")
 	)
 	(junction
-		(at 208.28 137.16)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "047f42c9-b82e-4b06-9f7c-5c23058c418a")
-	)
-	(junction
 		(at 119.38 77.47)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3952,16 +3946,6 @@
 			(type default)
 		)
 		(uuid "bf66d6a9-b1a9-4de2-afcd-bcac8e9bf7ac")
-	)
-	(wire
-		(pts
-			(xy 208.28 129.54) (xy 208.28 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c1fc1466-2bb5-4460-92e2-a646b09258ee")
 	)
 	(wire
 		(pts
@@ -5966,8 +5950,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Audio:NMJ6HFD2")
-		(at 232.41 129.54 0)
-		(mirror x)
+		(at 232.41 142.24 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5977,7 +5960,7 @@
 		(dnp no)
 		(uuid "1a127b5d-945c-4cd8-8710-f48da6620c19")
 		(property "Reference" "J2"
-			(at 224.79 127 0)
+			(at 240.03 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5988,7 +5971,7 @@
 			)
 		)
 		(property "Value" "NMJ6HFD2"
-			(at 224.79 129.54 0)
+			(at 240.03 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5999,7 +5982,7 @@
 			)
 		)
 		(property "Footprint" "Connector_Audio:Jack_6.35mm_Neutrik_NMJ6HFD2_Horizontal"
-			(at 232.41 129.54 0)
+			(at 232.41 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6010,7 +5993,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.neutrik.com/en/product/nmj6hfd2"
-			(at 232.41 129.54 0)
+			(at 232.41 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6021,7 +6004,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 232.41 129.54 0)
+			(at 232.41 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
