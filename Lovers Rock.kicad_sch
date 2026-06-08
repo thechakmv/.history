@@ -2082,6 +2082,12 @@
 		(uuid "138612ca-6fda-4d9e-9b13-89a2f41d9df2")
 	)
 	(junction
+		(at 24.13 85.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "16c9290a-a4f1-4eb2-a3f5-3715761c4b61")
+	)
+	(junction
 		(at 132.08 166.37)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2128,12 +2134,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4414e816-e89d-4ed5-b831-e1196df31a9f")
-	)
-	(junction
-		(at 24.13 85.09)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4a173e51-5c69-491a-a33d-a63a7a7c2df4")
 	)
 	(junction
 		(at 64.77 173.99)
@@ -3830,16 +3830,6 @@
 			(type default)
 		)
 		(uuid "c4e37c09-6bf6-48df-9523-f2dd9795b878")
-	)
-	(wire
-		(pts
-			(xy 20.32 85.09) (xy 24.13 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c5a08317-1a4c-4097-b6cc-0cbbd60aa0e6")
 	)
 	(wire
 		(pts
@@ -5867,7 +5857,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x01_Socket")
-		(at 15.24 85.09 180)
+		(at 19.05 85.09 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5878,7 +5868,7 @@
 		(fields_autoplaced yes)
 		(uuid "1b0d2e3a-964c-45a3-95e3-dcee66c20839")
 		(property "Reference" "J4"
-			(at 15.875 80.01 0)
+			(at 19.685 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5888,7 +5878,7 @@
 			)
 		)
 		(property "Value" "input jack"
-			(at 15.875 82.55 0)
+			(at 19.685 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5898,7 +5888,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinSocket_2.00mm:PinSocket_1x01_P2.00mm_Vertical"
-			(at 15.24 85.09 0)
+			(at 19.05 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5909,7 +5899,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 15.24 85.09 0)
+			(at 19.05 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5920,7 +5910,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 15.24 85.09 0)
+			(at 19.05 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
