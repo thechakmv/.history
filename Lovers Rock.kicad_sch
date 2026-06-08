@@ -2368,7 +2368,7 @@
 		(uuid "7322a6fa-13c0-4a33-ad97-a624b1cf1641")
 	)
 	(junction
-		(at 176.53 143.51)
+		(at 176.53 142.24)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7a1391b6-4273-4696-a054-2988939418ac")
@@ -2901,7 +2901,7 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 151.13) (xy 182.88 152.4)
+			(xy 182.88 149.86) (xy 182.88 151.13)
 		)
 		(stroke
 			(width 0)
@@ -3351,7 +3351,7 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 143.51) (xy 182.88 143.51)
+			(xy 176.53 142.24) (xy 182.88 142.24)
 		)
 		(stroke
 			(width 0)
@@ -3961,7 +3961,7 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 143.51) (xy 176.53 140.97)
+			(xy 176.53 142.24) (xy 176.53 140.97)
 		)
 		(stroke
 			(width 0)
@@ -4281,7 +4281,7 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 146.05) (xy 176.53 143.51)
+			(xy 176.53 144.78) (xy 176.53 142.24)
 		)
 		(stroke
 			(width 0)
@@ -4601,7 +4601,7 @@
 	)
 	(global_label "Vref"
 		(shape bidirectional)
-		(at 176.53 146.05 270)
+		(at 176.53 144.78 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4611,7 +4611,7 @@
 		)
 		(uuid "37469f78-a916-4486-8a98-ee02ec5c32d5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 176.53 153.8356 90)
+			(at 176.53 152.5656 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5596,7 +5596,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 182.88 152.4 0)
+		(at 182.88 151.13 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5607,7 +5607,7 @@
 		(fields_autoplaced yes)
 		(uuid "0d711d6e-6606-40b0-9742-4db2392a4a37")
 		(property "Reference" "#PWR029"
-			(at 182.88 158.75 0)
+			(at 182.88 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5618,7 +5618,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 182.8801 156.21 90)
+			(at 182.8801 154.94 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5629,7 +5629,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 182.88 152.4 0)
+			(at 182.88 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5640,7 +5640,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 182.88 152.4 0)
+			(at 182.88 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5651,7 +5651,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 182.88 152.4 0)
+			(at 182.88 151.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9402,7 +9402,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 182.88 147.32 0)
+		(at 182.88 146.05 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9413,7 +9413,7 @@
 		(fields_autoplaced yes)
 		(uuid "6b02e4e2-2bd0-4d7b-bebf-6a4c3e1a3494")
 		(property "Reference" "Cin9"
-			(at 190.5 147.32 90)
+			(at 190.5 146.05 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9423,7 +9423,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 187.96 147.32 90)
+			(at 187.96 146.05 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9433,7 +9433,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
-			(at 183.8452 151.13 0)
+			(at 183.8452 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9444,7 +9444,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 182.88 147.32 0)
+			(at 182.88 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9455,7 +9455,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 182.88 147.32 0)
+			(at 182.88 146.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
