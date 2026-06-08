@@ -2070,12 +2070,6 @@
 		(uuid "0d4cf87a-228f-4350-8a12-faa49736ddda")
 	)
 	(junction
-		(at 59.69 66.04)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0fd0c238-b4a6-421b-acd5-67d7dd3c7c41")
-	)
-	(junction
 		(at 222.25 30.48)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2200,12 +2194,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "64f37576-93c3-4166-9c1d-f085b427caab")
-	)
-	(junction
-		(at 64.77 66.04)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "724f5475-53b5-41c9-9220-c2d4556f96d6")
 	)
 	(junction
 		(at 54.61 99.06)
@@ -2746,16 +2734,6 @@
 			(type default)
 		)
 		(uuid "33ed2bce-dbe2-4ff7-b43e-a08f9bcc242c")
-	)
-	(wire
-		(pts
-			(xy 59.69 66.04) (xy 64.77 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "344fb4bb-a568-4c5c-99bd-d430dae39a0a")
 	)
 	(wire
 		(pts
@@ -14484,7 +14462,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "3pdt1 pcb input"
+		(property "Value" "3pdt1 Input"
 			(at 53.34 73.152 90)
 			(show_name no)
 			(do_not_autoplace no)
