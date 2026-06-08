@@ -2093,7 +2093,7 @@
 		)
 		(uuid "67202729-035e-45c0-be2b-a9ea0dcc5bb5")
 	)
-	(text "The pin sockets that I added are not intended \nto actually house pins for the most part.\n\nInstead solder the wires to directly connect the \nexternal components like Input Jacks, LEDS,\n3PDT Switches, Potentiometers\n& DC Jack"
+	(text "The pin sockets that I added are not intended \nto actually house pins for the most part.\n\nInstead solder the wires to directly connect the \nexternal components like Input Jacks, LEDS,\n3PDT Switches, Potentiometers & DC Jack"
 		(exclude_from_sim no)
 		(at 246.634 153.416 0)
 		(effects
