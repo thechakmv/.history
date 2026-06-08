@@ -10845,7 +10845,7 @@
 	(footprint "Connector_PinSocket_2.00mm:PinSocket_1x01_P2.00mm_Vertical"
 		(layer "F.Cu")
 		(uuid "95aa27dd-6327-49ec-b721-3c9e874614d3")
-		(at 98.925 54.575)
+		(at 137 77)
 		(descr "Through hole straight socket strip, 1x01, 2.00mm pitch, single row (from Kicad 4.0.7), script generated")
 		(tags "Through hole socket strip THT 1x01 2.00mm single row")
 		(property "Reference" "J6"
@@ -13893,255 +13893,6 @@
 		)
 		(embedded_fonts no)
 		(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D5.0mm_W2.5mm_P5.00mm.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
-	)
-	(footprint "Connector_PinSocket_2.00mm:PinSocket_1x01_P2.00mm_Vertical"
-		(layer "F.Cu")
-		(uuid "a669c9b5-08d9-4276-bd7c-8f81b9b2bbe2")
-		(at 133 85)
-		(descr "Through hole straight socket strip, 1x01, 2.00mm pitch, single row (from Kicad 4.0.7), script generated")
-		(tags "Through hole socket strip THT 1x01 2.00mm single row")
-		(property "Reference" "J6"
-			(at 0 -2.5 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "d13779c8-b284-4774-81e4-2ce7a983342f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Value" "3pdt1 pcb input"
-			(at 0 2.5 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "5dd5cb5c-1cb2-4489-8fdc-454e28b7536e")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "2de2b8e8-d2a2-44d5-806a-841582fdd910")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "be763c03-1bd8-4615-8408-a5c7ee64326a")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "PCB In"
-			(at -5 0 0)
-			(layer "F.SilkS")
-			(uuid "9d5d3157-0e65-4f4b-8b02-ca06e38fed73")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "Connector*:*_1x??_*")
-		(sheetname "/")
-		(sheetfile "Lovers Rock.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1")
-			)
-		)
-		(attr through_hole)
-		(duplicate_pad_numbers_are_jumpers no)
-		(fp_line
-			(start -1.06 0.94)
-			(end -1.06 1.06)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "70d9d46f-1da0-4ac6-953d-ca64a0461838")
-		)
-		(fp_line
-			(start -1.06 1.06)
-			(end 1.06 1.06)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "1e149c5a-e545-49e8-98f5-e0b7034739fc")
-		)
-		(fp_line
-			(start 0 -1.06)
-			(end 1.06 -1.06)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "89a432d6-9213-4cbb-8770-926def1fb5f9")
-		)
-		(fp_line
-			(start 1.06 -1.06)
-			(end 1.06 0)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "3dbc6bc7-3b83-4b5a-a804-49a305d69732")
-		)
-		(fp_line
-			(start 1.06 0.94)
-			(end 1.06 1.06)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "4b638f06-4e16-41a3-8b41-6b6528f5ef8d")
-		)
-		(fp_line
-			(start -1.5 -1.5)
-			(end 1.5 -1.5)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "1f479fa0-a23c-4651-be6a-4811abceb999")
-		)
-		(fp_line
-			(start -1.5 1.5)
-			(end -1.5 -1.5)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "4a05eae3-23ad-48f1-ae4a-5dfb18993119")
-		)
-		(fp_line
-			(start 1.5 -1.5)
-			(end 1.5 1.5)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "b5513516-72db-4994-94e7-eb54f5676d95")
-		)
-		(fp_line
-			(start 1.5 1.5)
-			(end -1.5 1.5)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "279f225c-0fad-4892-97b7-e04f55e3d4ba")
-		)
-		(fp_line
-			(start -1 -1)
-			(end 0.5 -1)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "6fb54092-93ea-4f14-819a-86267a63a0b9")
-		)
-		(fp_line
-			(start -1 1)
-			(end -1 -1)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "d8c009ea-e7ae-434e-912a-242a87c3fb1f")
-		)
-		(fp_line
-			(start 0.5 -1)
-			(end 1 -0.5)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "2e925ad9-9b7d-42f7-81d0-f121b036af05")
-		)
-		(fp_line
-			(start 1 -0.5)
-			(end 1 1)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "7a7191f3-4215-451f-891c-bf6cb46c5623")
-		)
-		(fp_line
-			(start 1 1)
-			(end -1 1)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "8bc7414b-bcf7-430d-a944-a467ad88b766")
-		)
-		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(uuid "082359c8-5efa-43a9-adbe-d31036c16df4")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(pad "1" thru_hole rect
-			(at 0 0)
-			(size 1.35 1.35)
-			(drill 0.8)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "Net-(J6-Pin_1)")
-			(pinfunction "Pin_1_1")
-			(pintype "passive")
-			(uuid "f7f56ab8-81b5-4d13-b710-dad230bac6d2")
-		)
-		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.00mm.3dshapes/PinSocket_1x01_P2.00mm_Vertical.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -23796,44 +23547,12 @@
 		(uuid "07f129fa-e9ed-400e-b24e-a9c78421be0b")
 	)
 	(segment
-		(start 133 87.76)
-		(end 133 85)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "Net-(J6-Pin_1)")
-		(uuid "15dc8e83-5582-4ac2-87a0-a2621c64c904")
-	)
-	(segment
 		(start 123.034231 109)
 		(end 119 113.034231)
 		(width 0.25)
 		(layer "F.Cu")
 		(net "Net-(J6-Pin_1)")
 		(uuid "64aa9da8-ad28-4d5e-b2d3-41baed7061d3")
-	)
-	(segment
-		(start 133.12 88.5)
-		(end 133.12 90.38)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "Net-(J6-Pin_1)")
-		(uuid "7747767d-da6a-4e58-889b-877d4b8ea87a")
-	)
-	(segment
-		(start 133.12 90.38)
-		(end 130.5 93)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "Net-(J6-Pin_1)")
-		(uuid "80fbb182-f3a9-4b7d-886e-a5007bc122a8")
-	)
-	(segment
-		(start 133.12 87.88)
-		(end 133 87.76)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "Net-(J6-Pin_1)")
-		(uuid "c813a332-ef73-4c48-a779-28d92002ebc2")
 	)
 	(segment
 		(start 119 113.034231)
@@ -23850,14 +23569,6 @@
 		(layer "F.Cu")
 		(net "Net-(J6-Pin_1)")
 		(uuid "f9a7fd82-315b-42d8-b9ed-51b414952a89")
-	)
-	(segment
-		(start 133.12 88.5)
-		(end 133.12 87.88)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "Net-(J6-Pin_1)")
-		(uuid "fef1d5da-e04e-482a-9a53-f139ac0d8981")
 	)
 	(segment
 		(start 119 99.5)
@@ -24698,6 +24409,46 @@
 		(layer "F.Cu")
 		(net "Net-(C4-Pad1)")
 		(uuid "1604e505-5454-4945-88d1-f3eb4d185f30")
+	)
+	(segment
+		(start 133 87.76)
+		(end 133 85)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "Input")
+		(uuid "15dc8e83-5582-4ac2-87a0-a2621c64c904")
+	)
+	(segment
+		(start 133.12 88.5)
+		(end 133.12 90.38)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "Input")
+		(uuid "7747767d-da6a-4e58-889b-877d4b8ea87a")
+	)
+	(segment
+		(start 133.12 90.38)
+		(end 130.5 93)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "Input")
+		(uuid "80fbb182-f3a9-4b7d-886e-a5007bc122a8")
+	)
+	(segment
+		(start 133.12 87.88)
+		(end 133 87.76)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "Input")
+		(uuid "c813a332-ef73-4c48-a779-28d92002ebc2")
+	)
+	(segment
+		(start 133.12 88.5)
+		(end 133.12 87.88)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "Input")
+		(uuid "fef1d5da-e04e-482a-9a53-f139ac0d8981")
 	)
 	(zone
 		(net "GND")
